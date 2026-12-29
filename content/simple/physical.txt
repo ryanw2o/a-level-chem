@@ -1,0 +1,374 @@
+@@ atomic-structure
+## Fundamental particles
+If an atom were the size of a football stadium, the nucleus would be about the size of a pea in the middle. Nearly all the mass is in that pea.
+
+The number of protons decides which element it is. Changing the neutrons only makes it heavier or lighter. Changing the electrons gives it a charge.
+< atom, ion
+## Time of flight mass spectrometry
+Imagine giving a tennis ball and a bowling ball the same push. The lighter one gets to the end of the room first. That's the whole idea.
+
+The machine gives each particle a charge, so that it can be pushed by electricity. Every ion gets the same kinetic energy. Light ions fly quickly and heavy ones slowly, so the time taken tells you the mass.
+
+When each ion lands, it picks up an electron. A bigger current means that more of them landed.
+< ion, isotope, rearrange
+## Relative atomic mass from a spectrum
+Chlorine atoms aren't all the same. About three quarters have mass 35 and a quarter have mass 37. The average is 35.5, which is closer to 35 because there are more of those.
+
+To work it out, multiply each mass by how common it is, add the answers, then divide by the total of the "how common" numbers.
+< isotope, average, massspec
+## Electron configuration
+Think of a hotel that fills from the cheapest rooms up. Electrons take the lowest-energy place that's free. Each kind of room holds a set number: s holds 2, p holds 6 and d holds 10.
+
+~1s^2 2s^2 2p^4~ reads as "2 in 1s, 2 in 2s and 4 in 2p". That's 8 electrons, so it's oxygen.
+
+The odd part is 4s and 3d. 4s fills first, but it also empties first when the atom becomes an ion.
+< shell, ion
+## Ionisation energy
+How hard is it to pull one electron off? Think of a magnet and a paper clip. The pull is stronger if the magnet is stronger (more protons) and if the clip is closer. It's weaker if there's something in between (inner electrons).
+
+Going down a group, the outer electron is further away with more in between, so it's easier to remove. Going across a period, there are more protons and nothing much else changes, so it gets harder.
+
+A big jump between one ionisation and the next means that you've started on a new shell, closer in.
+< nuclear, shielding, subshell
+
+@@ amount-of-substance
+## Relative mass and the mole
+Atoms are far too light to weigh in grams, so we compare them with each other. Carbon-12 is set as exactly 12. Something twice as heavy is 24.
+
+A mole is just a fixed number of particles, 6.022 × 10²³. It was chosen so that one mole of something weighs its relative mass in grams. To find the number of particles, multiply the moles by that number.
+< massmole, isotope, stdform
+## The ideal gas equation
+At GCSE you used 24 dm³ for a mole of gas, but that only works at room temperature and pressure. This equation works for any conditions.
+
+It says what you'd expect. More gas (*n*) or hotter gas (*T*) needs more space or pushes harder. *R* is only a number that makes the units work.
+
+Most mistakes are in the units, so change those first: Pa, m³ and K. Then rearrange, then put the numbers in.
+< pressure, kelvin, volume, rearrange
+## Empirical and molecular formulae
+The empirical formula is the recipe cut down to its simplest ratio. ~C6H12O6~ becomes ~CH2O~, as 6 : 12 : 6 becomes 1 : 2 : 1.
+
+To find it, change each mass or percentage into moles, then divide them all by the smallest. That gives you the ratio.
+
+To get the real formula, see how many times the simple one fits into the Mr. If ~CH2O~ is 30 and the Mr is 180, it fits 6 times.
+< massmole, mr, ratio
+## Equations and calculations
+**Limiting reactant:** you have 10 slices of bread and 3 slices of cheese. With two slices of bread each, you can only make 3 sandwiches, because the cheese runs out. Always work from the thing that runs out first.
+
+**Percentage uncertainty:** being 1 cm out matters a lot on a pencil but not on a football pitch. The bigger the thing you measure, the smaller the percentage error.
+< massmole, ratio, yield, uncertainty
+## Making a volumetric solution
+You want to know exactly how strong a solution is. So you weigh the solid carefully, dissolve it, and make it up to an exact volume.
+
+Every odd-looking step has one aim, which is not losing any solid. That's why you rinse the beaker and the funnel into the flask. The line on the flask gives the exact volume, so the bottom of the curve has to sit right on it.
+< conc, massmole, titration
+
+@@ bonding
+## Ionic bonding
+Opposite charges attract, like the ends of two magnets. An ionic solid is a huge stack of + and − ions, with each one pulled by all its neighbours.
+
+Bigger charges pull harder, and so do smaller ions, because they can get closer. ~Mg^2+~ and ~O^2-~ beat ~Na^+~ and ~Cl^-~ on both, so MgO is much harder to melt.
+< ion, lattice
+## Covalent and dative covalent bonding
+Two atoms share a pair of electrons, and that shared pair holds them together. Usually each atom puts in one.
+
+In a dative bond, one atom puts in both. It's like one person paying for a pizza that two people share. Once it's there, nobody can tell who paid, and the bond is the same as any other.
+< shell, lonepair
+## Metallic bonding
+Picture metal ions as marbles set in glue that can flow. The glue is the loose outer electrons. They hold everything together, and because they can move, metals conduct electricity.
+
+Magnesium gives two electrons per atom and sodium gives only one. Magnesium has more glue and a higher charge, so it's harder to melt.
+< ion, delocalised
+## Four types of crystal
+To work out a melting point, ask one question: **what do I have to break or pull apart?**
+
+- Ionic and metallic: strong attractions, so high.
+- Giant covalent: actual covalent bonds, so very high.
+- Simple molecules: only the weak forces between them, so low.
+
+To conduct electricity, something charged has to be able to move. That's electrons in a metal or in graphite, and ions in a melted or dissolved ionic compound.
+< ionic, metallic, giant, imf
+## Shapes of molecules
+Tie some balloons together at the knot. They push each other apart and spread out as far as they can. Electron pairs do the same, because negative repels negative.
+
+First count the pairs around the middle atom. Two make a line, three make a flat triangle and four make a tetrahedron. A lone pair is a fatter balloon. It pushes harder, so it squeezes the other bonds about 2.5° closer together.
+< lonepair, covalent
+## Bond polarity
+A covalent bond is a tug of war over two electrons. If both atoms pull equally, the electrons stay in the middle. If one is stronger, they sit nearer to it, so that end is slightly negative.
+
+A whole molecule can still balance out. In ~CO2~ the two pulls are equal and point in opposite directions, so they cancel and the molecule isn't polar.
+< covalent, electroneg
+## Forces between molecules
+These are the weak "stickiness" between separate molecules. There are three strengths.
+
+1. **Van der Waals:** electrons move about, so for an instant one side of a molecule is a bit negative. That makes the molecule next to it uneven too, and they attract. Every molecule does this.
+2. **Permanent dipole–dipole:** polar molecules always have a + end and a − end, so they line up and attract.
+3. **Hydrogen bonding:** a much stronger version, when H is joined to N, O or F.
+
+More stickiness means a higher boiling point.
+< molecule, polar, lonepair
+
+@@ energetics
+## Enthalpy change
+ΔH is the change in the chemicals' own energy. If they give heat away, they end up with less, so ΔH is negative and you feel warmth. If they take heat in, they end up with more, so ΔH is positive and it feels cold.
+
+It's like money. Spending makes your balance go down, even though somebody else got richer.
+< exo, endo, mole
+## Calorimetry
+You can't measure heat directly, but you can use the reaction to warm some water and see how much hotter it gets. More water, or a bigger temperature rise, means more heat.
+
+*q* = *mcΔT* gives the heat in joules. Divide by 1000 for kJ, then divide by the moles that reacted. If it got hotter, put a minus sign in front.
+
+Remember that *m* is the mass of the water or solution being heated, not the mass of the fuel or solid.
+< heatcap, massmole, exo
+## Hess's law
+If you walk from the bottom of a hill to the top, you end up the same height above where you started, whether you take the steep path or the long one. Energy works like that.
+
+So when a reaction is too awkward to measure, find another route between the same start and finish. Go along the arrows and add the numbers up. If you have to go backwards along an arrow, change its sign.
+< enthalpy, balance
+## Bond enthalpies
+Think of a model made of building bricks. Pulling the bricks apart takes effort (energy in), and clicking new ones together gives energy out.
+
+Add up everything you break, then take away everything you make. If more comes out than went in, the answer is negative, so it's exothermic.
+
+The values are averages, because a C–H bond isn't exactly the same in every molecule. So the answer is only close.
+< bondenergy, exo, covalent
+
+@@ kinetics
+## Collision theory
+Particles are like bumper cars. They only react if they hit each other hard enough and the right way round. Most bumps do nothing.
+
+"Hard enough" has a name, the activation energy. To speed up a reaction, you need more bumps each second or a bigger share of bumps that are hard enough.
+< activation, rate, gradient
+## The Maxwell–Boltzmann distribution
+In a race, a few people are very slow, most are in the middle and a few are very fast. Molecules are the same. The curve shows how many have each amount of energy.
+
+Now draw a line at the activation energy. Only the molecules to the right of it can react. The area under the whole curve is all the molecules, so it stays the same unless you add more.
+< activation, collision
+## Temperature
+Heating gives the molecules more energy, so the hump gets lower and moves right. The important bit is the tail on the right. A lot more molecules are now past the activation energy line.
+
+They also move faster and bump more often, but that's a small effect. The main reason is that **more of the bumps are hard enough**.
+< activation, collision
+## Concentration and pressure
+Put twice as many dancers on the same dance floor and people bump into each other more often. Nobody is moving any faster, it's just more crowded.
+
+So higher concentration or pressure gives more bumps each second. The share that are hard enough stays the same.
+< conc, pressure, collision
+## Catalysts
+The activation energy is like a hill between two valleys. A catalyst is a tunnel through the hill. People start and finish in the same places, but more of them can make the trip.
+
+The molecules don't get any more energy. The bar they have to reach is lower, so more of them reach it.
+< activation, rate
+
+@@ equilibria
+## Dynamic equilibrium
+Imagine walking up an escalator that's going down, at exactly its speed. You're moving, but you stay in the same place. In an equilibrium both reactions are still running, but at the same speed, so the amounts don't change.
+
+The amounts stay **constant**. That doesn't mean they're **equal**. You could have 90% product and 10% reactant.
+< reversible, rate
+## Le Chatelier's principle
+Equilibrium is stubborn. Whatever you do, it tries to undo.
+
+- Add more of something, and it uses some up.
+- Heat it, and it goes in the direction that takes heat in (endothermic).
+- Squeeze it, and it goes to the side with fewer gas molecules, which take up less room.
+
+A catalyst speeds up both directions equally, so nothing shifts. You just get there sooner.
+< equilibrium, exo, endo, pressure
+## Industrial compromises
+A factory wants as much product as possible, quickly and cheaply. It can't have all three.
+
+Cooler conditions give more product but take too long. High pressure gives more, faster, but the equipment and energy cost a lot. So they choose conditions in the middle that make the most money.
+< lechat, rate, yield
+## The equilibrium constant, Kc
+Kc is products divided by reactants. If it's big, there's mostly product. If it's small, there's mostly reactant.
+
+Each concentration is raised to the power of its big number in the equation. So in ~2A <=> B~ the bottom is [A]².
+
+Only temperature changes Kc. If you change a concentration, the reaction shifts until the same Kc comes back.
+< equilibrium, square, exo, conc
+
+@@ redox
+## Definitions
+Reactions like this are about passing electrons. One side gives and the other takes.
+
+The names of the agents confuse people. A travel agent doesn't go on the holiday, they send someone else. In the same way, an **oxidising agent** oxidises something else. It does that by taking the electrons, so it is reduced itself.
+< oilrig
+## Oxidation states
+An oxidation state is a score for each atom that shows how many electrons it has lost or gained. Pretend that every bond is ionic and the stronger atom gets the electrons.
+
+Fill in the ones you know: O is usually −2, and H is usually +1. Then find the last one so that everything adds up to the overall charge.
+
+For ~SO4^2-~, four oxygens make −8. The total has to be −2, so S is +6.
+< ion, oilrig, electroneg
+## Writing half-equations
+It's a balancing game with set moves, always in the same order. Fix the main atom. If you need oxygen, add ~H2O~. If you then need hydrogen, add ~H^+~. Last, add electrons until the charges match on both sides.
+
+You're allowed to add water and ~H^+~ because the reaction is in acidic solution, where there's plenty of both.
+< balance, oxstate, oilrig
+## Combining half-equations
+One half gives electrons and the other takes them. The numbers have to match, so multiply one or both until they do. It's like finding a common denominator.
+
+Then add them together. The electrons should cancel completely. If any are left, something is wrong.
+< halfeq, balance
+## Disproportionation
+Usually one element loses electrons and a different one gains them. Here, one element does both. Some of its atoms are oxidised and the rest are reduced.
+
+Picture two friends with £5 each. One gives £1 to the other, so now one has £4 and the other has £6. They began the same and ended up different. To spot it, look for one element with a higher **and** a lower oxidation state on the right.
+< oxstate, oilrig
+
+@@ thermodynamics
+## The definitions
+These are names for single steps on the way from elements to an ionic solid. Each name tells you exactly one thing that happens.
+
+- **Atomisation:** make separate gas atoms.
+- **Ionisation:** pull an electron off.
+- **Electron affinity:** add an electron.
+- **Lattice:** gas ions come together as a solid, or a solid splits into gas ions.
+- **Formation:** the whole journey, from elements straight to the compound.
+
+Learn what's at the start and at the end of each. The (g) and (s) symbols are part of the meaning.
+< enthalpy, state, ie, mole
+## Born–Haber cycles
+You want the size of the last step, but you can't measure it. You do know the direct route, and you know every other step of the long route. Both routes start and finish at the same place, so their totals are equal. The missing step is whatever makes that true.
+
+On the diagram, up means energy going in and down means energy coming out. Build it one step at a time: atoms first, then ions, then the solid.
+< hess, ie, latticeh
+## Theory against experiment
+One value is worked out by pretending the ions are perfect round balls. The other comes from real measurements.
+
+If the two agree, the ions really are close to perfect balls. If the real value is bigger, the bonding is stronger than expected. That happens when a small, highly charged positive ion pulls the electrons of a large negative ion out of shape, so the electrons are partly shared. That's a bit of covalent bonding.
+< latticeh, ionic, covalent
+## Enthalpy of solution
+Dissolving salt happens in two stages. First you pull the ions apart, which costs energy. Then water molecules crowd round each ion, which gives energy back.
+
+If the two are nearly equal, the temperature hardly changes, as with table salt. If pulling apart costs more, the water gets colder.
+< latticeh, polar, hess
+## Entropy
+Entropy is how spread out things are. A tidy pack of cards has low entropy, and the same cards thrown across the floor have high entropy.
+
+Solids are tidy, liquids less so, and gases are all over the place. So if a reaction makes more gas, entropy goes up and ΔS is positive. Be careful with units, because entropy is in **J** and enthalpy is in **kJ**.
+< state, balance
+## Gibbs free energy
+Two things help a reaction happen: giving out heat, and becoming more spread out. ΔG puts both into one number. If ΔG is zero or negative, the reaction can happen.
+
+Temperature decides how much the spreading out matters. That's why some reactions only work when they're hot: *T*ΔS has grown big enough to beat ΔH.
+
+"Can happen" doesn't mean "will happen soon". The reaction may still be very slow.
+< enthalpy, entropy, kelvin, activation
+
+@@ rate-equations
+## The rate equation
+This equation says how much each chemical matters to the speed. The power, or order, is how much the rate cares.
+
+- Order 0: it doesn't care. Double it and nothing changes.
+- Order 1: double it and the rate doubles.
+- Order 2: double it and the rate is 4 times bigger.
+
+*k* is a number for how fast the reaction is at that temperature. You can't guess the orders from the balanced equation. You have to do an experiment.
+< rate, conc, square
+## Finding orders from initial rates
+It's a fair test. Find two runs where only **one** concentration changes, then see what happened to the rate.
+
+If the concentration went up 2 times and the rate went up 4 times, ask "2 to the power of what is 4?" The answer is 2, so it's second order. Once you have all the orders, put any one run into the equation to find *k*.
+< order, square, rearrange
+## Reading graphs
+Look at the labels on the axes first, because two different kinds of graph look alike.
+
+If the x-axis is **time**, steep means fast. A straight line sloping down means the speed never changes, so it's zero order. If the x-axis is **concentration**, a flat line means zero order, a straight line through the origin means first order, and an upward curve means second order.
+< order, gradient
+## The Arrhenius equation
+This is the maths behind "hotter means faster". It joins the rate constant *k* to temperature and activation energy.
+
+You nearly always use the ln version, because it gives a straight line. Plot ln *k* going up and 1/*T* going across. The gradient is −E_a_ ÷ *R*, so multiply the gradient by −8.31 to get E_a_ in joules. Then divide by 1000 for kJ.
+< activation, ln, line, kelvin
+## The rate-determining step
+Three friends wash, dry and put away dishes. If the washer is very slow, the whole job goes at the washer's speed. Helping the others changes nothing.
+
+Reactions with several steps are the same, so only chemicals used up to and including the slow step affect the rate. If something isn't in the rate equation, it joins in after the slow step.
+< order, rate
+
+@@ kp
+## Partial pressure
+Suppose 10 people push on a door and 3 of them are wearing red. The red team gives 3/10 of the push. A gas in a mixture is the same: its partial pressure is its share of the total pressure.
+
+So find the fraction of the moles that belong to that gas, then multiply by the total pressure.
+< pressure, mole, gasvol
+## The Kp expression
+Kp is the same idea as Kc, products over reactants, but it uses partial pressures because these are gases.
+
+The long calculations always go in the same order: moles at equilibrium, then total moles, then mole fractions, then partial pressures, then Kp. A small table with one column for each gas keeps it tidy.
+< kc, ratio, equilibrium
+## What changes Kp?
+Only temperature. That feels wrong, because pressure is in the formula.
+
+When you raise the pressure, all the partial pressures go up, and for a moment the sum doesn't give Kp. The reaction then shifts until it does again. So the amounts change, but the number they settle back to is the same.
+< lechat, exo, equilibrium
+
+@@ electrode-potentials
+## Half-cells
+Dip zinc in a solution of zinc ions and some of the metal turns into ions, leaving electrons behind on the metal. Copper does the same, but less. So zinc has more spare electrons.
+
+Join the two with a wire and electrons flow from zinc to copper. The salt bridge lets ions move between the two beakers, so that charge doesn't build up and stop everything.
+< halfeq, ion, voltage, reversible
+## The standard hydrogen electrode
+You can't measure the height of a hill on its own. You measure it from sea level. The hydrogen electrode is the "sea level" for voltages, and everybody agrees to call it zero.
+
+Conditions change the voltage, so everyone also uses the same ones: 298 K, 100 kPa and 1.00 mol dm⁻³.
+< halfeq, voltage, kelvin
+## Using *E*⦵ values
+Think of each number as how much that half **wants to gain electrons**. The most positive wins and takes them. The other one has to give them up, so its equation runs backwards.
+
+The voltage of the cell is the gap between the two numbers: the more positive one minus the more negative one. If that comes out positive, the reaction can happen.
+< agents, halfeq, oilrig
+## Cell notation
+This is a short way to write down a cell without drawing it. Read it from left to right, as if you were walking through the cell. You start at one metal, go through its solution, cross the salt bridge (∥), go through the other solution and end at the other metal.
+
+A single line ∣ means the state changes, for example from a solid to a solution. Platinum is used when neither form is a solid metal, because the wire needs something to connect to.
+< state, ion, oilrig
+## Commercial cells
+A rechargeable battery is a reaction you can run backwards. In your phone, lithium ions move from one side to the other as you use it. Charging pushes them back.
+
+A fuel cell doesn't need charging. You keep feeding it hydrogen and oxygen, and it keeps going.
+< halfeq, reversible, voltage
+
+@@ acids-bases
+## Brønsted–Lowry acids and bases
+It's a game of catch, and the ball is ~H^+~. The acid throws it and the base catches it.
+
+After the catch, the base has a ball it could throw back, so it has become an acid. The thrower could now catch one, so it has become a base. That's why every acid has a partner base, which differs by one ~H^+~.
+< acid, base, proton
+## pH of a strong acid
+Concentrations of ~H^+~ are awkward little numbers such as 0.001. pH turns them into easy ones. 0.001 is 10⁻³, so the pH is 3.
+
+Each step of 1 on the scale means 10 times more or less acid. More ~H^+~ means a **lower** pH, because of the minus sign.
+
+A strong acid lets go of all its ~H^+~, so you can use its concentration directly. ~H2SO4~ has two to give, so double it.
+< log, square, weak, stdform
+## The ionic product of water, Kw
+Even pure water has a very small amount of ~H^+~ and ~OH^-~. They're on a seesaw: when one goes up, the other goes down, and multiplying them always gives the same number.
+
+That's how you find the pH of an alkali. You know [~OH^-~], so divide Kw by it to get [~H^+~], then find the pH as usual.
+< square, base, ph, stdform
+## Weak acids and Ka
+A strong acid lets go of all its ~H^+~. A weak acid keeps hold of nearly all of it. Ka tells you how good it is at letting go, so a bigger Ka means a stronger acid.
+
+You can't use the acid's concentration as [~H^+~], because most of the ~H^+~ hasn't come off. So multiply Ka by the concentration, take the square root to get [~H^+~], and then find the pH.
+
+pKa is Ka made into an easy number with a log, in the same way as pH. A smaller pKa means a stronger acid.
+< weak, equilibrium, log, square
+## Mixtures of acid and base
+The acid and the alkali fight until one runs out. All that matters is who's left at the end.
+
+Work out the moles of each, take the smaller from the bigger, and see which is left over. Then divide by the **new** volume, which is both solutions added together, and find the pH.
+< neutral, conc, kw
+## pH curves and indicators
+Add alkali to acid and the pH creeps up slowly. Then, at the point where they exactly cancel, a tiny drop makes it shoot up. That's the steep part.
+
+An indicator is only useful if it changes colour during the jump. A weak acid or a weak base makes the jump shorter, so you need to be fussier. If both are weak there's no real jump, so no indicator works.
+< titration, indicator, weak, ph
+## Buffers
+A buffer is like a sponge for acid and alkali. It holds a store of something that mops up ~H^+~ and a store of something that mops up ~OH^-~. Add a little of either and it's soaked up, so the pH hardly moves.
+
+A weak acid plus its salt works because the acid (HA) deals with added ~OH^-~, and the ~A^-~ from the salt deals with added ~H^+~. Add too much and the sponge is full.
+< weak, lechat, ka

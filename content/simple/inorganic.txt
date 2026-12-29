@@ -1,0 +1,158 @@
+@@ periodicity
+## Blocks
+The Periodic Table is a seating plan for electrons. The block tells you which kind of sub-shell the last electron went into. The two columns on the left are s, the six on the right are p and the wide middle is d.
+
+Periodicity means that the same pattern comes round again in each row, as the days of the week do.
+< subshell, shell
+## Atomic radius across Period 3
+You might expect atoms to get bigger as you add electrons, but they shrink. Each step across adds a proton too, so the centre pulls harder. The new electrons go in the same shell, so they aren't any further out. A stronger pull on the same shell drags it in.
+< nuclear, shielding, shell
+## First ionisation energy
+It gets harder to remove an electron as you go across, because the pull is stronger and the atom is smaller.
+
+There are two small dips. **Aluminium's** outer electron is in 3p, which is a bit higher in energy than magnesium's 3s, so it comes off more easily. **Sulfur** has two electrons sharing one p orbital. They repel each other, so one leaves more easily.
+< ie, subshell, orbital
+## Melting points across Period 3
+Ask what's holding each one together.
+
+Na, Mg and Al are metals, and the glue gets stronger along the row. Silicon is one giant network of covalent bonds, so it's the highest. P, S and Cl are small molecules that only stick weakly. ~S8~ is the biggest of those molecules, so it's the highest of the three. Argon is single atoms, so it's the lowest.
+< metallic, giant, vdw
+
+@@ group-2
+## Physical trends, Mg to Ba
+Going down, each atom has one more shell, like adding a layer of clothes. So the atoms get bigger, and the outer electrons are further from the pull of the nucleus. They're easier to remove.
+
+In the metal, the glue of loose electrons is further from each nucleus too, so the bonding is weaker and the melting point tends to fall.
+< shell, shielding, metallic
+## Reactions with water
+These metals react by losing their two outer electrons. Further down, those electrons are further out and easier to lose, so the reaction gets faster. Magnesium hardly does anything in cold water. Barium fizzes quickly.
+
+Each one makes hydrogen gas and a metal hydroxide. Steam has much more energy, so magnesium burns in it and makes the oxide.
+< oilrig, ie, balance
+## Solubility trends
+There are two lists that go opposite ways. Going down the group, hydroxides dissolve **more** and sulfates dissolve **less**.
+
+It's enough to remember the ends. Magnesium hydroxide barely dissolves, so it's safe to swallow for indigestion. Barium sulfate doesn't dissolve at all, so it makes a good test.
+< soluble, ion
+## Uses you must know
+Most of these are one idea: Group 2 compounds are bases, so they cancel out acids. That works in your stomach, in soil and in power station chimneys.
+
+Barium sulfate is different. Barium ions are poisonous, but this compound doesn't dissolve, so it passes through the body and shows up on an X-ray. Magnesium is used to get titanium because it's good at giving electrons away.
+< neutral, soluble, agents
+## Testing for sulfate ions
+You want to know if there's any sulfate in a solution. Barium and sulfate stick together and can't dissolve. So add barium ions, and a white solid means yes.
+
+Carbonate would also make a white solid with barium and fool you. Adding acid first destroys it. It can't be sulfuric acid, because you'd be adding sulfate yourself.
+< precipitate, spectator, iontest
+
+@@ halogens
+## Trends down the group
+Halogens need one more electron. The small ones at the top are best at grabbing it, because the pull of the nucleus is close to the edge of the atom. Going down, the atoms get bigger and the pull gets weaker, so they're less reactive.
+
+For boiling points, it's about how sticky the molecules are. Bigger molecules have more electrons and stick together better. That's why chlorine is a gas, bromine is a liquid and iodine is a solid.
+< shell, shielding, vdw, agents
+## Displacement reactions
+Think of a stronger child taking a toy from a weaker one. The toy is an electron. Chlorine is better at holding electrons than bromide or iodide ions are, so it takes one from them. They turn back into ~Br2~ (orange) or ~I2~ (brown).
+
+It never works the other way. Iodine can't take an electron from chloride.
+< agents, oilrig, spectator
+## Solid halides with concentrated sulfuric acid
+This time look at the halide ions giving electrons away. Bigger ions hold their electrons loosely, so iodide gives them up most easily and chloride hardly at all.
+
+Every one of them first does an acid reaction that makes a steamy gas (HCl, HBr or HI). Chloride stops there. Bromide goes on to give electrons to the sulfur and takes it down to ~SO2~. Iodide pushes it further, as far as sulfur and ~H2S~, which smells of bad eggs.
+< agents, oxstate, acid
+## Testing for halide ions
+Silver ions make a solid with chloride, bromide or iodide. The colour tells you which: white, cream or yellow, like milk, cream and butter.
+
+The colours are hard to tell apart, so ammonia checks it. AgCl dissolves easily, AgBr needs concentrated ammonia, and AgI doesn't dissolve at all.
+< precipitate, iontest, soluble
+## Chlorine and water
+Put chlorine in water and it reacts with itself. Half the atoms gain electrons and half lose them. One of the products, HClO, kills bacteria, so chlorine is added to drinking water.
+
+Chlorine is poisonous in large amounts, but the tiny dose used is much safer than drinking water with germs in it.
+< oxstate, oilrig, reversible
+
+@@ period-3-oxides
+## Reactions with water
+Sodium has one outer electron and it's easy to lose, so it reacts fast, even in cold water. Magnesium has two, held more tightly, so it needs steam to react quickly.
+
+Sodium makes sodium hydroxide, a strong alkali. Magnesium with steam makes magnesium oxide, a white powder.
+< ie, base, balance
+## Reactions with oxygen
+They all burn, and each one joins with oxygen to make an oxide. To get the formula, make the charges or oxidation states cancel. Oxygen is −2. Na is +1, so you need two of them: ~Na2O~. Al is +3, so it's ~Al2O3~.
+
+Learn the flame colours as pictures: yellow for sodium, blue for sulfur and bright white for magnesium and phosphorus.
+< oxstate, balance
+## Melting points of the oxides
+Start with what kind of structure it is. The metal oxides on the left are ionic, so they're hard to melt. ~SiO2~ is a giant network of strong covalent bonds, so it's hard to melt too. The rest are small molecules that only attract each other weakly, so they melt easily.
+
+~P4O10~ is the largest of those molecules, so it needs the most energy of the three.
+< ionic, giant, vdw
+## Reactions of the oxides with water
+There's one pattern going across: alkali on the left, acid on the right.
+
+Metal oxides contain ~O^2-~ ions, which grab ~H^+~ from water and leave ~OH^-~. That's alkaline. Non-metal oxides join on to water and make acids. The two in the middle don't dissolve, so the pH stays at 7.
+< ph, acid, base, soluble
+## Acid–base behaviour
+Metal oxides are bases, so they react with acids. Non-metal oxides are acids, so they react with bases. Opposites react.
+
+Aluminium oxide sits on the border and does both, so it's called amphoteric. ~SiO2~ doesn't dissolve in water, but it still reacts with a hot, strong alkali, so it counts as acidic.
+< neutral, acid, base
+
+@@ transition-metals
+## General properties
+These metals have a d sub-shell that's only partly full. That unfinished shell explains everything special about them: their colours, their different charges, and how well they work as catalysts.
+
+Their ions also attract other molecules, which bond on all round them. The molecules are ligands, and the whole thing is a complex. The number of bonds to the metal is the co-ordination number.
+< subshell, transition, dative, lonepair
+## Types of ligand
+A ligand holds on to the metal using a lone pair. Some have one hand to hold with, such as water. Some have two, and EDTA has six.
+
+Haem, the part of your blood that carries oxygen, is iron held by one large ligand with a space left for oxygen. Carbon monoxide fits in that space and holds on tighter, which is why it's poisonous.
+< lonepair, dative, complex
+## Ligand substitution
+The metal can swap its ligands for others, like changing dance partners. If the new ones are about the same size, the number round the metal stays the same. ~Cl^-~ is bigger, so only four fit.
+
+The **chelate effect:** one ligand with several hands can replace several with one hand each. That sets more separate molecules free, so things are more spread out. Entropy goes up, and the swap happens readily.
+< ligand, complex, entropy, equilibrium
+## Shapes
+The shape depends on how many ligands fit. Six make an octahedron: four round the middle, one above and one below. Four big ones make a tetrahedron. A few metals, such as platinum in cisplatin, make a flat square, and silver often makes a straight line.
+
+If two ligands of a kind are next to each other, it's *cis*. If they're on opposite sides, it's *trans*.
+< ligand, complex, isomer
+## Colour
+White light hits the solution. The electrons in the metal use up some of the colours to jump to a higher level, and the rest come through to your eye. Copper sulfate absorbs red and orange, so you see blue.
+
+The size of the jump decides which colour is absorbed. Change the metal, its charge, the ligands or the number of ligands, and the size of the jump changes, so the colour does too.
+< light, orbital, ligand
+## Variable oxidation states
+Transition metals can lose different numbers of electrons without much trouble. Each charge often has its own colour, so you can watch the change. Vanadium goes from yellow to blue to green to violet as zinc gives it electrons.
+
+In a manganate(VII) titration, purple ~MnO4^-~ goes nearly colourless as it reacts. When everything is used up, the next drop stays, so the mixture turns pale pink. It is its own indicator.
+< oxstate, agents, titration, roman
+## Catalysts
+Some catalysts are a **solid** that gases land on. The molecules stick to the surface, their bonds weaken, they react, then they float off. If something sticks and won't leave, it blocks the space. That's poisoning.
+
+Others are **dissolved** with the reactants. The metal takes an electron from one chemical and passes it to the other, so it changes charge and then changes back. That's easier than two negative ions meeting, because they repel each other.
+< catalyst, activation, surface, oxstate
+
+@@ aqueous-ions
+## Metal-aqua ions
+A metal ion in water isn't on its own. Six water molecules bond to it, all the way round. When you write ~Cu^2+(aq)~, this is what's really there: ~[Cu(H2O)6]^2+~. The colour comes from the metal and its six waters together.
+< complex, ligand, transition
+## Why are 3+ ions more acidic?
+The metal ion pulls electrons towards itself from the water molecules around it. A 3+ ion is smaller and has more charge, so it pulls harder. That weakens the O–H bonds in the water, so an ~H^+~ comes off more easily. More ~H^+~ in the solution means more acidic.
+< polar, acid, ligand, equilibrium
+## Reactions with bases
+The base takes ~H^+~ from the waters around the metal. Once enough have gone, the charge is zero and it can't stay dissolved, so you see a coloured solid.
+
+Then add more. Aluminium dissolves again in extra NaOH. Copper dissolves again in extra ammonia and goes deep blue. With carbonate, 2+ ions make a metal carbonate, but 3+ ions are acidic enough to make it fizz.
+< precipitate, base, complex, acid
+## The equations
+Don't learn them one by one. Count the charge. A 2+ ion needs to lose two ~H^+~ to become neutral, so it needs two ~OH^-~. A 3+ ion needs three.
+
+Each ~OH^-~ takes one ~H^+~ from a water on the metal, which leaves OH in its place. ~NH3~ can do the same and becomes ~NH4^+~. Only copper goes on to swap its ligands for ~NH3~.
+< complex, base, balance
+## Amphoteric aluminium hydroxide
+Amphoteric means that it reacts with both sides. Add acid and the solid takes back ~H^+~ and dissolves. Add alkali and it gives away more ~H^+~ and dissolves as well. So aluminium hydroxide is only a solid in the middle.
+< acid, base, precipitate

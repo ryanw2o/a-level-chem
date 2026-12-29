@@ -1,0 +1,70 @@
+@@ lab1
+## The idea behind it
+You want to know how strong an acid is. First you make an alkali and know exactly how strong it is, because you weighed it carefully. Then you see how much acid it takes to cancel it out.
+
+If a lot of acid is needed, the acid is dilute. If only a little is needed, it's concentrated. The indicator tells you the moment they balance.
+< conc, neutral, indicator, massmole
+@@ lab2
+## The idea behind it
+Zinc and copper sulfate react and give out heat, which warms the solution. Measure how much hotter it gets, and you can work out how much energy came out.
+
+Heat leaks away while you're measuring, like a cup of tea going cold. So you draw the cooling line backwards, to see how hot it would have got if the reaction had been instant.
+< exo, heatcap, massmole
+@@ lab3
+## The idea behind it
+The reaction makes tiny bits of yellow sulfur, which turn the liquid cloudy. When you can't see the cross, a certain amount has been made. A shorter time means a faster reaction, so 1 ÷ time is a measure of the rate.
+
+At higher temperatures, more particles hit each other hard enough to react, so the cross vanishes sooner.
+< rate, activation, precipitate
+@@ lab4
+## The idea behind it
+Each ion gives itself away with a reaction you can see: a colour, a gas or a solid. You try the tests and match the results.
+
+Order matters. Some ions can look like others, so you get rid of anything that might mislead you first. Adding acid destroys carbonate, for example.
+< iontest, precipitate, ion
+@@ lab5
+## The idea behind it
+Heating an alcohol with acid takes water out of it and leaves an alkene. The alkene boils at a lower temperature than the alcohol, so it comes off first and you can collect it.
+
+What you collect still has bits of acid and water in it. The later steps take these out one at a time.
+< alcohol, alkene, distil, yield
+@@ lab6
+## The idea behind it
+Each bottle holds a different type of molecule. The type is decided by its functional group, and each group has a reaction you can see. You're a detective ruling out suspects until only one fits.
+< functional, alkene, carbonyl, carbacid
+@@ lab7
+## The idea behind it
+**The clock:** the mixture stays colourless and then suddenly goes dark, once a fixed amount has reacted. Halve a concentration, and see if it takes twice as long. That tells you how much the rate depends on it.
+
+**The gas:** collect it and plot how much there is against time. The steepest part, at the very start, is the initial rate.
+< rate, order, conc, gradient
+@@ lab8
+## The idea behind it
+Different metals push their electrons out with different strength. Connect two, and the voltmeter shows the **difference** between the two pushes. If you know one of them, you can work out the other.
+
+The salt bridge lets ions through so that the circuit is complete.
+< voltage, halfeq, reactivity, electrolyte
+@@ lab9
+## The idea behind it
+You add alkali to an acid and watch the pH. It climbs slowly, shoots up when the acid is used up, then levels off.
+
+Go halfway to that jump. There, half of the acid has been turned into its salt, so there are equal amounts of both. At that point the pH is the same number as the pKa.
+< ph, weak, ka, titration
+@@ lab10
+## The idea behind it
+You join two molecules to make aspirin, but the crystals come out dirty. To clean them, dissolve them in as little hot liquid as you can, then cool it. The aspirin turns back into crystals, and the dirt is left behind.
+
+A pure solid melts sharply at one temperature. If it melts slowly over a range, and too low, it isn't pure.
+< ester, soluble, yield, massmole
+@@ lab11
+## The idea behind it
+Dissolved metal ions have water molecules bonded round them. A base takes ~H^+~ off these waters, and a coloured solid appears. Its colour is the first clue to the metal.
+
+Adding extra is the second clue, because some of the solids dissolve again.
+< complex, precipitate, base, transition
+@@ lab12
+## The idea behind it
+The liquid soaks up the plate and carries the drugs with it. Each one sticks to the plate by a different amount, so they travel different distances and the mixture separates.
+
+If a spot from the tablet has gone exactly as far as a spot from a pure drug, they're probably the same thing.
+< chroma, soluble

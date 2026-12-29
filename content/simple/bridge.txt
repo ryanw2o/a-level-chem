@@ -1,0 +1,215 @@
+@@ recap-gcse
+## Formulae you must know by heart
+Think of charges as money that has to add up to zero. ~Al^3+~ brings +3 and ~SO4^2-~ brings −2, so one of each doesn't cancel. Two aluminiums (+6) and three sulfates (−6) do. That gives ~Al2(SO4)3~.
+
+A quick way is to swap the numbers over: the 3 from Al goes to ~SO4~, and the 2 from ~SO4~ goes to Al. Then cancel down if both numbers divide by the same thing. ~Mg2O2~ becomes ~MgO~.
+< ion, formula
+## Balancing and ionic equations
+Balancing is like checking a recipe. Whatever atoms go in have to come out, so you add big numbers in front until both sides match.
+
+An ionic equation shows only what really changes. When hydrochloric acid meets sodium hydroxide, the ~Na^+~ and ~Cl^-~ ions are just watching. They start in the water and end in the water. The only real event is ~H^+~ meeting ~OH^-~ to make water.
+< formula, ion, state
+## The mole
+You can't count atoms one by one, so chemists weigh them. It's like a bank weighing bags of coins to find how many there are.
+
+One mole of anything weighs its Mr in grams. Carbon has a mass of 12, so 12 g is one mole, and 24 g is two moles. That's all the formula says: **moles = the mass you have ÷ the mass of one mole**.
+
+To use an equation, go mass → moles, use the ratio, then go moles → mass.
+< mr, ratio
+## Bonding in three lines
+All three types are about where the outer electrons go.
+
+- **Ionic:** one atom gives and the other takes. Opposite charges then stick together.
+- **Covalent:** neither will give, so they share.
+- **Metallic:** all the atoms put their outer electrons into one shared pool.
+
+Boiling water is like a crowd of couples walking away from each other. The couples (the ~H2O~ molecules) stay together. Only the crowd breaks up.
+< shell, ion
+## Oxidation, reduction and electrolysis
+Electrons get passed from one thing to another. The one that loses them is oxidised and the one that gains them is reduced.
+
+In electrolysis, a power supply does the passing. Positive ions go to the negative electrode (the cathode) and are given electrons. Negative ions go to the positive electrode (the anode) and have electrons taken away.
+< ion, oilrig
+## Rates and equilibrium
+Particles have to crash into each other hard enough to react. Anything that causes more crashes, or harder ones, speeds the reaction up.
+
+For equilibrium, picture people walking both ways through a door. If 10 go in and 10 come out each minute, the number inside stays the same even though people are still moving. If you change something, the balance moves to work against your change.
+< activation, reversible, exo
+
+@@ transition-metals-intro
+## Where they are
+Look at the wide, low block in the middle of the Periodic Table. Those are the transition metals. They're the metals you meet every day, such as iron, copper and nickel.
+< atom
+## Compared with Group 1
+Group 1 metals are soft, light and react quickly. You can cut sodium with a knife, and it fizzes in water. Transition metals are what you probably picture when you hear "metal": hard, heavy, strong and slow to react.
+< metallic, reactivity
+## Three characteristic properties
+Transition metals do three things that Group 1 and Group 2 metals don't.
+
+1. They can have more than one charge. Iron can be ~Fe^2+~ or ~Fe^3+~, but sodium is only ever ~Na^+~.
+2. Their compounds are coloured. Sodium compounds are usually white.
+3. They make good catalysts, so they're used to speed up reactions in industry.
+< ion, catalyst
+## From name to formula
+The number in brackets tells you the charge. Iron(III) is ~Fe^3+~. Then you make the charges cancel, just as for any other ionic compound. Each ~Cl^-~ is −1, so ~Fe^3+~ needs three of them: ~FeCl3~.
+< ion, formula
+
+@@ materials
+## Nanoparticles
+Cut a potato into chips and you get much more outside for the same amount of potato. Nanoparticles are the extreme version. They're so small that a lot of their atoms are on the surface.
+
+Reactions happen at surfaces, so a tiny amount of a nanoparticle catalyst can do the job of a much bigger lump.
+< surface, stdform
+## Corrosion
+Rust needs two things, oxygen and water. Take either one away and iron can't rust, which is why paint and grease work.
+
+**Sacrificial protection** is like a bodyguard. You attach a more reactive metal, such as zinc, to the iron. The zinc gives up its electrons first, so it corrodes and the iron doesn't, even if the coating gets scratched.
+< oilrig, reactivity
+## Alloys worth knowing
+In a pure metal the atoms are in neat layers that slide over each other, so it bends easily. An alloy has atoms of a different size mixed in. They spoil the neat layers, so the layers can't slide as well and the metal is harder.
+< metallic, lattice
+## Glass, ceramics and composites
+A **composite** is two materials working as a team. In fibreglass, thin glass fibres give strength and plastic holds them in place. Reinforced concrete uses steel bars in the same way.
+
+Glass and ceramics are both made by heating raw materials from the ground. Changing the ingredients changes the properties, so borosilicate glass can take more heat than window glass.
+< giant
+## Two kinds of polymer
+Think of a bowl of spaghetti. The strands are tangled, but you can pull them apart. That's a **thermosoftening** polymer: heat it and the chains slide, so it melts.
+
+Now glue the strands together wherever they touch. That's a **thermosetting** polymer. The glue is strong covalent bonds, so heating doesn't melt it.
+< monomer, covalent, imf
+
+@@ yield-atom-economy
+## Percentage yield
+A recipe should make 12 biscuits. You drop three and end up with 9. Your yield is 9 ÷ 12 × 100 = 75%.
+
+In chemistry the "12" comes from the balanced equation and the "9" is what you weigh at the end. You lose some because it sticks to equipment, the reaction doesn't finish, or something else is made as well.
+< massmole, ratio, percent
+## Atom economy
+This isn't about how careful you are. It asks how much of what you put in was ever going to become the thing you want.
+
+If you cut circles out of a sheet of pastry, the scraps are waste even if you do it perfectly. A reaction with only one product has no scraps, so its atom economy is 100%.
+< mr, balance, percent
+## Why industry cares
+Waste costs money twice: you paid for the raw materials, then you pay to get rid of what you didn't want. So a company looks for reactions with few scraps (high atom economy) that also work well in practice (high yield). If the scraps can be sold, it matters less.
+< yield
+
+@@ solutions-gases
+## Concentration in mol dm⁻³
+Think of squash. More squash in the same glass is stronger. Concentration is the number of moles in each litre.
+
+So the moles you have = how strong it is × how much of it you've got: *n* = *c* × *V*. The usual slip is the volume. Litres and dm³ are the same thing, so divide cm³ by 1000 first. 25 cm³ is 0.025 dm³.
+< mole, volume, rearrange
+## Volumes of gases
+Gas particles are so far apart that their own size hardly matters. What counts is how many there are. One mole of any gas fills 24 dm³ at room temperature and pressure, whether it's light hydrogen or heavy carbon dioxide.
+
+So the number of moles is the volume in dm³ ÷ 24.
+< mole, volume
+## How to do a titration
+You have some alkali and want to know how strong it is. You drip in acid that you do know the strength of until the two exactly cancel out. The indicator changes colour at that moment.
+
+The first try is quick, to see roughly where it changes. Then you repeat it slowly, going drop by drop near the end, until you get results that agree closely.
+< neutral, indicator, conc
+## Titration calculations
+There are always three steps. Find the moles of the solution you know everything about. Use the equation to turn that into moles of the other one. Then divide by its volume to get its concentration.
+
+If you're stuck, write what you know under each substance in the equation. The one with both a volume and a concentration is where you start.
+< conc, ratio, volume
+
+@@ cells-fuel-cells
+## Simple cells
+Two metals want to lose electrons, but one wants to more than the other. Join them with a wire and the keener one pushes its electrons across. Moving electrons are an electric current.
+
+The bigger the difference between the metals, the bigger the push, so the bigger the voltage. Two pieces of the same metal push equally, so nothing happens.
+< reactivity, electrolyte, voltage
+## Hydrogen fuel cells
+A battery runs out when the chemicals inside are used up. A fuel cell keeps being fed, like a car that's filled up while you drive.
+
+Hydrogen gives up electrons on one side and oxygen takes them on the other. The electrons go round a wire in between and do useful work on the way. All that's left is water.
+< oilrig, voltage
+## Combining half-equations
+One half-equation gives electrons and the other takes them. No electrons can be left over, so the numbers must match.
+
+If one gives 2 and the other needs 4, do the first one twice. Then add everything up and cross out anything that's on both sides.
+< halfeq, balance
+
+@@ organic-intro
+## The language
+Organic chemistry is about molecules built on carbon. Their names work like a code. The start tells you how many carbons there are, and the end tells you what family it's in. Prop**an**e is 3 carbons with only single bonds. Prop**en**e is 3 carbons with a double bond.
+
+A homologous series is one of these families. Each member has one more ~CH2~ than the last, and they all react in the same way.
+< bonds4, covalent
+## Alkenes
+A double bond is like two people holding both hands. They can let go with one hand to hold on to someone new, and still stay joined by the other. That's addition: the double bond opens up and each carbon picks up a new atom.
+
+Bromine water does this. The orange bromine gets used up, so the colour goes.
+< alkane, bonds4
+## Alcohols
+Swap one H on an alkane for –OH and you have an alcohol. The –OH is the part that reacts. It also lets small alcohols mix with water, because water has O–H bonds too.
+< functional, alkane
+## Carboxylic acids
+These have –COOH at the end of the chain. The H on the oxygen can come off as ~H^+~, which is what makes them acids. Only a few molecules let go of it at any one time, so they're weak acids. That's why vinegar is safe on chips.
+< acid, weak, functional
+## Esters
+An acid and an alcohol click together and a water molecule drops out. The new molecule is an ester, and many of them smell of fruit.
+
+For the name, the alcohol gives the first word and the acid gives the second. **Ethan**ol and **ethano**ic acid make **ethyl ethanoate**.
+< alcohol, carbacid, catalyst
+
+@@ polymers-intro
+## Addition polymers
+Picture a line of people with their arms folded. Each one unfolds their arms and takes the hand of the person on each side, making a long chain. The folded arms are the double bond. When it opens, each molecule can join to two neighbours.
+
+Nothing is left over, because no atoms were thrown away.
+< alkene, bonds4
+## Condensation polymers
+Here each molecule has something reactive at both ends, like a train carriage with a hook at each end. Each time two hook together, a small molecule such as water drops out.
+
+You need two hooks on each one. A molecule with only one would end the chain.
+< functional, ester
+## Amino acids and proteins
+An amino acid is a carriage with two different hooks, an amine at one end and an acid at the other. The amine of one joins to the acid of the next, so they make long chains. Changing the order of the amino acids gives a different protein, as letters make different words.
+< functional, condensation
+## DNA and other natural polymers
+Living things make polymers too. Starch is lots of glucose joined up. Protein is lots of amino acids. DNA is two long chains twisted round each other, made from four different units, and their order stores the instructions for the body.
+< monomer
+
+@@ ion-tests
+## Flame tests
+Heating a metal ion gives its electrons extra energy. When they drop back, they give that energy out as light. Each metal gives its own colour, so the flame works like a signature.
+< ion, shell
+## Metal hydroxides
+Adding sodium hydroxide gives the metal ion some ~OH^-~ to join with. Many of these new compounds can't dissolve, so a solid appears. Its colour tells you the metal: blue for copper(II), green for iron(II) and brown for iron(III).
+
+Three ions give a white solid. To find aluminium, add more sodium hydroxide, because only that one dissolves again.
+< ion, precipitate, soluble
+## Negative ions
+Each test makes something you can see.
+
+- **Carbonate** with acid gives carbon dioxide, so it fizzes.
+- **Sulfate** with barium makes a white solid that can't dissolve.
+- **Halides** with silver make solids that are white, cream or yellow.
+
+The acid you add first gets rid of any carbonate, which could give a false result.
+< ion, precipitate
+## Instrumental methods
+Machines do the same job as your eyes in a flame test, but better. They split the light into separate lines, compare them with known metals, and measure how bright they are. This works even when a sample is tiny or is a mixture.
+< iontest
+## Gas tests to remember
+Link each test to what the gas does. Hydrogen burns, so it pops. Oxygen helps things burn, so a glowing splint relights. Carbon dioxide makes a white solid in limewater. Chlorine is a bleach, so it takes the colour out of damp litmus.
+< precipitate
+
+@@ haber
+## The reaction
+Nitrogen from the air and hydrogen are turned into ammonia. The trouble is that ammonia also falls apart again, so you never get it all at once.
+
+The factory gets round this. It cools the mixture so that ammonia turns to liquid and is taken away, then sends the leftover nitrogen and hydrogen round again.
+< reversible, exo, catalyst
+## Why those conditions?
+You want lots of ammonia and you want it quickly, but these two wishes clash. Cool conditions give more ammonia, but very slowly. Hot conditions are fast but give less. So 450 °C is a deal in the middle.
+
+High pressure helps with both, but strong pipes and pumps cost a lot, so 200 atmospheres is enough.
+< lechat, rate, exo
+## NPK fertilisers
+Plants need nitrogen (N), phosphorus (P) and potassium (K) to grow, and crops take these out of the soil. Fertiliser puts them back. The compounds have to dissolve in water so that roots can take them in.
+< soluble, neutral

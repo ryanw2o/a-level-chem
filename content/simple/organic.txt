@@ -1,0 +1,322 @@
+@@ organic-intro-alevel
+## Types of formula
+These are different ways to describe the same molecule, from a rough count to a full picture. The molecular formula is a list of parts. The displayed formula is the full diagram with every bond.
+
+The skeletal formula is the quick sketch. Every corner and every end of the zigzag is a carbon. You don't draw the H atoms on carbon, but you know they're there because each carbon has four bonds.
+< bonds4, formula, functional
+## IUPAC naming
+A name is like an address. The middle says how long the main street is (the longest chain), the end says what kind of place it is (the functional group), and the numbers say which house things are at.
+
+In 2-methylpropan-1-ol, propan means 3 carbons, -1-ol is an –OH on carbon 1, and 2-methyl is a ~CH3~ branch on carbon 2. Count from the end that gives the main group the lowest number.
+< naming, functional, alkane
+## Curly arrows
+A curly arrow tells the story of two electrons moving. The tail shows where they are now, and the head shows where they're going.
+
+So the tail has to be on some electrons: a lone pair or a bond. It can never start at a + sign or a bare ~H^+~, because there are no electrons there to move. Electrons go from where there are plenty to where they're wanted.
+< lonepair, covalent, polar
+## Structural isomers
+Give two people the same box of bricks and they can build different things. Isomers have the same atoms joined up differently.
+
+You can change the shape of the chain, move the group along to another carbon, or make a different group altogether. If you can turn one drawing into the other just by flipping it over, it's the same molecule and not an isomer.
+< formula, bonds4, functional
+## Stereoisomers and E/Z
+A single bond can spin like a wheel, but a double bond is locked. So groups on each side of a C=C are stuck where they are, and two different versions can exist.
+
+To name them, look at each carbon of the C=C and pick its more important group. That's the one whose atom has the bigger atomic number. Same side is **Z** ("on ze zame zide") and opposite sides is **E**.
+
+If either carbon has two groups the same, there's only one version.
+< alkene, isomer, atom
+
+@@ alkanes
+## Fractional distillation
+Crude oil is a mix of chains of many lengths. Long chains stick to each other more, like long spaghetti, so they need more heat to boil.
+
+The column is hot at the bottom and cooler at the top. Vapour rises until it reaches a level cool enough to turn it back into liquid. Long chains do that low down and short ones get nearer the top. No covalent bonds break, so it's only sorting.
+< hydrocarbon, imf, vdw
+## Cracking
+There's too much of the long chains and not enough of the short ones that make petrol and plastics. Cracking snaps long ones into shorter ones.
+
+There aren't enough H atoms for all the pieces to be alkanes, so some have to be alkenes. Check that the C and H atoms add up to the same on both sides.
+< alkane, alkene, balance, catalyst
+## Combustion and pollution
+With plenty of oxygen, a fuel burns completely to carbon dioxide and water. With too little, it only gets part of the way and makes carbon monoxide or soot. Carbon monoxide is poisonous.
+
+Nitrogen oxides don't come from the fuel. The engine is so hot that nitrogen and oxygen from the air react with each other. A catalytic converter turns the harmful gases into less harmful ones.
+< hydrocarbon, balance, catalyst
+## Chlorination of methane
+It's like a game of tag that never stops. Light splits a ~Cl2~ into two single Cl atoms, each with an unpaired electron, and they want another one badly.
+
+One grabs an H from methane and leaves a ~CH3~ that's now "it". That grabs a Cl from another ~Cl2~, which leaves a new Cl that's "it". Round it goes. It only stops when two that are "it" meet and pair up.
+
+In every middle step, one radical goes in and one comes out.
+< radical, alkane, covalent
+
+@@ halogenoalkanes
+## Nucleophilic substitution
+The halogen pulls the shared electrons towards itself, so the carbon it's on is slightly positive. Something with a spare pair of electrons is attracted to that carbon. It moves in, and the halogen is pushed out and takes its electrons with it.
+
+It's a swap. ~OH^-~ gives an alcohol, ~CN^-~ gives a nitrile and ~NH3~ gives an amine.
+< halo, polar, nucleophile, curly
+## Rate of reaction
+The halogen has to come off, so the bond holding it has to break. A weak bond breaks more easily. Iodine is a big atom with a long, weak bond, so iodoalkanes are fastest.
+
+You might guess that the most polar bond (C–F) would win, but experiments show that bond strength matters more.
+< bondenergy, polar, precipitate
+## Elimination
+The same two chemicals can do two different things. ~OH^-~ can attack the carbon and swap places with the halogen. Or it can pull an H off the carbon next door. Then the halogen leaves as well and a double bond forms.
+
+Water and gentle warming help the swap. Ethanol and heat help the double bond form.
+< halo, alkene, base, primary
+## Ozone depletion
+Ozone, high in the air, is like sunscreen for the Earth. CFC gases drift up there, and strong sunlight knocks a chlorine atom off them. That single Cl breaks up an ozone molecule, and then gets free again to break up another.
+
+One chlorine atom can do this thousands of times, because it's a catalyst. That's why CFCs were banned.
+< radical, catalyst, halo
+
+@@ alkenes
+## Electrophilic addition
+The double bond is a cloud of electrons sticking out from the molecule. Things that are short of electrons are attracted to it.
+
+With HBr, the double bond grabs the H, and the H–Br bond breaks. One carbon is now short of electrons, so it's positive. The ~Br^-~ that was left behind moves in and bonds there. Two steps, and both parts have been added.
+< alkene, electrophile, polar, curly
+## Major and minor products
+The H can go on either end of the double bond, so there are two possible products. The first step makes a positive carbon, and that's unstable. Neighbouring carbon groups help by pushing some electrons its way.
+
+More neighbours means more help, so the positive charge prefers the carbon with the most carbons attached. The Br ends up there, and that's what you get most of.
+< carbocation, primary, electrophile
+## Addition polymers
+Each double bond opens so the molecules can link in a long chain. To draw the repeating unit, take the monomer, change the double bond to a single one, and draw a bond sticking out through the bracket on each side. The other groups stay where they are.
+
+The finished chain has only strong, non-polar bonds, so hardly anything attacks it. It's useful for bags and bottles, and a problem when you throw them away.
+< monomer, alkene, vdw
+
+@@ alcohols
+## Making ethanol
+There are two ways. Yeast can turn sugar into ethanol, as in brewing. It's slow and the ethanol isn't pure, but it uses plants, which can be grown again. Or steam can be added to ethene from crude oil. That's fast and pure, but the oil will run out.
+
+**Carbon neutral** means that the ~CO2~ given out is balanced by the ~CO2~ the plants took in. It isn't quite true in real life, because tractors, fertiliser and transport use fuel too.
+< alcohol, alkene, reversible, distil
+## Oxidation
+Oxidising an alcohol takes H off the –OH and off the carbon it's joined to, which leaves a C=O.
+
+- A primary alcohol becomes an aldehyde, and then a carboxylic acid if you let it carry on. To stop at the aldehyde, let it boil off straight away (distil). To go all the way, keep it in (reflux).
+- A secondary alcohol becomes a ketone and stops.
+- A tertiary alcohol has no H on that carbon, so nothing happens.
+
+Orange turning green means it worked.
+< primary, alcohol, oilrig, reflux
+## Elimination
+Take an –OH off one carbon and an H off the carbon next to it, and they leave together as water. The two carbons use the spare electrons to make a double bond. So alcohol → alkene + water. The acid is a catalyst, which helps the –OH leave.
+< alcohol, alkene, catalyst, distil
+
+@@ organic-analysis
+## Test-tube reactions
+Each group has one reaction that you can see. It's detective work. Bromine water losing its colour means C=C. Fizzing with a carbonate means an acid. A silver mirror means an aldehyde. Orange to green with dichromate means something that can be oxidised.
+
+One test alone may not be enough, so use a second to rule things out.
+< functional, alkene, carbonyl, carbacid
+## High resolution mass spectrometry
+Two different molecules can both weigh "about 60". A better balance might show that one is 60.021 and the other is 60.058. Then you can tell which is which.
+
+That works because real atoms don't weigh exact whole numbers, so each formula has its own exact total.
+< massspec, mr, molion
+## Infrared spectroscopy
+Bonds are like tiny springs that are always vibrating. Each kind of bond takes in infrared at its own frequency. Shine infrared through a sample, and the dips in the graph show which bonds are there.
+
+Look for two things first: a sharp dip near 1700 means C=O, and a wide one above 2500 usually means O–H. The messy part below 1500 is a fingerprint. It's different for every molecule, so you compare it with a database.
+< covalent, functional, carbonyl
+
+@@ optical-isomerism
+## Chiral carbons
+Your hands have the same fingers in the same order, but a left glove won't fit your right hand. They're mirror images that don't match.
+
+A carbon with four **different** groups is like that. The groups can be arranged in two ways, and each is the mirror image of the other. If two of the groups are the same, the two versions match and there's only one molecule. To find a chiral carbon, look for one with four single bonds and four different things on it.
+< bonds4, isomer
+## Optical activity
+The two mirror-image forms are nearly identical. They melt at the same temperature and react in the same way. The difference shows with a special kind of light that vibrates in only one direction. One form twists it to the right and the other twists it to the left.
+
+Mix equal amounts and the twists cancel, so nothing shows. That's a racemic mixture.
+< enantiomer, chiral
+## Why racemates form
+A C=O group is flat, like a sheet of paper. Something attacking it can come from above or from below, and both are equally likely. From above you get one hand, and from below you get the other. Like flipping a coin a huge number of times, you end up with half of each.
+< carbonyl, nucleophile, enantiomer
+
+@@ aldehydes-ketones
+## Oxidation
+Both have a C=O. In an aldehyde it's at the end of the chain, so that carbon has an H on it. That H lets it be oxidised to an acid. In a ketone the C=O is in the middle with a carbon on each side, so there's no H and nothing happens.
+
+The two tests use metal ions that take the electrons. Silver ions turn into a silver mirror, and blue copper(II) ions turn into a red solid.
+< carbonyl, oilrig, carbacid
+## Reduction
+This is oxidation played backwards. Alcohols are oxidised to aldehydes and ketones, and ~NaBH4~ turns them back.
+
+It works by giving ~H^-~, an H with a pair of electrons. The carbon in C=O is slightly positive, so it attracts the ~H^-~. Then the O picks up an ~H^+~ to finish the –OH.
+< carbonyl, nucleophile, primary, polar
+## Adding cyanide
+It's the same story with ~CN^-~ in place of ~H^-~. It attacks the slightly positive carbon and the O becomes –OH. Because ~CN^-~ brings its own carbon, the chain gets one longer.
+
+If the new carbon ends up with four different groups, you get equal amounts of both mirror images. That's because ~CN^-~ can attack the flat C=O from either side.
+< nucleophile, carbonyl, chiral, nitrile
+
+@@ carboxylic-acids
+## Carboxylic acids
+The –COOH group can let go of an ~H^+~, so these are acids. They're weak, because most molecules keep hold of it. But they're still strong enough to make a carbonate fizz, and that's how you test for them. Alcohols don't do this.
+< weak, carbacid, neutral
+## Esters
+**Making one:** an acid and an alcohol join and water drops out. It goes both ways, so you never get it all.
+
+**Breaking one (hydrolysis):** put the water back in. With acid you get the acid and alcohol back, but not completely. With sodium hydroxide it goes all the way, and you get the salt of the acid.
+
+Fats are big esters. Break them with alkali and you get soap. Swap the alcohol part for methanol and you get biodiesel.
+< ester, reversible, alcohol, hydrolysis
+## Acylation
+Carboxylic acids are slow to react, so chemists use a more reactive version. An acyl chloride has a Cl where the –OH would be. The C=O carbon has two atoms pulling electrons off it, so it's strongly attractive to anything with a lone pair.
+
+Something adds on, then ~Cl^-~ leaves. That's why it's called addition–elimination. The acid anhydride used for aspirin does the same job, but it's cheaper, safer and doesn't make HCl fumes.
+< nucleophile, carbonyl, polar, ester
+
+@@ aromatic
+## The structure of benzene
+You might draw benzene with three double bonds and three single ones in turn. But real measurements show that all six bonds are the same length, somewhere in between.
+
+So the extra electrons aren't in three fixed places. They're shared by all six carbons, like a ring of jam spread evenly on top of a doughnut and underneath it. Spreading them out makes the molecule more stable than you'd expect.
+< delocalised, bonds4, orbital, skeletal
+## Why substitution and not addition?
+The spread-out ring of electrons is what makes benzene so stable. Adding something would break the ring for good, so benzene avoids it.
+
+In a swap, an H leaves and something new takes its place. The ring is broken for only a moment and then goes back to how it was.
+< benzene, electrophile, alkene
+## Nitration
+You want to put ~NO2~ on the ring. Nitric acid alone isn't attractive enough, so sulfuric acid turns it into ~NO2^+~, which badly wants electrons.
+
+The ring gives it a pair to make a bond. Then an H drops off as ~H^+~, and its electrons go back into the ring. The sulfuric acid is made again at the end, so it's a catalyst.
+< benzene, electrophile, curly, acid
+## Friedel–Crafts acylation
+It's the same swap, but this time a carbon group goes on the ring. That's useful, because it's hard to join carbon to benzene in other ways.
+
+~AlCl3~ pulls a ~Cl^-~ off the acyl chloride. What's left has a positive carbon, and the ring attacks that. It has to be dry, because water would react with the ~AlCl3~ and the acyl chloride first.
+< benzene, electrophile, carbonyl, catalyst
+
+@@ amines
+## Preparation
+An amine is ammonia with one H swapped for a carbon group. You can make one in two ways.
+
+1. Swap the halogen on a halogenoalkane for ~NH3~. The trouble is that the product can react again, so use lots of ammonia.
+2. Add hydrogen to a nitrile. Only one product can form, so it's cleaner. The chain has gained a carbon, too.
+
+For a benzene ring, start with ~-NO2~ and take the oxygens off using tin and acid.
+< halo, nucleophile, nitrile, benzene
+## Base strength
+A base catches ~H^+~. Amines catch it with the lone pair on nitrogen, so ask how free that lone pair is.
+
+Carbon chains push electrons towards the N, so the lone pair is easier to give. That's a stronger base than ammonia. In phenylamine, the lone pair gets drawn into the ring's shared electrons, so it's busy, and that makes it weaker.
+< base, lonepair, amine, benzene
+## Nucleophilic properties
+The same lone pair can attack a slightly positive carbon. So an amine can react with a halogenoalkane and get another carbon group. It still has a lone pair, so it can do it again, until the N has four groups and no lone pair left.
+
+You control where it stops. With lots of ammonia, most halogenoalkane molecules meet ammonia first, so you mostly get the first product.
+< nucleophile, halo, primary, lonepair
+
+@@ polymers
+## Condensation polymers
+Each molecule has a reactive group at both ends. An acid end meets an alcohol or an amine end, water drops out, and they're joined. The other ends are still free, so the chain keeps growing.
+
+Acid + alcohol gives a poly**ester**. Acid + amine gives a poly**amide**. To find the monomers, cut the single bond between the C=O carbon and the O or N next to it. Then put –OH back on the C=O side and H back on the other side.
+< condensation, carbacid, amine, monomer
+## Forces between chains
+Think of ropes lying side by side. If they're smooth they slide apart, but if they're covered in Velcro they hold together. Polyamides have N–H and C=O groups all along them, which hydrogen bond to the next chain. That's the Velcro. Polyesters have weaker Velcro, and poly(ethene) has hardly any.
+< vdw, hbond, polar
+## Biodegradability
+To break a chain up, something has to attack it. Attackers look for slightly positive carbons. A polyester or a polyamide has these at every link, so water can slowly cut it up. A poly(alkene) is all C–C and C–H, with nothing to aim at, so it lasts for hundreds of years.
+< polar, nucleophile, hydrolysis
+## Disposal
+There's no perfect answer. Burying is cheap but fills up land. Burning gives useful energy but also ~CO2~ and sometimes poisonous gases. Recycling saves oil, but somebody has to collect it, sort it and clean it. For exam questions, give good points and bad points.
+< monomer
+
+@@ amino-acids-dna
+## Amino acids
+An amino acid has an acid end and a base end, so it reacts with itself. The acid end gives its ~H^+~ to the amine end. Now one end is − and the other is +. That's a zwitterion.
+
+Add acid and there's plenty of ~H^+~, so the − end takes one and the whole thing is positive. Add alkali and ~H^+~ is taken away, so the whole thing is negative.
+< acid, base, amine, carbacid
+## Proteins
+Think of an old telephone cord.
+
+- **Primary:** the order of the amino acids, like letters in a sentence.
+- **Secondary:** parts of the chain coil up or fold into sheets, held by hydrogen bonds.
+- **Tertiary:** the whole thing folds into a lump with a definite shape, held by bonds between the side groups.
+
+The shape matters most, because it decides what the protein can do.
+< aminoacid, condensation, hbond
+## Enzymes
+An enzyme has a dent in it, the active site. Only a molecule with the right shape fits, as a key fits a lock. Molecules have handedness, so usually only one of two mirror images fits.
+
+An inhibitor is a wrong key that gets stuck in the lock. While it's there, the right key can't get in, so the reaction stops. Many medicines work like this.
+< protein, catalyst, enantiomer
+## DNA
+DNA is a twisted ladder. The sides are made of sugar and phosphate, over and over. The rungs are pairs of bases. A always pairs with T, using 2 hydrogen bonds, and C always pairs with G, using 3.
+
+Because the pairs are fixed, one side tells you what the other must be. That's how the instructions get copied.
+< hbond, condensation, monomer
+## Cisplatin
+Cancer cells grow by copying their DNA over and over. Cisplatin sticks to the DNA like a staple across the pages of a book. The DNA bends and can't be copied, so the cell can't divide.
+
+It can't tell which cells are cancer cells, so healthy cells that divide quickly, such as hair cells, are harmed as well.
+< ligand, complex, dative
+
+@@ organic-synthesis
+## What makes a good route?
+Every extra step loses some product, like carrying water in leaky buckets. If each step keeps 80%, then after three steps you have only about half.
+
+So a good route is short, wastes few atoms, and avoids dangerous chemicals and solvents that would have to be thrown away.
+< yield, percent
+## How to plan
+It's like planning a journey with a map of reactions. Look at where you want to finish and ask, "what's one step away from here?" Keep going back until you reach what you started with.
+
+Count the carbons first. If the target has one more, you need a cyanide step. That narrows it down a lot.
+< functional, nitrile, naming
+## Aliphatic reactions
+Each row is a road from one family to another. The halogenoalkane is the big crossroads: you can get to alcohols, amines, nitriles and alkenes from it.
+
+Don't try to learn it all in one go. Learn the roads out of one family, then test yourself, then move on. The [synthesis map](../synthesis.html) lets you practise.
+< halo, alkene, alcohol, nitrile
+## Aromatic reactions
+There are only a few roads starting from benzene. Put ~NO2~ on it, or put a carbon group on it. After that, ~NO2~ can be turned into ~NH2~.
+
+These two starts both need a very strong electrophile, because benzene doesn't react easily. That's why the conditions are harsh acids or dry ~AlCl3~.
+< benzene, electrophile, amine
+
+@@ nmr
+## The basics
+NMR lets you listen to atoms. Put a molecule in a strong magnet and send in radio waves, and each kind of H (or ~^{13}C~) answers at its own place on a scale. The place depends on its neighbours. Being near a greedy atom such as oxygen moves it further along.
+
+TMS is the zero mark on the ruler. It gives one clear peak, out of the way of nearly everything else.
+< electroneg, isotope, covalent
+## Carbon-13 NMR
+Count the **different kinds** of carbon, not the number of carbons. Stand on each one and look around. If two of them see exactly the same view, they count as one.
+
+In propanone, the two ~CH3~ groups are the same, and the C=O carbon is different, so there are 2 peaks. Then use the data sheet to see what each peak could be.
+< environment, isomer
+## Proton NMR
+You get four clues about the hydrogens.
+
+1. **How many peaks:** how many different kinds of H.
+2. **Where:** what each is next to.
+3. **How big (integration):** how many H of each kind, as a ratio.
+4. **How it's split:** how many H are on the carbon next door. Count the points on the peak and take away 1.
+
+So a peak split into 3 has 2 H next door. H on an –OH doesn't usually split others or get split.
+< environment, ratio, naming
+
+@@ chromatography
+## Rf values
+It's a race up a sheet. Each substance is carried by the moving liquid, but it also keeps sticking to the plate. The ones that stick less go further.
+
+Rf is how far it got compared with how far the liquid got. Half as far is 0.5. It's always between 0 and 1. The same substance always gives the same number if the liquid and the plate are the same.
+< chroma, polar, soluble
+## Retention time
+It's the same race, but down a tube, and this time you use a stopwatch. Each substance comes out at its own time. The ones that stick more to the inside of the tube come out later. A bigger peak means that there was more of it.
+< chroma
+## GC–MS
+Two runners can finish at almost the same time, so a time alone may not tell you who's who. So as each one crosses the line, you take its photo. The mass spectrometer is the camera, and a computer matches each photo with ones it has stored.
+< chroma, massspec

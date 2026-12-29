@@ -1,0 +1,126 @@
+# key | Name shown | Plain explanation | topic#section to link to
+atom | Atom | The tiny building block of everything. It has a small centre, the nucleus, made of protons (+) and neutrons (no charge). Electrons (−) move around the nucleus. | atomic-structure#fundamental-particles
+ion | Ion | An atom, or a group of atoms, with a charge. Losing electrons makes it positive and gaining electrons makes it negative. | recap-gcse#formulae-you-must-know-by-heart
+isotope | Isotopes | Atoms of the same element with different numbers of neutrons, so they have different masses. | atomic-structure#fundamental-particles
+shell | Electron shells | Electrons sit in layers around the nucleus. The first shell holds 2 and the second holds 8. The outer shell decides how an element reacts. | atomic-structure#electron-configuration
+subshell | Sub-shells | Each shell is split into smaller parts called s, p and d. They hold up to 2, 6 and 10 electrons. | atomic-structure#electron-configuration
+orbital | Orbital | A region that can hold up to two electrons. An s sub-shell has one orbital, p has three and d has five. | atomic-structure#electron-configuration
+nuclear | Nuclear charge | The pull of the protons in the nucleus. More protons means a stronger pull on the electrons. | atomic-structure#ionisation-energy
+shielding | Shielding | Inner electrons get in the way, so the outer electrons feel less of the pull from the nucleus. | atomic-structure#ionisation-energy
+ie | Ionisation energy | The energy it takes to pull an electron off each atom in one mole of gaseous atoms. A high value means the electron is held tightly. | atomic-structure#ionisation-energy
+formula | Reading a formula | Small numbers count the atom or bracket just before them. ~Al2(SO4)3~ has 2 Al, 3 S and 12 O. | recap-gcse#formulae-you-must-know-by-heart
+balance | Balancing an equation | Atoms can't appear or vanish, so both sides need the same number of each. You may only change the big numbers in front. | recap-gcse#balancing-and-ionic-equations
+spectator | Spectator ions | Ions that are floating about in the solution but don't change. An ionic equation leaves them out. | recap-gcse#balancing-and-ionic-equations
+state | State symbols | (s) is solid, (l) is liquid, (g) is gas and (aq) means dissolved in water. | 
+mole | The mole | A counting word, like "dozen", but for a huge number of particles: 6.022 × 10²³. | recap-gcse#the-mole
+massmole | Moles from mass | Moles = mass in grams ÷ Mr. For example, 36 g of water is 36 ÷ 18 = 2 mol. | recap-gcse#the-mole
+mr | Mr | Add up the relative masses of all the atoms in the formula. Water is 1 + 1 + 16 = 18. | amount-of-substance#relative-mass-and-the-mole
+ratio | Ratios in an equation | The big numbers are a recipe. In ~N2 + 3H2 -> 2NH3~, each mole of ~N2~ uses 3 moles of ~H2~ and makes 2 moles of ~NH3~. | recap-gcse#the-mole
+conc | Concentration | How much is dissolved in each dm³ of solution. More dissolved in the same volume means more concentrated. | solutions-gases#concentration-in-mol-dm
+square | Square brackets | [A] is short for "the concentration of A in mol dm⁻³". | 
+volume | cm³, dm³ and m³ | 1 dm³ is a litre, which is 1000 cm³. 1 m³ is 1000 dm³. Divide by 1000 to go from cm³ to dm³. | solutions-gases#concentration-in-mol-dm
+gasvol | Volumes of gases | Equal numbers of gas particles take up equal space at the same temperature and pressure, whatever the gas. | solutions-gases#volumes-of-gases
+pressure | Gas pressure | The push made by gas particles hitting the walls of the container. More hits means more pressure. | 
+kelvin | Kelvin | A temperature scale that starts at the coldest possible temperature. Add 273 to a temperature in °C. | 
+rearrange | Rearranging a formula | Do the same thing to both sides until the letter you want is on its own. From n = m ÷ M, multiplying both sides by M gives m = n × M. | 
+stdform | Standard form | A short way to write very big or small numbers. 3 × 10⁴ is 30 000 and 3 × 10⁻⁴ is 0.0003. | 
+log | Logs (log₁₀) | The log of a number is the power of 10 that makes it. The log of 1000 is 3, because 10³ = 1000. | 
+ln | Natural log (ln) | A log button that uses the number e (about 2.718) in place of 10. It undoes eˣ, so ln(eˣ) = x. | 
+gradient | Gradient | How steep a line is: how far it goes up, divided by how far it goes across. For a curve, draw a tangent and use that. | 
+line | y = mx + c | The equation of any straight line. m is the gradient, and c is where the line crosses the y-axis. | 
+percent | Percentages | A part ÷ the whole × 100. | 
+average | Weighted average | An average where common things count for more. If 3 people out of 4 score 10 and one scores 20, the average is 12.5 and not 15. | 
+uncertainty | Uncertainty | How far out a reading could be. As a percentage it is the uncertainty ÷ the reading × 100. | amount-of-substance#equations-and-calculations
+ionic | Ionic bonding | A metal gives electrons to a non-metal. The + and − ions made then attract each other. | recap-gcse#bonding-in-three-lines
+covalent | Covalent bond | Two atoms sharing a pair of electrons. Both nuclei are attracted to the shared pair, which holds them together. | recap-gcse#bonding-in-three-lines
+metallic | Metallic bonding | Positive metal ions held together by loose electrons that move between them. | recap-gcse#bonding-in-three-lines
+lattice | Lattice | A regular pattern of particles that repeats in every direction, like oranges stacked in a shop. | bonding#four-types-of-crystal
+delocalised | Delocalised electrons | Electrons that don't belong to one atom or one bond. They are spread out and free to move. | bonding#metallic-bonding
+giant | Giant covalent structure | Every atom is joined to the next by strong covalent bonds, as in diamond or ~SiO2~. Melting it means breaking those bonds. A-Level calls it macromolecular. | bonding#four-types-of-crystal
+molecule | Simple molecules | Small groups of atoms, such as ~H2O~. The atoms are joined strongly, but each molecule only weakly attracts the next. | recap-gcse#bonding-in-three-lines
+imf | Forces between molecules | Weak attractions between separate molecules. These are what you overcome when a molecular substance melts or boils, and not the covalent bonds. | bonding#forces-between-molecules
+vdw | Van der Waals forces | The weakest attraction between molecules. All molecules have it, and it's stronger in bigger ones with more electrons. | bonding#forces-between-molecules
+hbond | Hydrogen bond | A strong type of attraction between molecules. It needs an H that is joined to N, O or F, and a lone pair on an N, O or F nearby. | bonding#forces-between-molecules
+electroneg | Electronegativity | How strongly an atom pulls on the shared electrons in a bond. Fluorine pulls hardest, then oxygen. | bonding#bond-polarity
+polar | Polar bond | The shared electrons sit closer to one atom. That end is slightly negative (δ−) and the other is slightly positive (δ+). | bonding#bond-polarity
+lonepair | Lone pair | A pair of outer electrons that isn't being used in a bond. | bonding#covalent-and-dative-covalent-bonding
+dative | Dative (co-ordinate) bond | A covalent bond where one atom provides both of the shared electrons. | bonding#covalent-and-dative-covalent-bonding
+exo | Exothermic | Gives heat out, so the surroundings get hotter. ΔH is negative. | energetics#enthalpy-change
+endo | Endothermic | Takes heat in, so the surroundings get colder. ΔH is positive. | energetics#enthalpy-change
+enthalpy | Enthalpy change, ΔH | The heat given out or taken in by a reaction at constant pressure, usually for one mole. | energetics#enthalpy-change
+hess | Hess's law | The total energy change is the same whichever route you take from start to finish. | energetics#hess-s-law
+bondenergy | Breaking and making bonds | Pulling bonded atoms apart costs energy. Energy is given out when new bonds form. | energetics#bond-enthalpies
+collision | Collisions | Particles have to hit each other before they can react. More hits, or harder hits, gives a faster reaction. | kinetics#collision-theory
+activation | Activation energy | The least energy that colliding particles need for a reaction to happen. It's like a wall they have to get over. | kinetics#collision-theory
+catalyst | Catalyst | Something that speeds up a reaction and isn't used up. It gives the reaction an easier route. | kinetics#catalysts
+rate | Rate of reaction | How fast the reactants are used up, or how fast the products are made. | kinetics#collision-theory
+surface | Surface area | How much outside a solid has. Crushing it exposes more, so there's more room for reactions. | 
+reversible | Reversible reaction | It can go both ways, shown by ⇌. The products can turn back into the reactants. | recap-gcse#rates-and-equilibrium
+equilibrium | Equilibrium | The forward and backward reactions are going at the same speed, so the amounts stop changing. | equilibria#dynamic-equilibrium
+lechat | Shifting equilibrium | If you change the conditions, the reaction moves in the direction that works against your change. | equilibria#le-chatelier-s-principle
+kc | Kc | A number that compares products with reactants at equilibrium. A big Kc means mostly products. | equilibria#the-equilibrium-constant-kc
+yield | Yield | How much product you get. Percentage yield compares it with the most you could have made. | yield-atom-economy#percentage-yield
+oilrig | OIL RIG | Oxidation Is Loss of electrons and Reduction Is Gain of electrons. The two always happen together. | recap-gcse#oxidation-reduction-and-electrolysis
+oxstate | Oxidation state | A number that keeps track of electrons. It goes up when an atom is oxidised and down when it's reduced. | redox#oxidation-states
+agents | Oxidising and reducing agents | An oxidising agent takes electrons from something else. A reducing agent gives electrons away. | redox#definitions
+halfeq | Half-equation | An equation for one half of the story: either the loss of electrons or the gain. ~e^-~ stands for an electron. | redox#writing-half-equations
+reactivity | Reactivity series | A list of metals from most to least reactive. More reactive metals lose their electrons more easily. | 
+electrolyte | Electrolyte | A liquid or solution that conducts electricity because its ions can move. | cells-fuel-cells#simple-cells
+voltage | Voltage | The push that drives electrons round a circuit. It's also called potential difference, and it's measured in volts. | cells-fuel-cells#simple-cells
+acid | Acid | A substance that releases ~H^+~ ions in water. Its pH is below 7. | acids-bases#br-nsted-lowry-acids-and-bases
+base | Base and alkali | A base neutralises an acid. An alkali is a base that dissolves in water, which gives ~OH^-~ ions. | acids-bases#br-nsted-lowry-acids-and-bases
+proton | Why ~H^+~ is called a proton | A hydrogen atom is one proton and one electron. Take away the electron and only the proton is left. | 
+neutral | Neutralisation | An acid and a base cancel out: ~H^+ + OH^- -> H2O~. | recap-gcse#balancing-and-ionic-equations
+ph | The pH scale | A measure of how acidic something is. Low is acidic, 7 is neutral at 25 °C and high is alkaline. | acids-bases#ph-of-a-strong-acid
+weak | Strong and weak acids | In a strong acid, all the molecules split up to release ~H^+~. In a weak acid, only a few of them do. This isn't the same as concentrated and dilute. | acids-bases#weak-acids-and-ka
+indicator | Indicator | A dye that is one colour in acid and another in alkali. | acids-bases#ph-curves-and-indicators
+titration | Titration | A way to find exactly how much of one solution reacts with another, by adding it slowly until the indicator changes. | solutions-gases#how-to-do-a-titration
+kw | Kw | [~H^+~] × [~OH^-~] in any water solution. It's always 1.00 × 10⁻¹⁴ at 25 °C, so if you know one you can find the other. | acids-bases#the-ionic-product-of-water-kw
+ka | Ka | A number that says how much a weak acid splits up. A bigger Ka means a stronger acid. | acids-bases#weak-acids-and-ka
+precipitate | Precipitate | A solid that appears when two solutions are mixed. It makes the liquid go cloudy. | ion-tests#metal-hydroxides
+soluble | Soluble | Able to dissolve. Insoluble means that it stays as a solid. | 
+iontest | Tests for ions | Simple reactions that show which ion is present by giving a colour, a gas or a precipitate. | ion-tests#negative-ions
+transition | Transition metals | The metals in the middle block, such as iron and copper. They form coloured compounds and can have more than one charge. | transition-metals-intro#three-characteristic-properties
+roman | Roman numerals in names | Iron(III) means that each iron ion has a 3+ charge. | transition-metals-intro#from-name-to-formula
+ligand | Ligand | A molecule or ion that uses a lone pair to bond to a metal ion. | transition-metals#general-properties
+complex | Complex ion | A metal ion in the middle with ligands bonded all round it. | transition-metals#general-properties
+light | Colours of light | White light is all the colours mixed. If something absorbs some colours, you see the ones that are left. | 
+hydrocarbon | Hydrocarbon | A compound made of only carbon and hydrogen. | organic-intro#the-language
+alkane | Alkane | A hydrocarbon with only single bonds, such as methane, ~CH4~. | organic-intro#the-language
+bonds4 | Carbon makes four bonds | Every carbon atom in a molecule has four bonds. A double bond counts as two. | organic-intro#the-language
+functional | Functional group | The part of a molecule that does the reacting, such as –OH in an alcohol. | organic-intro#the-language
+naming | Names of carbon chains | meth- is 1 carbon, eth- is 2, prop- is 3, but- is 4, pent- is 5 and hex- is 6. | organic-intro#the-language
+alkene | Alkene | A hydrocarbon with a C=C double bond. The second bond breaks more easily than the first, so alkenes are reactive. | organic-intro#alkenes
+alcohol | Alcohol | A molecule with an –OH group, such as ethanol. | organic-intro#alcohols
+carbonyl | C=O group | A carbon joined to an oxygen by a double bond. At the end of a chain it makes an aldehyde. In the middle it makes a ketone. | aldehydes-ketones#oxidation
+carbacid | Carboxylic acid | A molecule with a –COOH group, such as ethanoic acid in vinegar. | organic-intro#carboxylic-acids
+ester | Ester | What you get when a carboxylic acid joins with an alcohol. Esters often smell fruity. | organic-intro#esters
+halo | Halogenoalkane | An alkane with one or more H atoms swapped for a halogen, such as ~CH3Br~. | halogenoalkanes#nucleophilic-substitution
+amine | Amine | A molecule like ammonia, ~NH3~, but with one or more H atoms swapped for carbon groups. | amines#preparation
+nitrile | Nitrile | A molecule with a –CN group. The C in –CN counts as part of the chain. | halogenoalkanes#nucleophilic-substitution
+primary | Primary, secondary, tertiary | Look at the carbon with the group on it. If it's joined to one other carbon it is primary, two is secondary and three is tertiary. For amines, count the carbons joined to the nitrogen. | 
+curly | Curly arrow | Shows where a pair of electrons goes. It starts where the pair is now and points to where the pair ends up. | organic-intro-alevel#curly-arrows
+nucleophile | Nucleophile | A particle with a lone pair to give. It is attracted to δ+ carbon atoms. | halogenoalkanes#nucleophilic-substitution
+electrophile | Electrophile | A particle that wants a pair of electrons. It is attracted to places with lots of electrons, such as C=C. | alkenes#electrophilic-addition
+carbocation | Carbocation | A molecule with a positive charge on a carbon atom. It exists for a moment in the middle of a reaction. | alkenes#major-and-minor-products
+radical | Free radical | A particle with one electron on its own. It's very reactive, because it wants another to pair up with. It is shown with a dot, as in Cl•. | alkanes#chlorination-of-methane
+benzene | Benzene ring | A flat ring of six carbons with some of its electrons spread evenly round the ring. | aromatic#the-structure-of-benzene
+isomer | Isomers | Different molecules made from the same atoms, joined or arranged in a different way. | organic-intro-alevel#structural-isomers
+chiral | Chiral carbon | A carbon joined to four different groups. | optical-isomerism#chiral-carbons
+enantiomer | Enantiomers | Two molecules that are mirror images and can't be placed exactly on top of each other, like your hands. | optical-isomerism#chiral-carbons
+skeletal | Skeletal formula | A zigzag drawing. Every corner and end is a carbon, and the H atoms on carbon aren't drawn. | organic-intro-alevel#types-of-formula
+monomer | Monomer and polymer | Monomers are small molecules. Joined in a long chain, like beads on a string, they make a polymer. | polymers-intro#addition-polymers
+condensation | Condensation reaction | Two molecules join together and a small one, often water, is lost. | polymers-intro#condensation-polymers
+hydrolysis | Hydrolysis | Breaking a molecule in two by using water. It's the reverse of condensation. | carboxylic-acids#esters
+aminoacid | Amino acid | A small molecule with ~-NH2~ at one end and –COOH at the other. Proteins are made from them. | polymers-intro#amino-acids-and-proteins
+protein | Protein | A long chain of amino acids, folded into an exact shape. | amino-acids-dna#proteins
+distil | Distillation | Boiling a mixture and cooling the vapour so that it can be collected. The part with the lowest boiling point comes off first. | alcohols#elimination
+reflux | Reflux | Boiling a mixture with an upright condenser on top. Vapour turns back to liquid and drips down, so nothing is lost. | alcohols#oxidation
+massspec | Mass spectrometer | A machine that measures the mass of particles by turning them into ions and timing them. | atomic-structure#time-of-flight-mass-spectrometry
+molion | Molecular ion peak | The peak for the whole molecule, usually the one furthest to the right. Its position gives the Mr. | organic-analysis#high-resolution-mass-spectrometry
+environment | Environment | Atoms are in the same environment if everything around them is the same. In ~CH3COCH3~ both ends are identical, so they share one environment. | nmr#carbon-13-nmr
+chroma | Chromatography | A way to separate a mixture. Substances that prefer the moving liquid or gas travel faster than those that stick to the solid. | chromatography#rf-values
+heatcap | Specific heat capacity | The heat needed to warm 1 g of a substance by 1 °C. For water it's 4.18 J. | energetics#calorimetry
+entropy | Entropy | A measure of how spread out and mixed up things are. Gases have much more than solids. | thermodynamics#entropy
+latticeh | Lattice enthalpy | The energy change when one mole of an ionic solid forms from its gaseous ions, or splits up into them. It shows how strong the ionic bonding is. | thermodynamics#the-definitions
+order | Order | How strongly the rate depends on one substance. Double it: order 0 does nothing, order 1 doubles the rate, order 2 makes it four times faster. | rate-equations#the-rate-equation

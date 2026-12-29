@@ -70,6 +70,9 @@
   $('#search form').addEventListener('submit', e => { if (e.submitter === null || document.activeElement === inp) { const a = $('a', res); if (a) { e.preventDefault(); a.click(); } } });
   inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('a', res)?.click(); } });
 
+  // Link to the plain-language explanations of a topic. Off the topic's own page it opens in a new tab, so a test isn't lost.
+  const simpler = id => { const here = $('[data-topic]')?.dataset.topic === id; return el('p', { class: 'ez-l' }, el('a', here ? { href: '#simple' } : { href: `${root}t/${id}.html#simple`, target: '_blank' }, `Explain ${topic(id).s} simply`), here ? null : el('small', {}, ' (opens in a new tab)')); };
+
   /* ---- flashcards ---- */
   function deck(host, ids, { onEnd, again } = {}) {
     let queue = [...ids], total = ids.length, done = 0, open = false;
@@ -79,7 +82,7 @@
       const c = cIndex[queue[0]];
       const card = el('button', { class: 'card' + (open ? ' open' : ''), 'aria-live': 'polite', onclick: flip }, el('span', { class: 'f', html: c.f }), open ? el('span', { class: 'b2', html: c.b }) : el('small', {}, 'Say the answer, then tap to check'));
       host.append(el('div', { class: 'fc-m' }, el('span', {}, topic(c.t).s), el('span', {}, `${done} of ${total} done`)), card,
-        el('div', { class: 'acts' }, ...(open ? [el('button', { class: 'btn quiet', onclick: () => rate(0) }, 'Didn’t know it', el('kbd', {}, '1')), el('button', { class: 'btn', onclick: () => rate(1) }, 'Knew it', el('kbd', {}, '2'))] : [el('button', { class: 'btn', onclick: flip }, 'Show answer', el('kbd', {}, 'Space'))])));
+        el('div', { class: 'acts' }, ...(open ? [el('button', { class: 'btn quiet', onclick: () => rate(0) }, 'Didn’t know it', el('kbd', {}, '1')), el('button', { class: 'btn', onclick: () => rate(1) }, 'Knew it', el('kbd', {}, '2'))] : [el('button', { class: 'btn', onclick: flip }, 'Show answer', el('kbd', {}, 'Space'))])), open ? simpler(c.t) : '');
       if (host.dataset.live) card.focus({ preventScroll: true });
     };
     const flip = () => { if (!open) { open = true; host.dataset.live = 1; draw(); } };
@@ -109,7 +112,7 @@
       if (q.k === 'w') { const f = el('textarea', { 'aria-label': 'Your answer', disabled: locked, placeholder: 'Write your answer here, or on paper.', oninput: () => { a.a = f.value; onAns(false); } }); f.value = a.a || ''; w.append(f); }
       return w;
     };
-    const feedback = n => { const q = qs[n], a = st[n]; if (q.k === 'w') return el('div', { class: 'fb' }, markList(n)); const ok = a.s === q.n; return el('div', { class: 'fb ' + (ok ? 'ok' : 'no'), role: 'status' }, el('p', { class: 'v' }, ok ? 'Correct' : 'Not quite'), q.k === 'n' && !ok ? el('p', { html: `The answer is <strong>${fmt(q.s)} ${q.u}</strong>.` }) : null, el('p', { html: q.x })); };
+    const feedback = n => { const q = qs[n], a = st[n]; if (q.k === 'w') return el('div', { class: 'fb' }, markList(n), simpler(q.t)); const ok = a.s === q.n; return el('div', { class: 'fb ' + (ok ? 'ok' : 'no'), role: 'status' }, el('p', { class: 'v' }, ok ? 'Correct' : 'Not quite'), q.k === 'n' && !ok ? el('p', { html: `The answer is <strong>${fmt(q.s)} ${q.u}</strong>.` }) : null, el('p', { html: q.x }), ok ? null : simpler(q.t)); };
     const go = n => { i = n; draw(); host.scrollIntoView({ block: 'nearest' }); const h = $('.q', host); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } if (host.getBoundingClientRect().top < 0) scrollTo({ top: host.getBoundingClientRect().top + scrollY - 150 }); };
     const draw = () => {
       if (ended) return results();
@@ -164,8 +167,11 @@
     const pick = (n, f) => { show(n, f); history.replaceState(null, '', n === 'learn' ? location.pathname : '#' + n); const y = $('.tabs').offsetTop - 70; if (scrollY > y) scrollTo({ top: y }); };
     names.forEach((n, k) => { const b = $('#tab-' + n); b.onclick = () => pick(n); b.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) pick(names[(k + d + 3) % 3], true); }; });
     $$('[data-go]').forEach(b => b.onclick = () => pick(b.dataset.go));
-    const h = location.hash.slice(1); show(names.includes(h) ? h : 'learn');
-    addEventListener('hashchange', () => { const h = location.hash.slice(1); if (names.includes(h)) show(h); else if (h && document.getElementById(h)) { show('learn'); document.getElementById(h).scrollIntoView(); } });
+    const ez = $$('.prose .ez'), ezb = $('#ez-all'), ezl = () => ezb.textContent = ez.every(d => d.open) ? 'Close them all' : 'Open them all', ezs = o => ez.forEach(d => d.open = o);
+    const simple = () => { show('learn'); ezs(true); $('.ez-t').scrollIntoView(); };
+    ezb.hidden = false; ezb.onclick = () => ezs(!ez.every(d => d.open)); ez.forEach(d => d.addEventListener('toggle', ezl));
+    const h = location.hash.slice(1); show(names.includes(h) ? h : 'learn'); if (h === 'simple') simple();
+    addEventListener('hashchange', () => { const h = location.hash.slice(1); if (names.includes(h)) show(h); else if (h === 'simple') simple(); else if (h && document.getElementById(h)) { show('learn'); document.getElementById(h).scrollIntoView(); } });
     const mr = $('#mark-read'), lab = () => mr.textContent = S.read[t.id] ? 'Lesson done. Undo?' : 'Mark lesson as done'; lab();
     mr.onclick = () => { S.read[t.id] ? delete S.read[t.id] : S.read[t.id] = Date.now(); save(); lab(); paint(); };
   }

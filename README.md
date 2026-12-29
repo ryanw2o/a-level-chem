@@ -10,6 +10,15 @@ This site is independent. It isn't made, checked or endorsed by AQA.
 
 Each topic is one text file in `content/`. Edit it on GitHub and commit to `main`. The site rebuilds and publishes itself in a couple of minutes. If a check fails, the old version stays online.
 
+### "Explain it simply" panels
+
+Every `##` heading in a lesson, and every lab, has a button that opens a plain-language version and the ideas it relies on. The text is in `content/simple/`:
+
+- `bridge.txt`, `physical.txt`, `inorganic.txt`, `organic.txt` and `labs.txt` hold the explanations. `@@ topic-id` starts a topic, `## Heading` must match the lesson's heading, and the last line, `< mole, ratio`, lists the ideas to show underneath.
+- `ideas.txt` explains each idea once: `key | name shown | explanation | topic#section`.
+
+The build stops if a heading has no explanation, or if one uses an idea that isn't in the list.
+
 The site's name and tagline are in `site.config.mjs`.
 
 ## How a topic file is written
