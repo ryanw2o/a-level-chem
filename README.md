@@ -1,0 +1,45 @@
+# Titre
+
+A free study site for AQA A-Level Chemistry (7405): lessons, flashcards, exam-style questions, timed papers and interactive tools. It includes bridging lessons for students who took Combined Science Higher.
+
+It is a static site. There are no accounts, no tracking and no server. Progress is saved in the visitor's own browser.
+
+This site is independent. It isn't made, checked or endorsed by AQA.
+
+## Change something
+
+Each topic is one text file in `content/`. Edit it on GitHub and commit to `main`. The site rebuilds and publishes itself in a couple of minutes. If a check fails, the old version stays online.
+
+The site's name and tagline are in `site.config.mjs`.
+
+## How a topic file is written
+
+The block between the `---` lines sets the title, specification reference, year, papers and which bridging lessons to read first (`needs`).
+
+| Write | To get |
+|---|---|
+| `## Heading`, `**bold**`, `*italic*`, tables, lists | As in Markdown |
+| `~H2SO4~`, `~Fe^3+~` | A chemical formula |
+| `~~ 2H2 + O2 -> 2H2O` | An equation on its own line (`<=>` for equilibrium) |
+| `$...$` and `$$...$$` | Maths, in LaTeX |
+| `::: worked Title` ... `:::` | A box. Also `key`, `tip`, `mistake`, `practical`, `deep`, `link` |
+| `??? Question` then the answer | A question that hides its answer |
+| `[[fig:name]]` | A figure from `lib/figures.mjs`, or `[[fig:mech name]]` for a mechanism |
+
+After `=== cards`, each line is `front :: back`.
+
+After `=== questions`:
+
+- `? Question`, then `* right answer`, `- wrong answers` and `! explanation`
+- `#? [marks] Question`, then `= answer unit ;; formula`. The build stops if the formula doesn't give the answer.
+- `@? [marks] Written question`, then one `+` line for each mark point
+
+## Run it on your computer
+
+You need Node 22 or later.
+
+    npm ci
+    npm run build
+    npm test
+
+Then serve the `dist` folder, for example with `npx http-server dist`.
