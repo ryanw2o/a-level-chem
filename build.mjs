@@ -8,6 +8,7 @@ import { MECH } from './lib/mechanisms.mjs';
 import { tools, dataPage } from './lib/pages.mjs';
 
 const OUT = 'dist';
+const SYNC = process.env.SYNC_PROJECT || cfg.sync; // Firebase project ID for sync codes, or '' for none
 const SITE = (process.env.SITE_URL || cfg.url).replace(/\/$/, '');
 fs.rmSync(OUT, { recursive: true, force: true });
 for (const d of ['t', 'assets', 'data', 'assets/fonts']) fs.mkdirSync(`${OUT}/${d}`, { recursive: true });
@@ -52,7 +53,7 @@ function page({ file, title, desc, body, sec = '', depth = 0, scripts = [], nav 
 <footer class="foot"><div class="wrap"><p><a href="${r}progress.html">Your progress</a> <a href="${r}practicals.html">Required practicals</a> <a href="${r}data.html">Data and formulae</a> <a href="${r}about.html">About this site</a></p>
 <p>An independent study site for AQA A-Level Chemistry (7405). It isn't made, checked or endorsed by AQA. All questions are original.</p></div></footer>
 <dialog id="search" aria-label="Search"><form method="dialog"><input type="search" id="search-i" placeholder="Search topics, reactions, definitions" autocomplete="off" aria-label="Search"><button class="btn quiet">Close</button></form><div id="search-r" role="list"></div></dialog>
-<script src="${r}data/db.js?${v}" defer></script><script src="${r}assets/app.js?${v}" defer></script>${scripts.map(s => `<script src="${r}assets/${s}?${v}" defer></script>`).join('')}</body></html>`;
+<script src="${r}data/db.js?${v}" defer></script><script src="${r}assets/app.js?${v}" defer></script>${SYNC ? `<script src="${r}assets/sync.js?${v}" defer></script>` : ''}${scripts.map(s => `<script src="${r}assets/${s}?${v}" defer></script>`).join('')}</body></html>`;
   fs.writeFileSync(`${OUT}/${file}`, html);
 }
 
@@ -101,7 +102,7 @@ page({ file: 'bridging.html', nav: 'bridging.html', sec: 'bridge', title: 'Bridg
 
 page({ file: 'flashcards.html', nav: 'flashcards.html', title: 'Flashcards', desc: `${count.c} flashcards for AQA A-Level Chemistry with spaced repetition.`, scripts: ['cards.js'], body: `<div class="wrap nar"><header class="ph"><h1>Flashcards</h1><p class="lead">${count.c} cards. The ones you know come back after longer gaps, and the ones you miss come back sooner.</p></header><div id="fc"></div></div>` });
 page({ file: 'practice.html', nav: 'practice.html', title: 'Tests', desc: 'Build an AQA A-Level Chemistry practice test, or sit a timed paper.', scripts: ['practice.js'], body: `<div class="wrap nar"><header class="ph"><h1>Tests</h1><p class="lead">${count.q} questions with worked answers and mark schemes.</p></header><div id="pr"></div></div>` });
-page({ file: 'progress.html', title: 'Your progress', desc: 'See, back up or reset your progress.', scripts: ['progress.js'], body: `<div class="wrap nar"><header class="ph"><h1>Your progress</h1><p class="lead">Progress is saved in this browser only. To move it to another device, save a backup file here and open it there.</p></header><div id="pg"></div></div>` });
+page({ file: 'progress.html', title: 'Your progress', desc: 'See, back up or reset your progress.', scripts: ['progress.js'], body: `<div class="wrap nar"><header class="ph"><h1>Your progress</h1><p class="lead">${SYNC ? 'Progress is saved in this browser. You can also use it on your other devices.' : 'Progress is saved in this browser only. To move it to another device, save a backup file here and open it there.'}</p></header>${SYNC ? '<div id="sync" class="panel"></div>' : ''}<div id="pg"></div></div>` });
 
 /* ---- practicals: pulled from the lessons ---- */
 const pracs = topics.flatMap(t => [...t.html.matchAll(/<aside class="box practical">([\s\S]*?)<\/aside>/g)].map(m => ({ n: +m[1].match(/(\d+):/)[1], h: m[1], t }))).sort((a, b) => a.n - b.n);
@@ -116,13 +117,13 @@ page({ file: 'about.html', title: 'About this site', desc: `About ${cfg.name}.`,
 <p>${cfg.name} is a free study site for students taking AQA A-Level Chemistry (7405) or AS Chemistry (7404). In a titration, the titre is the volume you measure to find something out.</p>
 <h2>How far to trust it</h2><p>The topics follow version 1.2 of the AQA specification, dated July 2026. The site is independent. It isn't made, checked or endorsed by AQA, and its lessons, questions and mark schemes were written with the help of AI. Use it alongside your teacher, your textbook and real past papers. If something here disagrees with your teacher or a mark scheme, trust them.</p>
 <p>You can get past papers, mark schemes and the full specification from <a href="https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405">AQA's A-Level Chemistry page</a>.</p>
-<h2>Privacy</h2><p>There are no accounts, adverts, cookies or tracking. Your progress is stored in your own browser and never sent anywhere. The company that hosts the site may keep standard server logs.</p>
+<h2>Privacy</h2><p>There are no accounts, adverts, cookies or tracking. Your progress is stored in your own browser${SYNC ? ', and it isn’t sent anywhere unless you create a sync code. If you do, your progress is also saved under that code in a Google Firebase database. It holds which lessons, flashcards and questions you’ve done and your scores, but not your name or email address. <b>Delete my progress</b> on the <a href="progress.html">progress page</a> clears it from there too' : ' and never sent anywhere'}. The company that hosts the site may keep standard server logs.</p>
 <h2>Accessibility</h2><p>The typeface is Atkinson Hyperlegible Next, designed by the Braille Institute. It makes similar characters easy to tell apart, which helps with formulae such as Cl and CI. You can use the whole site with a keyboard. Diagrams have text descriptions.</p></div></div>` });
 fs.writeFileSync(`${OUT}/404.html`, `<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Page not found | ${cfg.name}</title><style>body{font:18px/1.5 system-ui;max-width:34rem;margin:15vh auto;padding:0 1.5rem;color:#14222b;background:#f6f8f8}a{color:#7a2a86}@media(prefers-color-scheme:dark){body{color:#e6edee;background:#10191e}a{color:#d99be3}}</style><h1>That page isn't here</h1><p>The link may be old or mistyped. <a id="h" href="./">Go to the home page</a> and search from there.</p><script>var p=location.pathname.split('/');if(/github\\.io$/.test(location.hostname))document.getElementById('h').href='/'+p[1]+'/';else document.getElementById('h').href='/'</script></html>`);
 
 /* ---- data ---- */
 const db = { topics: topics.map(t => ({ id: t.id, t: t.title, s: t.short || t.title, sec: t.sec, y: t.level, p: t.papers, ref: t.ref, c: t.cards, q: t.questions })), secs: SEC.map(({ id, name, long }) => ({ id, name, long })) };
-fs.writeFileSync(`${OUT}/data/db.js`, 'window.DB=' + JSON.stringify(db));
+fs.writeFileSync(`${OUT}/data/db.js`, 'window.DB=' + JSON.stringify(db) + (SYNC ? ';window.SYNC=' + JSON.stringify({ project: SYNC, host: process.env.SYNC_HOST || 'https://firestore.googleapis.com' }) : ''));
 const idx = topics.flatMap(t => {
   const parts = t.html.split(/(?=<h2 id=")/);
   const txt = h => h.replace(/<span class="katex">.*?<\/span><\/span><\/span>/g, ' ').replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<annotation[\s\S]*?<\/annotation>/g, ' ').replace(/<(sub|sup|\/sub|\/sup|strong|\/strong|em|\/em|span[^>]*|\/span)>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();

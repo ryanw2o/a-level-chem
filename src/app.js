@@ -1,4 +1,4 @@
-/* Shared code: storage, progress, search, theme, flashcard deck and quiz. No network requests, no tracking. */
+/* Shared code: storage, progress, search, theme, flashcard deck and quiz. No tracking. Only sync.js talks to a server, and only for people who use a sync code. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const root = document.body.dataset.root || '';
@@ -6,9 +6,30 @@
   const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
   /* ---- storage ---- */
-  const KEY = 'titre-v1', blank = () => ({ read: {}, cards: {}, qs: {}, tests: [] });
+  // S.m holds the time each item last changed and S.r the time of the last reset, so that two devices can be merged item by item.
+  const KEY = 'titre-v1', PARTS = ['read', 'cards', 'qs'], blank = () => ({ read: {}, cards: {}, qs: {}, tests: [], m: {}, r: 0 });
   let S; try { S = { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { S = blank(); }
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private mode: progress lasts for this page only */ } };
+  const write = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private mode: progress lasts for this page only */ } };
+  const flat = o => { const f = {}; for (const p of PARTS) for (const id in o[p]) f[p + ':' + id] = JSON.stringify(o[p][id]); return f; };
+  let snap = flat(S);
+  const save = () => { const f = flat(S), now = Date.now(); for (const k in { ...snap, ...f }) if (snap[k] !== f[k]) S.m[k] = now; snap = f; write(); App.onsave?.(); };
+  // A fixed order, so that two copies of the same progress always compare as equal
+  const canon = o => { const f = flat(o), srt = x => Object.keys(x).sort().map(k => [k, x[k]]); return JSON.stringify([srt(f), srt(o.m), o.r, [...o.tests].sort((a, b) => b.d - a.d).map(t => [t.d, t.t, t.s, t.n])]); };
+  // Brings in progress from another device. The newer change to each item wins. Returns true if anything here changed.
+  const merge = o => {
+    o = { ...blank(), ...o }; const was = canon(S), r = S.r = Math.max(S.r, o.r);
+    for (const k of new Set([...Object.keys(flat(S)), ...Object.keys(flat(o)), ...Object.keys(S.m), ...Object.keys(o.m)])) {
+      const i = k.indexOf(':'), p = k.slice(0, i), id = k.slice(i + 1); if (!PARTS.includes(p)) continue;
+      const a = S.m[k] || 0, b = o.m[k] || 0, x = S[p][id], y = o[p][id], t = Math.max(a, b);
+      if (r && t <= r) { delete S[p][id]; delete S.m[k]; continue; }
+      const theirs = b > a || (a === b && y !== undefined && (x === undefined || (p === 'cards' && y.b > x.b) || (p === 'qs' && y > x)));
+      if (theirs) { if (y === undefined) delete S[p][id]; else S[p][id] = y; }
+      if (t) S.m[k] = t;
+    }
+    for (const t of o.tests) { const mine = S.tests.find(x => x.d === t.d); if (mine) mine.s = Math.max(mine.s, t.s); else S.tests.push(t); }
+    S.tests = S.tests.filter(t => t.d > r).sort((a, b) => b.d - a.d).slice(0, 60);
+    snap = flat(S); write(); return canon(S) !== was;
+  };
   const topic = id => DB.topics.find(t => t.id === id);
   const qIndex = {}, cIndex = {};
   DB.topics.forEach(t => { t.q.forEach(q => { q.t = t.id; qIndex[q.id] = q; }); t.c.forEach(c => { c.t = t.id; cIndex[c.id] = c; }); });
@@ -129,7 +150,7 @@
   }
   const fmt = s => { const m = String(s).match(/^(-?[\d.]+)e(-?\d+)$/i); return m ? `${m[1].replace('-', '−')} × 10<sup>${m[2].replace('-', '−')}</sup>` : String(s).replace('-', '−'); };
 
-  window.App = { $, $$, el, shuffle, root, topic, progress, paint, due, deck, quiz, parseNum, near, fmt, plural, qIndex, cIndex, get S() { return S; }, save, reset() { S = blank(); save(); }, load(o) { S = { ...blank(), ...o }; save(); } };
+  window.App = { $, $$, el, shuffle, root, topic, progress, paint, due, deck, quiz, parseNum, near, fmt, plural, qIndex, cIndex, get S() { return S; }, save, merge, canon, blank, reset() { S = { ...blank(), r: Date.now() }; snap = {}; save(); }, load(o) { S = { ...blank(), ...o, m: S.m, r: S.r }; S.tests = S.tests.filter(t => t.d > S.r); save(); } };
 
   /* ---- topic page ---- */
   const art = $('[data-topic]');

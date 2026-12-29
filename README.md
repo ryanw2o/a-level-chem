@@ -2,7 +2,7 @@
 
 A free study site for AQA A-Level Chemistry (7405): lessons, flashcards, exam-style questions, timed papers and interactive tools. It includes bridging lessons for students who took Combined Science Higher.
 
-It is a static site. There are no accounts, no tracking and no server. Progress is saved in the visitor's own browser.
+It is a static site with no accounts and no tracking. Progress is saved in the visitor's own browser. If they create a sync code, it is also saved in a small Firebase database so they can use it on other devices.
 
 This site is independent. It isn't made, checked or endorsed by AQA.
 
@@ -33,6 +33,12 @@ After `=== questions`:
 - `? Question`, then `* right answer`, `- wrong answers` and `! explanation`
 - `#? [marks] Question`, then `= answer unit ;; formula`. The build stops if the formula doesn't give the answer.
 - `@? [marks] Written question`, then one `+` line for each mark point
+
+## Sync codes
+
+`sync` in `site.config.mjs` is the ID of a Firebase project with a Cloud Firestore database. Leave it empty to turn sync codes off. The database's rules are in `firestore.rules`. If you change them, paste them into **Firestore > Rules** in the Firebase console and publish.
+
+Each person's progress is one document in the `progress` collection, named after their code. To delete someone's progress completely, delete that document in the console.
 
 ## Run it on your computer
 
