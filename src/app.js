@@ -33,6 +33,8 @@
   const topic = id => DB.topics.find(t => t.id === id);
   const qIndex = {}, cIndex = {};
   DB.topics.forEach(t => { t.q.forEach(q => { q.t = t.id; qIndex[q.id] = q; }); t.c.forEach(c => { c.t = t.id; cIndex[c.id] = c; }); });
+  // Past-paper questions (k: 'p') are links to AQA's papers with our own short description. Multiple choice is left out, as it's not worth opening a PDF for one mark.
+  const past = DB.papers.flatMap(p => p.q.filter(q => !p.mc || q[0] < p.mc).map(([i, pg, n, ts, d]) => { const q = { k: 'p', id: `pp-${p.id}-${i}`, t: ts[0], ts, n, q: `${p.y} Paper ${p.n}, question ${i}: ${d}`, qp: `${p.qp}#page=${pg}`, ms: p.ms, pg }; return qIndex[q.id] = q; }));
   // Progress: lesson 30%, flashcards 35%, questions 35%
   const progress = t => {
     if (typeof t === 'string') t = topic(t);
@@ -104,15 +106,18 @@
     const auto = n => { const q = qs[n], a = st[n]; if (q.k === 'm') a.s = a.a != null && a.o[a.a].ok ? 1 : 0; if (q.k === 'n') a.s = a.a && near(parseNum(a.a), q.a) ? q.n : 0; };
     const keep = n => { if (!record || st[n].s == null) return; S.qs[qs[n].id] = st[n].s / qs[n].n; save(); };
     const markList = (n, after) => { const q = qs[n], a = st[n]; const sum = () => a.s = Math.min(q.n, a.pts.filter(Boolean).length); return el('div', {}, el('p', {}, el('strong', {}, `Mark scheme (${plural(q.n, 'mark')}${q.p.length > q.n ? `, any ${q.n} of ${q.p.length} points` : ''})`), el('br'), 'Tick each point that your answer made clearly.'), el('ul', { class: 'ms' }, ...q.p.map((p, k) => { const cb = el('input', { type: 'checkbox', onchange: () => { a.pts[k] = cb.checked; sum(); keep(n); after?.(); } }); cb.checked = !!a.pts[k]; return el('li', {}, el('label', {}, cb, el('span', { html: p }))); })), q.x ? el('p', { class: 'note', html: q.x }) : null); };
+    const pastMarks = (n, after) => { const q = qs[n], a = st[n], i = el('input', { type: 'number', min: 0, max: q.n, step: 1, inputmode: 'numeric', 'aria-label': `Your marks out of ${q.n}`, oninput: () => { const v = i.value === '' ? null : Math.max(0, Math.min(q.n, Math.floor(+i.value) || 0)); if (v != null && String(v) !== i.value) i.value = v; a.s = v ?? 0; a.got = v; keep(n); after?.(); } }); i.value = a.got ?? ''; return el('div', {}, el('p', {}, 'Mark your answer with ', el('a', { href: q.ms, target: '_blank', rel: 'noopener' }, 'AQA’s mark scheme'), ', then type in your marks.'), el('p', { class: 'num' }, i, ` / ${q.n}`)); };
     const body = (n, locked, onAns) => {
       const q = qs[n], a = st[n], w = el('div');
       w.append(el('p', { class: 'q', html: q.q + ` <span class="mk">[${plural(q.n, 'mark')}]</span>` }));
       if (q.k === 'm') w.append(el('div', { class: 'opts' }, ...a.o.map((o, k) => el('button', { class: 'opt' + (locked ? o.ok ? ' ok' : a.a === k ? ' no' : '' : a.a === k ? ' sel' : ''), disabled: locked, 'aria-pressed': String(a.a === k), onclick: () => { a.a = k; onAns(true); } }, el('b', {}, 'ABCD'[k]), el('span', { html: o.h }), locked && o.ok ? el('span', { class: 'tag' }, 'Correct') : locked && a.a === k ? el('span', { class: 'tag' }, 'Your answer') : null))));
       if (q.k === 'n') { const f = el('input', { type: 'text', inputmode: 'text', autocomplete: 'off', 'aria-label': 'Your answer', value: a.a || '', disabled: locked, oninput: () => { a.a = f.value; onAns(false); }, onkeydown: e => { if (e.key === 'Enter') { e.preventDefault(); onAns(false, true); } } }); w.append(el('div', { class: 'num' }, f, el('span', { html: q.u })), locked ? '' : el('p', { class: 'hint' }, 'You can type standard form as 1.2e-5 or 1.2x10^-5.')); }
+      if (q.k === 'p') w.append(el('p', {}, el('a', { class: 'btn', href: q.qp, target: '_blank', rel: 'noopener' }, 'Open the question on AQA’s site')), el('p', { class: 'hint' }, `It’s on page ${q.pg} of the PDF. Answer it on paper, or here.`));
+      if (q.k === 'p') { a.parts ||= []; w.append(locked ? App.answers.view(a.parts) : App.answers.edit(a.parts, q.id.split('-').pop(), () => { a.a = App.answers.count(a.parts) ? 'yes' : ''; onAns(false); })); }
       if (q.k === 'w') { const f = el('textarea', { 'aria-label': 'Your answer', disabled: locked, placeholder: 'Write your answer here, or on paper.', oninput: () => { a.a = f.value; onAns(false); } }); f.value = a.a || ''; w.append(f); }
       return w;
     };
-    const feedback = n => { const q = qs[n], a = st[n]; if (q.k === 'w') return el('div', { class: 'fb' }, markList(n), simpler(q.t)); const ok = a.s === q.n; return el('div', { class: 'fb ' + (ok ? 'ok' : 'no'), role: 'status' }, el('p', { class: 'v' }, ok ? 'Correct' : 'Not quite'), q.k === 'n' && !ok ? el('p', { html: `The answer is <strong>${fmt(q.s)} ${q.u}</strong>.` }) : null, el('p', { html: q.x }), ok ? null : simpler(q.t)); };
+    const feedback = n => { const q = qs[n], a = st[n]; if (q.k === 'w') return el('div', { class: 'fb' }, markList(n), simpler(q.t)); if (q.k === 'p') return el('div', { class: 'fb' }, pastMarks(n), simpler(q.t)); const ok = a.s === q.n; return el('div', { class: 'fb ' + (ok ? 'ok' : 'no'), role: 'status' }, el('p', { class: 'v' }, ok ? 'Correct' : 'Not quite'), q.k === 'n' && !ok ? el('p', { html: `The answer is <strong>${fmt(q.s)} ${q.u}</strong>.` }) : null, el('p', { html: q.x }), ok ? null : simpler(q.t)); };
     const go = n => { i = n; draw(); host.scrollIntoView({ block: 'nearest' }); const h = $('.q', host); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } if (host.getBoundingClientRect().top < 0) scrollTo({ top: host.getBoundingClientRect().top + scrollY - 150 }); };
     const draw = () => {
       if (ended) return results();
@@ -121,10 +126,10 @@
       host.append(el('div', { class: 'qh' }, el('span', {}, `Question ${i + 1} of ${qs.length}${title ? ', ' + title : ''}`), endAt ? el('span', { class: 'clock', id: 'clock', 'aria-label': 'Time left' }) : el('span', {}, topic(q.t).s)), el('div', { class: 'qbar' }, el('i', { style: `width:${(mode === 'exam' ? nAns : i + (a.shown ? 1 : 0)) / qs.length * 100}%` })));
       const acts = el('div', { class: 'acts' });
       if (mode === 'learn') {
-        const check = () => { if (q.k !== 'w') auto(i); else a.s = 0; if (q.k === 'n' && isNaN(parseNum(a.a || ''))) return; a.shown = true; keep(i); draw(); $('.fb', host)?.scrollIntoView({ block: 'nearest' }); $('.acts .btn', host)?.focus({ preventScroll: true }); };
+        const check = () => { if (q.k === 'm' || q.k === 'n') auto(i); else a.s = 0; if (q.k === 'n' && isNaN(parseNum(a.a || ''))) return; a.shown = true; keep(i); draw(); $('.fb', host)?.scrollIntoView({ block: 'nearest' }); $('.acts .btn', host)?.focus({ preventScroll: true }); };
         host.append(body(i, a.shown, (now, enter) => { if (now || enter) check(); else { const b = $('#chk', host); if (b) b.disabled = q.k === 'n' && isNaN(parseNum(a.a || '')); } }));
         if (a.shown) { host.append(feedback(i)); acts.append(el('button', { class: 'btn', onclick: () => i + 1 < qs.length ? go(i + 1) : finish() }, i + 1 < qs.length ? 'Next question' : 'See your score')); }
-        else if (q.k !== 'm') acts.append(el('button', { class: 'btn', id: 'chk', disabled: q.k === 'n' && isNaN(parseNum(a.a || '')), onclick: check }, q.k === 'w' ? 'Show mark scheme' : 'Check answer'), el('button', { class: 'btn quiet', onclick: () => { a.s = 0; a.shown = true; keep(i); draw(); } }, 'I don’t know'));
+        else if (q.k !== 'm') acts.append(el('button', { class: 'btn', id: 'chk', disabled: q.k === 'n' && isNaN(parseNum(a.a || '')), onclick: check }, q.k === 'w' ? 'Show mark scheme' : q.k === 'p' ? 'Mark my answer' : 'Check answer'), el('button', { class: 'btn quiet', onclick: () => { a.s = 0; a.shown = true; keep(i); draw(); } }, 'I don’t know'));
       } else {
         const pal = () => $$('.pal button', host).forEach((b, k) => b.className = (st[k].a != null && st[k].a !== '' ? 'an ' : '') + (k === i ? 'cur' : ''));
         host.append(body(i, false, now => { if (now) draw(); else pal(); }));
@@ -135,17 +140,17 @@
     };
     const ask = () => { const left = st.filter(x => x.a == null || x.a === '').length; if (!left) return finish(); host.textContent = ''; host.append(el('div', { class: 'panel' }, el('h2', {}, `${plural(left, 'question')} not answered`), el('p', {}, 'Unanswered questions score zero. You can go back to them, or finish now.'), el('div', { class: 'acts' }, el('button', { class: 'btn', onclick: () => go(st.findIndex(x => x.a == null || x.a === '')) }, 'Go back'), el('button', { class: 'btn quiet', onclick: finish }, 'Finish and mark')))); };
     const clock = () => { const c = $('#clock', host); if (!c) return; const s = Math.max(0, Math.round((endAt - Date.now()) / 1000)); c.textContent = `${s / 60 | 0}:${String(s % 60).padStart(2, '0')} left`; c.classList.toggle('low', s < 300); };
-    const finish = () => { if (ended) return; ended = true; clearInterval(tick); qs.forEach((q, n) => { if (mode === 'exam') { if (q.k === 'w') st[n].s = 0; else { auto(n); keep(n); } } }); log(); results(); host.scrollIntoView({ block: 'start' }); };
+    const finish = () => { if (ended) return; ended = true; clearInterval(tick); qs.forEach((q, n) => { if (mode === 'exam') { if (q.k === 'w' || q.k === 'p') st[n].s = 0; else { auto(n); keep(n); } } }); log(); results(); host.scrollIntoView({ block: 'start' }); };
     let entry; const log = () => { if (!record || !title) return; entry = { d: Date.now(), t: title, s: 0, n: total }; upd(); S.tests.unshift(entry); S.tests.length = Math.min(S.tests.length, 60); save(); };
     const score = () => st.reduce((s, a) => s + (a.s || 0), 0);
     const upd = () => { if (entry) { entry.s = score(); save(); } };
     const results = () => {
       host.textContent = ''; const sc = el('p', { class: 'score' }), tb = el('tbody');
-      const wr = mode === 'exam' && qs.some(q => q.k === 'w');
+      const wr = mode === 'exam' && qs.some(q => q.k === 'w' || q.k === 'p');
       const re = () => { upd(); paint(); sc.textContent = `${score()} / ${total}`; tb.textContent = ''; const by = {}; qs.forEach((q, n) => { const b = by[q.t] ??= [0, 0]; b[0] += st[n].s || 0; b[1] += q.n; }); Object.entries(by).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]).forEach(([t, [g, n]]) => tb.append(el('tr', {}, el('th', { scope: 'row' }, el('a', { href: `${root}t/${t}.html` }, topic(t).t)), el('td', {}, `${g} / ${n}`)))); };
       host.append(el('div', { class: 'panel' }, el('h2', {}, title || 'Your score'), sc, wr ? el('p', {}, 'This score doesn’t include your written answers yet. Mark them below and it will go up.') : null, el('div', { class: 'acts' }, again && el('button', { class: 'btn', onclick: again }, 'Try again'), onEnd && el('button', { class: 'btn quiet', onclick: onEnd }, 'Back'))));
       if (new Set(qs.map(q => q.t)).size > 1) host.append(el('h2', {}, 'By topic, weakest first'), el('div', { class: 'tw' }, el('table', {}, tb)));
-      if (mode === 'exam') { host.append(el('h2', {}, 'Your answers')); qs.forEach((q, n) => { const r = el('div', { class: 'rev' }, el('p', { class: 'note' }, `Question ${n + 1}`), body(n, true, () => {})); r.append(q.k === 'w' ? el('div', { class: 'fb' }, markList(n, re)) : feedback(n)); host.append(r); }); }
+      if (mode === 'exam') { host.append(el('h2', {}, 'Your answers')); qs.forEach((q, n) => { const r = el('div', { class: 'rev' }, el('p', { class: 'note' }, `Question ${n + 1}`), body(n, true, () => {})); r.append(q.k === 'w' ? el('div', { class: 'fb' }, markList(n, re)) : q.k === 'p' ? el('div', { class: 'fb' }, pastMarks(n, re)) : feedback(n)); host.append(r); }); }
       re();
     };
     if (endAt) tick = setInterval(() => { if (!host.isConnected) return clearInterval(tick); clock(); if (Date.now() >= endAt) finish(); }, 1000);
@@ -153,7 +158,7 @@
   }
   const fmt = s => { const m = String(s).match(/^(-?[\d.]+)e(-?\d+)$/i); return m ? `${m[1].replace('-', '−')} × 10<sup>${m[2].replace('-', '−')}</sup>` : String(s).replace('-', '−'); };
 
-  window.App = { $, $$, el, shuffle, root, topic, progress, paint, due, deck, quiz, parseNum, near, fmt, plural, qIndex, cIndex, get S() { return S; }, save, merge, canon, blank, reset() { S = { ...blank(), r: Date.now() }; snap = {}; save(); }, load(o) { S = { ...blank(), ...o, m: S.m, r: S.r }; S.tests = S.tests.filter(t => t.d > S.r); save(); } };
+  window.App = { $, $$, el, shuffle, root, topic, past, progress, paint, due, deck, quiz, parseNum, near, fmt, plural, qIndex, cIndex, get S() { return S; }, save, merge, canon, blank, reset() { S = { ...blank(), r: Date.now() }; snap = {}; save(); }, load(o) { S = { ...blank(), ...o, m: S.m, r: S.r }; S.tests = S.tests.filter(t => t.d > S.r); save(); } };
 
   /* ---- background ideas in the simple explanations ---- */
   // An idea marked as known (S.know) is hidden in every panel on the site, behind a button that shows it again.

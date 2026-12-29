@@ -1,0 +1,205 @@
+# AQA past papers: links and a list of what each question is about. The descriptions are ours. Never paste AQA's own text here (see README).
+# @@ year paper | name | question paper | mark scheme        question | PDF page | marks | topics, main one first | description
+# mc first question | page:topic for each multiple-choice question in order
+@@ 2025 1 | June 2025 | https://www.aqa.org.uk/files/cRIpdimsSKiybuSFvP5Hf4/159bec124960fd0eb7f69851b9e17546c1c05c28.pdf | https://www.aqa.org.uk/files/cRIpdimsSKiybuSFvP5Bt0/00f8ae13107c1c3028467405c478def8325cdb6c.pdf
+1 | 2 | 11 | group-2 | Group 2 compounds, extracting titanium and ion tests
+2 | 5 | 8 | atomic-structure, periodicity, group-2 | Ionisation energies in Group 2 and Period 3
+3 | 7 | 23 | transition-metals, aqueous-ions | Copper complexes, colour and a titration
+4 | 14 | 12 | thermodynamics, energetics | Feasibility and bond enthalpies of nitrogen dioxide
+5 | 18 | 10 | halogens, bonding | Halogen properties, shapes and bromide reactions
+6 | 20 | 9 | electrode-potentials | Alkaline hydrogen–oxygen fuel cell
+7 | 23 | 15 | transition-metals, electrode-potentials, atomic-structure | Vanadium: catalysis, electrode potentials and mass spectrometry
+8 | 27 | 17 | acids-bases | pH curves and buffer calculations
+@@ 2025 2 | June 2025 | https://www.aqa.org.uk/files/2vT3LmcUzNO62qpl9HmBOB/e81cd3f333e25fed0111675678d63e8d3efd22b2.pdf | https://www.aqa.org.uk/files/2vT3LmcUzNO62qpl9Hm1HN/0bd1a44f3679eafacc9a8961078c71ad4fcb911b.pdf
+1 | 2 | 12 | halogenoalkanes, alkenes, alkanes | Different routes to a dichloroalkane
+2 | 4 | 7 | alkenes, organic-intro-alevel | Stereoisomers of an alkene, and adding HBr
+3 | 6 | 20 | polymers, alkenes, carboxylic-acids | PVC, plasticisers, esters and nylon
+4 | 12 | 14 | alcohols | Preparing a dicarboxylic acid from cyclohexanol
+5 | 16 | 11 | aromatic | Nitrating methylbenzene
+6 | 18 | 5 | nmr, amino-acids-dna, polymers | NMR solvents and an amino acid polymer
+7 | 21 | 12 | organic-analysis, nmr | Identifying compounds from spectra
+8 | 26 | 13 | amount-of-substance | Molar mass from gas data, and combustion volumes
+9 | 30 | 11 | rate-equations, halogenoalkanes | Hydrolysis rates and the Arrhenius equation
+@@ 2025 3 | June 2025 | https://www.aqa.org.uk/files/fHDU1dLPgDwvQhfFoKjgiI/6704dc4d3f609f285ad09f2081b20a3cf8d45fbd.pdf | https://www.aqa.org.uk/files/fHDU1dLPgDwvQhfFoKjUG2/8b3c49834bad3a7f6725aeb7c987eb208c6f6f76.pdf
+1 | 2 | 9 | energetics, thermodynamics | Enthalpy of solution by calorimetry and Hess's law
+2 | 6 | 15 | rate-equations | Iodine clock and orders of reaction
+3 | 10 | 11 | electrode-potentials | Measuring an electrode potential for iron ions
+4 | 14 | 9 | equilibria | Equilibrium constant for iron(III) and iodide
+5 | 16 | 10 | alcohols, organic-analysis | Telling two propanols apart by oxidation
+6 | 20 | 6 | carboxylic-acids, organic-intro-alevel | Stereoisomers and esters from a vegetable oil
+mc 7 | 22:amines 22:halogenoalkanes 23:kinetics 23:halogenoalkanes 24:period-3-oxides 24:atomic-structure 25:alkenes 25:group-2 25:periodicity 26:atomic-structure 26:transition-metals 26:organic-intro-alevel 27:period-3-oxides 27:group-2 27:atomic-structure 28:aldehydes-ketones 28:transition-metals 28:alcohols 29:periodicity 29:period-3-oxides 29:bonding 30:alkanes 31:amino-acids-dna 32:period-3-oxides 32:period-3-oxides 33:transition-metals 34:amino-acids-dna 35:amino-acids-dna 35:amines 35:alkenes
+@@ 2024 1 | June 2024 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-74051-QP-JUN24_PDF/35c5eadf51ce6991a4e03ec5d7ec2dfba1bee124.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-74051-MS-JUN24_PDF/09db36b7addc3bc676ee6c879f9be9fe8dab502c.pdf
+1 | 2 | 13 | atomic-structure | An early atomic model, and tellurium isotopes
+2 | 7 | 10 | group-2, amount-of-substance | Solubility of strontium hydroxide by titration
+3 | 11 | 14 | transition-metals, aqueous-ions | Iron complexes, catalysis and iron(II) reactions
+4 | 15 | 9 | kp, equilibria | Gas equilibrium and making ethanol
+5 | 18 | 10 | halogens | Reactions of chlorine and chlorides
+6 | 20 | 10 | electrode-potentials, transition-metals, redox | Vanadium redox, electrode potentials and purity
+7 | 23 | 8 | acids-bases | Ionic product of water and pH
+8 | 24 | 14 | thermodynamics | Enthalpy cycles, lattice enthalpy and feasibility
+9 | 28 | 17 | electrode-potentials, amount-of-substance, group-2 | Metal reactions, gas from a decomposition, and cells
+@@ 2024 2 | June 2024 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-74052-QP-JUN24_PDF/a055925913053fb2cdbbbcfb3bcfa6a4d464bb35.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-74052-MS-JUN24_PDF/13873a46c3de06011991293f1560fff68621762c.pdf
+1 | 2 | 11 | rate-equations | Bromination of propanone: rate and mechanism
+2 | 6 | 8 | equilibria | Kc and concentration calculations
+3 | 8 | 10 | alkanes, amount-of-substance | Cracking, and gas volumes in combustion
+4 | 12 | 13 | carboxylic-acids | Preparing and purifying an ester
+5 | 15 | 5 | organic-analysis | Test-tube tests for organic liquids
+6 | 16 | 12 | nmr, organic-intro-alevel | Isomers and NMR
+7 | 19 | 4 | amount-of-substance | Empirical and molecular formula from combustion
+8 | 20 | 12 | organic-synthesis, optical-isomerism | Multi-step synthesis and stereochemistry
+9 | 22 | 9 | amines | Making amines, and how basic they are
+10 | 24 | 12 | aromatic, amines | Stability of benzene, and an aromatic amine
+11 | 28 | 9 | energetics | Calorimetry and enthalpy of combustion
+@@ 2024 3 | June 2024 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-74053-QP-JUN24_PDF/5d3edc4d14a7954e35bfae9837f659812ca2fcf4.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-74053-MS-JUN24_PDF/75192907802668e37ca49aa288c453aa1fe0dace.pdf
+1 | 2 | 19 | carboxylic-acids | Making, purifying and testing aspirin
+2 | 6 | 11 | kinetics | Rate of marble chips with acid
+3 | 10 | 10 | rate-equations | Decomposition and an Arrhenius graph
+4 | 14 | 11 | acids-bases | Weak acid titration, Ka and buffers
+5 | 17 | 9 | transition-metals | Coloured complexes and energy of light
+mc 6 | 19:atomic-structure 19:atomic-structure 20:amount-of-substance 20:amount-of-substance 21:bonding 21:bonding 22:bonding 22:bonding 23:kinetics 24:kinetics 25:kinetics 25:electrode-potentials 26:acids-bases 26:periodicity 26:halogens 27:halogens 27:aqueous-ions 27:organic-intro-alevel 28:halogenoalkanes 28:organic-intro-alevel 28:organic-intro-alevel 29:aldehydes-ketones 29:polymers 29:equilibria 30:carboxylic-acids 30:polymers 30:polymers 31:amino-acids-dna 32:chromatography 34:amino-acids-dna
+@@ 2023 1 | June 2023 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-74051-QP-JUN23_PDF/65a20dd7befeb4fc5a07f1a2e609dab6c471f880.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-74051-MS-JUN23_PDF/d87e0710fe0a15deaad50558c4371addcf5090ad.pdf
+1 | 2 | 10 | transition-metals, bonding | Chromium complexes, isomers and a molecule's shape
+2 | 4 | 5 | electrode-potentials | An electrochemical cell and its salt bridge
+3 | 6 | 6 | period-3-oxides | Period 3 elements and oxides
+4 | 7 | 11 | kp | Nitrogen dioxide equilibrium and Kp
+5 | 10 | 16 | thermodynamics, energetics | Calcium chloride: calorimetry and a Born–Haber cycle
+6 | 14 | 10 | amount-of-substance, acids-bases, group-2 | Barium hydroxide titration
+7 | 16 | 17 | aqueous-ions, transition-metals, amount-of-substance | Aluminium complexes and an EDTA back titration
+8 | 21 | 5 | electrode-potentials | Methanol–oxygen fuel cell
+9 | 22 | 12 | atomic-structure | Time of flight and strontium isotopes
+10 | 24 | 13 | acids-bases | Weak acid pH, buffers and indicators
+@@ 2023 2 | June 2023 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-74052-QP-JUN23_PDF/96ef267cd653b043288a38c0fde2af2d1f877b3f.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-74052-MS-JUN23_PDF/a6d7160d3f76d1d06b94055e531340455256fc1f.pdf
+1 | 2 | 7 | kinetics | Measuring the rate of acid reactions
+2 | 4 | 5 | rate-equations | Rate equation and rate-determining step
+3 | 6 | 12 | organic-intro-alevel, alkenes, aldehydes-ketones | Reaction mechanisms and curly arrows
+4 | 8 | 15 | polymers, organic-synthesis, amines | Making a diamine and a nylon
+5 | 12 | 11 | nmr, organic-analysis | Identifying a compound from IR and NMR
+6 | 16 | 14 | organic-analysis | Tests to identify four organic liquids
+7 | 20 | 10 | amount-of-substance | Checking a gas syringe with propanone
+8 | 22 | 19 | energetics, alkanes, amount-of-substance | Biofuels: enthalpy, formulae and bond enthalpies
+9 | 26 | 12 | rate-equations, kinetics | Arrhenius equation and energy distributions
+@@ 2023 3 | June 2023 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-74053-QP-JUN23_PDF/957181c39c151bc2f5fc9edeecb2ac71698f59f4.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-74053-MS-JUN23_PDF/bd96d78ac5e3b62be02423b7b0dc726ff6e57220.pdf
+1 | 2 | 17 | carboxylic-acids | Making and purifying an ester
+2 | 6 | 8 | alcohols, organic-intro-alevel | Isomers of an alcohol, and dehydration
+3 | 8 | 12 | amino-acids-dna, chromatography | A small peptide, hydrolysis and TLC
+4 | 12 | 6 | aqueous-ions, group-2, halogens | Identifying two iron salts
+5 | 14 | 10 | energetics, bonding | Vaporising water, and polarity
+6 | 16 | 7 | acids-bases, group-2 | Calcium hydroxide in excess, and pH
+mc 7 | 17:atomic-structure 17:amount-of-substance 18:bonding 18:energetics 19:kinetics 19:kinetics 20:equilibria 20:period-3-oxides 20:bonding 21:acids-bases 21:acids-bases 21:acids-bases 22:periodicity 22:acids-bases 22:group-2 23:electrode-potentials 23:bonding 23:transition-metals 24:equilibria 24:organic-synthesis 25:transition-metals 25:kp 26:halogenoalkanes 26:halogenoalkanes 27:alcohols 27:alcohols 28:organic-analysis 28:amines 28:amino-acids-dna 29:amino-acids-dna
+@@ 2022 1 | June 2022 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2022.june.AQA-74051-QP-JUN22_PDF/7811acee1967d39da0ff3d7694099b2daa3475b0.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2022.june.AQA-74051-MS-JUN22_PDF/eb4f41053cc30d3344fb63fa273240c653472edb.pdf
+1 | 3 | 12 | kp, equilibria | Features of equilibrium, and Kp
+2 | 6 | 12 | atomic-structure | Rhenium isotopes and time of flight
+3 | 10 | 17 | redox, energetics, transition-metals | Hydrogen peroxide titration and bond enthalpy
+4 | 14 | 16 | acids-bases | pH of acids, bases and buffers
+5 | 17 | 15 | period-3-oxides, periodicity | Period 3 elements and compounds
+6 | 22 | 15 | halogens | Halogens and chlorine chemistry
+7 | 25 | 12 | transition-metals | Colour and shape of copper(II) complexes
+8 | 27 | 6 | electrode-potentials | Cells and electrode potentials
+@@ 2022 2 | June 2022 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2022.june.AQA-74052-QP-JUN22_PDF/cad8d34b4f7150aad81dccaca857a9bc8b0ff4c5.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2022.june.AQA-74052-MS-JUN22_PDF/7d112794340474367c8fde77393ed706c2a71925.pdf
+1 | 2 | 21 | rate-equations | Iodination of butanone: rate constant and activation energy
+2 | 8 | 11 | equilibria, halogenoalkanes | Equilibrium in making a fluoroalkene, and refrigerants
+3 | 11 | 11 | alkenes, organic-intro-alevel | Addition to an alkene, isomers and polymers
+4 | 13 | 9 | amino-acids-dna | Protein structure and peptide links
+5 | 15 | 12 | alcohols, alkenes | Preparing an alcohol: safety, purity and yield
+6 | 18 | 6 | nmr, organic-analysis | Identifying a compound from IR and NMR
+7 | 21 | 6 | carboxylic-acids | Hydrolysing an ester with alkali
+8 | 22 | 7 | aromatic | Acylation of benzene
+9 | 24 | 12 | alkenes, amount-of-substance, organic-analysis | Titrating olive oil with bromine
+10 | 28 | 10 | amines, organic-synthesis | Making amines, and how basic they are
+@@ 2022 3 | June 2022 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2022.june.AQA-74053-QP-JUN22_PDF/150513a644ff2006f083fe0b4ffcabb1fcb2e8f4.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2022.june.AQA-74053-MS-JUN22_PDF/528f34d6e928b2d94174a33062cb1ce2b8895f79.pdf
+1 | 3 | 18 | thermodynamics, energetics | Enthalpy of solution by cycle and by calorimetry
+2 | 8 | 6 | amount-of-substance, group-2, aqueous-ions | Formula of a mineral, and ion tests
+3 | 10 | 15 | halogenoalkanes, alkenes, organic-intro-alevel | Halogenoalkane mechanisms and stereoisomers
+4 | 14 | 10 | rate-equations | Rate of hydrogen peroxide decomposition
+5 | 18 | 11 | transition-metals, alkanes | Catalysts, cracking and autocatalysis
+mc 6 | 20:atomic-structure 20:amount-of-substance 21:bonding 21:kinetics 21:redox 22:electrode-potentials 22:electrode-potentials 22:acids-bases 23:acids-bases 23:acids-bases 23:atomic-structure 24:periodicity 24:halogens 24:transition-metals 25:transition-metals 25:transition-metals 25:alkanes 26:halogenoalkanes 26:alcohols 26:organic-intro-alevel 27:carboxylic-acids 27:polymers 27:polymers 28:amino-acids-dna 28:organic-synthesis 29:alcohols 29:amino-acids-dna 29:amino-acids-dna 30:alcohols 30:amino-acids-dna
+@@ 2021 1 | 2021 (autumn) | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-74051-QP-NOV21_PDF/a1b7fb6f3bfdaf90ea38f2e66b8093bcb5cc3b56.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-74051-MS-NOV21_PDF/46cb6d0859954862a94cc33688b7db45add4c52f.pdf
+1 | 2 | 11 | thermodynamics | Enthalpy changes of two Group 2 chlorides
+2 | 5 | 6 | atomic-structure | Isotopes and relative atomic mass
+3 | 6 | 12 | period-3-oxides, periodicity | Period 3 elements, reactions and oxides
+4 | 8 | 25 | transition-metals, aqueous-ions | Iron as a catalyst, and iron ions
+5 | 14 | 11 | kp | Sulfur dioxide equilibrium and Kp
+6 | 18 | 16 | acids-bases | Ionisation of water, pH and pH meters
+7 | 24 | 9 | thermodynamics | Feasibility of extracting aluminium
+8 | 26 | 8 | electrode-potentials | Using electrode potentials
+9 | 28 | 7 | electrode-potentials | Reactions in a lithium cell
+@@ 2021 2 | 2021 (autumn) | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-74052-QP-NOV21_PDF/6b189ed40a48c849284ec78abac27087aeed7133.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-74052-MS-NOV21_PDF/1f9724e409e734879810914b9ee0f68e2674cec5.pdf
+1 | 2 | 15 | carboxylic-acids, amount-of-substance | Hydrolysing coconut oil, and yield
+2 | 5 | 19 | alkanes, alcohols, organic-analysis | Fuels, cracking and greenhouse gases
+3 | 10 | 7 | energetics | Planning an enthalpy of combustion experiment
+4 | 12 | 9 | aromatic | Structure and nitration of benzene
+5 | 15 | 7 | equilibria | Ester hydrolysis equilibrium and Kc
+6 | 17 | 7 | organic-intro-alevel, optical-isomerism | Isomers, including optical and E/Z
+7 | 19 | 9 | nmr, organic-analysis | Identifying compounds from IR and NMR
+8 | 22 | 13 | organic-synthesis, alcohols, carboxylic-acids | Making a diester from cyclohexanol
+9 | 24 | 7 | halogenoalkanes | Ozone and chlorine radicals
+10 | 25 | 12 | rate-equations | Iodine clock, zero order and activation energy
+@@ 2021 3 | 2021 (autumn) | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-74053-QP-NOV21_PDF/8c75cd543982a59252c2ca64e5a8d88d650e1a39.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-74053-MS-NOV21_PDF/c67b26155948187c078a5b9160642f6c022410c0.pdf
+1 | 2 | 20 | amount-of-substance, polymers, thermodynamics, transition-metals | Ethanedioic acid: polyester, titration and free energy
+2 | 8 | 4 | chromatography, amino-acids-dna | Finding amino acids by TLC
+3 | 10 | 11 | aldehydes-ketones | Ketones, cyanide and the mechanism
+4 | 12 | 7 | halogens | Bromide with sulfuric acid, and halide tests
+5 | 14 | 5 | acids-bases | Making a buffer
+6 | 16 | 13 | alcohols, organic-analysis | Oxidising an alcohol, and the yield
+mc 7 | 19:transition-metals 19:halogens 20:kp 20:atomic-structure 20:organic-analysis 21:bonding 21:bonding 21:bonding 21:bonding 22:bonding 22:carboxylic-acids 22:amount-of-substance 23:kinetics 23:equilibria 23:redox 24:bonding 24:organic-intro-alevel 24:polymers 25:alkanes 25:alcohols 25:organic-intro-alevel 26:halogens 26:aromatic 26:amines 27:carboxylic-acids 27:amines 28:polymers 28:polymers 29:amino-acids-dna 29:amino-acids-dna
+@@ 2020 1 | 2020 (autumn) | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2020.november.AQA-74051-QP-NOV20_PDF/bd3f27c361f9b6582217c056eeb8eea14e2ffdef.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2020.november.AQA-74051-W-MS-NOV20_PDF/2af09d67b3c373e5b6081591c1ad1593a4ce4c6b.pdf
+1 | 2 | 10 | thermodynamics | Enthalpy cycles, lattice and hydration enthalpies
+2 | 6 | 15 | atomic-structure | Isotopes, Ar and mass spectrometry
+3 | 10 | 7 | periodicity, atomic-structure | Period 3 ionisation, radius and electronegativity
+4 | 12 | 12 | acids-bases | Weak acid pH and a buffer
+5 | 14 | 10 | aqueous-ions, transition-metals | Aluminium ions and their complexes
+6 | 16 | 11 | kp | Methanol equilibrium and partial pressures
+7 | 18 | 6 | bonding | Melting points and shapes of molecules
+8 | 20 | 8 | redox, halogens, amount-of-substance | Finding the concentration of bleach
+9 | 22 | 9 | halogens | Reactions of sodium halides
+10 | 23 | 11 | thermodynamics | Free energy and feasibility
+11 | 26 | 6 | electrode-potentials | A glucose–oxygen fuel cell
+@@ 2020 2 | 2020 (autumn) | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2020.november.AQA-74052-QP-NOV20_PDF/1ce33dc7b5eb1e2f0fc0054bc51eea20e76b2962.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2020.november.AQA-74052-W-MS-NOV20_PDF/6fa72f69518ac24ce63737c6d46bdf25747ff91b.pdf
+1 | 2 | 11 | rate-equations | Rate from a graph, and order
+2 | 6 | 7 | optical-isomerism, carboxylic-acids | A chiral drug and its functional groups
+3 | 8 | 13 | organic-analysis, alcohols, carboxylic-acids | Telling isomers apart with tests and IR
+4 | 10 | 16 | carboxylic-acids, amount-of-substance | Making aspirin, yield and purity
+5 | 14 | 9 | halogenoalkanes, amines | A bromoalkane reacting with ammonia
+6 | 16 | 10 | aromatic, alkenes, organic-synthesis | From benzene to polystyrene
+7 | 18 | 12 | nmr | NMR: solvents, splitting and shifts
+8 | 21 | 9 | amount-of-substance | Formula and water of crystallisation of citric acid
+9 | 23 | 18 | equilibria | Equilibrium constants in a hydration reaction
+@@ 2020 3 | 2020 (autumn) | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2020.november.AQA-74053-QP-NOV20_PDF/c7a008d8f8edc802a1d7b080130ce978b5e1b74d.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2020.november.AQA-74053-W-MS-NOV20_PDF/4f2d40d249554029aa493adc90332c7874c7ae39.pdf
+1 | 2 | 8 | alkanes, transition-metals | Nitrogen oxides and catalysts
+2 | 4 | 5 | period-3-oxides, transition-metals | Acidity of oxides, and the Contact process
+3 | 6 | 11 | transition-metals | Coloured complexes and colorimetry of iron tablets
+4 | 8 | 15 | rate-equations, transition-metals | Cisplatin: rate and the Arrhenius equation
+5 | 12 | 8 | energetics | Bomb calorimeter and uncertainty
+6 | 14 | 13 | electrode-potentials | Hydrogen electrode and a titanium potential
+mc 7 | 18:amount-of-substance 19:bonding 19:energetics 19:energetics 20:redox 20:rate-equations 20:acids-bases 21:acids-bases 21:halogens 21:halogens 22:atomic-structure 22:transition-metals 22:transition-metals 23:transition-metals 23:transition-metals 23:organic-intro-alevel 24:organic-intro-alevel 24:alkenes 24:alcohols 25:optical-isomerism 25:carboxylic-acids 25:alkenes 26:polymers 26:amino-acids-dna 26:redox 27:acids-bases 27:rate-equations 27:acids-bases 28:carboxylic-acids 28:amount-of-substance
+@@ 2019 1 | June 2019 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2019.june.AQA-74051-QP-JUN19_PDF/24ac747e2715cc5ca065f4e8148645ed08057d4e.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2019.june.AQA-74051-W-MS-JUN19_PDF/0f9e26a7256201b2e23daa90f46ec17a442928fe.pdf
+1 | 2 | 9 | thermodynamics | Born–Haber cycle for an iodide
+2 | 4 | 10 | atomic-structure | Mass spectrometry with electrospray
+3 | 6 | 7 | periodicity, bonding | Period 4 trends and arsenic compounds
+4 | 7 | 14 | aqueous-ions, transition-metals | Iron ion reactions and isomers of a complex
+5 | 10 | 13 | halogens | Halides with sulfuric acid
+6 | 12 | 16 | redox, amount-of-substance, transition-metals | Finding copper in an alloy by titration
+7 | 15 | 10 | kp | Sulfur trioxide equilibrium and Kp
+8 | 18 | 11 | bonding | Forces between molecules, and shapes
+9 | 21 | 15 | acids-bases | Weak acids, indicators and buffers
+@@ 2019 2 | June 2019 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2019.june.AQA-74052-QP-JUN19_PDF/ffcd90ff0d79cb0928203ee5badfa45459e6eac9.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2019.june.AQA-74052-W-MS-JUN19_PDF/20377a87cbb4ac148239bd83b3bc78c5b53ec5ee.pdf
+1 | 2 | 12 | amines | Making an amine, and base strength
+2 | 4 | 12 | alcohols, alkenes | Preparing cyclohexene, and adding bromine
+3 | 7 | 9 | alkenes, polymers | Isoprene, polymers and biodegrading
+4 | 10 | 6 | rate-equations | Initial rates and orders
+5 | 12 | 4 | rate-equations | Arrhenius calculation
+6 | 13 | 8 | organic-analysis, nmr | Identifying isomers with tests, NMR and IR
+7 | 16 | 7 | nmr, organic-intro-alevel | Naming and comparing isomers from data
+8 | 18 | 10 | aromatic, carboxylic-acids, organic-synthesis | Making paracetamol
+9 | 22 | 4 | chromatography, amino-acids-dna | Separating amino acids by TLC
+10 | 24 | 10 | amount-of-substance, organic-analysis | Formula of a dicarboxylic acid
+11 | 26 | 11 | carboxylic-acids, organic-analysis | Esters, biodiesel and carbon dioxide
+12 | 29 | 5 | amino-acids-dna | Hydrogen bonding in DNA
+13 | 30 | 7 | aldehydes-ketones | Reduction mechanism and a test
+@@ 2019 3 | June 2019 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2019.june.AQA-74053-QP-JUN19_PDF/a10b6ecc334164d757686c464b33565cf87f10af.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2019.june.AQA-74053-W-MS-JUN19_PDF/e8356516e99d093eb7434e9114ed3e1ee6010d4a.pdf
+1 | 2 | 13 | kinetics, bonding | Thiosulfate and acid: rate and temperature
+2 | 6 | 15 | acids-bases, amount-of-substance | Sulfuric acid, making a solution and Ka
+3 | 10 | 17 | electrode-potentials | Iron half-cell, and an EMF graph
+4 | 14 | 9 | aldehydes-ketones, polymers | Cyanide with ethanal, isomers and a polymer
+5 | 16 | 6 | redox, transition-metals | Iron in steel by manganate(VII) titration
+mc 6 | 18:amount-of-substance 19:amount-of-substance 19:energetics 20:equilibria 20:rate-equations 21:kp 21:kp 22:electrode-potentials 22:atomic-structure 22:group-2 23:group-2 23:halogens 23:transition-metals 24:group-2 24:aromatic 25:organic-synthesis 25:alcohols 26:organic-analysis 26:carboxylic-acids 26:alcohols 27:aromatic 27:amines 28:polymers 28:amino-acids-dna 29:amino-acids-dna 29:bonding 30:alcohols 30:alkenes 30:carboxylic-acids 31:amino-acids-dna

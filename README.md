@@ -10,6 +10,12 @@ This site is independent. It isn't made, checked or endorsed by AQA.
 
 Each topic is one text file in `content/`. Edit it on GitHub and commit to `main`. The site rebuilds and publishes itself in a couple of minutes. If a check fails, the old version stays online.
 
+### AQA past papers
+
+`content/papers.txt` lists each past paper: AQA's own links, and for every question its page, marks and topics, with a short description in our own words. The build checks that the marks add up to 105 or 90 and that every link goes to AQA.
+
+**Don't add AQA's papers, questions or mark schemes to this repository or the site.** [AQA's policy](https://www.aqa.org.uk/about-us/who-we-are/our-standards/copyright-intellectual-property-policy) doesn't allow its materials on other websites, but it does allow links. A student can open their own downloaded copy in the timed paper screen. It's drawn in their browser with PDF.js and never uploaded. Their answers (`src/answers.js`) are kept in IndexedDB on their device and aren't synced. Only the marks are.
+
 ### "Explain it simply" panels
 
 Every `##` heading in a lesson, and every lab, has a button that opens a plain-language version and the ideas it relies on. The text is in `content/simple/`:
