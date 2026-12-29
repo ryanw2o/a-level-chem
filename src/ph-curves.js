@@ -6,7 +6,7 @@
   const [a1, acid] = S('pa', 'Acid in the flask', [['1', 'Strong, such as HCl'], ['0', 'Weak, such as ethanoic acid']]), [b1, base] = S('pb', 'Base in the burette', [['1', 'Strong, such as NaOH'], ['0', 'Weak, such as ammonia']]), [i1, ind] = S('pi', 'Indicator', Object.keys(IND).map(k => [k, k]));
   const rg = el('input', { type: 'range', min: 0, max: 50, step: .1, value: v, id: 'pv', oninput: () => { v = +rg.value; draw(); } }), vl = el('label', { class: 'f', for: 'pv' });
   const pic = el('div'), out = el('div', { 'aria-live': 'polite' });
-  host.append(el('div', { class: 'tool' }, el('div', { class: 'ctl' }, a1, b1, i1, el('div', {}, vl, rg), el('p', { class: 'note' }, 'The flask holds 25.0 cm³ of 0.100 mol dm⁻³ acid. The burette holds 0.100 mol dm⁻³ base.')), el('div', { class: 'stage' }, pic, out)));
+  host.append(el('div', { class: 'tool see' }, el('div', { class: 'ctl' }, a1, b1, i1, el('div', {}, vl, rg), el('p', { class: 'note' }, 'The flask holds 25.0 cm³ of 0.100 mol dm⁻³ acid. The burette holds 0.100 mol dm⁻³ base.')), el('div', { class: 'stage' }, pic, out)));
   function pH(V, sa, sb) { let lo = 0, hi = 14; const T = 25 + V; for (let i = 0; i < 60; i++) { const p = (lo + hi) / 2, h = 10 ** -p, oh = 1e-14 / h, a = .1 * 25 / T * (sa ? 1 : KA / (KA + h)), b = .1 * V / T * (sb ? 1 : KB / (KB + oh)); h + b - oh - a > 0 ? lo = p : hi = p; } return (lo + hi) / 2; }
   const mix = (a, b, t) => 'rgb(' + [1, 3, 5].map(i => Math.round(parseInt(a.substr(i, 2), 16) * (1 - t) + parseInt(b.substr(i, 2), 16) * t)).join() + ')';
   function draw() {

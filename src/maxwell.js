@@ -4,7 +4,7 @@
   const f = (E, T) => { const k = R * T / 1000; return 2 * Math.sqrt(E / Math.PI) * k ** -1.5 * Math.exp(-E / k); };
   const frac = (Ea, T) => { let s = 0; const h = .02; for (let E = Ea; E < 80; E += h) s += f(E + h / 2, T) * h; return s; };
   const pic = el('div'), out = el('div', { 'aria-live': 'polite' }), l = el('label', { class: 'f', for: 'mt' }), r = el('input', { type: 'range', min: 250, max: 600, step: 10, value: T, id: 'mt', oninput: () => { T = +r.value; draw(); } }), c = el('input', { type: 'checkbox', onchange: () => { cat = c.checked; draw(); } });
-  host.append(el('div', { class: 'tool' }, el('div', { class: 'ctl' }, el('div', {}, l, r), el('div', { class: 'inl' }, el('label', {}, c, 'Add a catalyst')), el('p', { class: 'note' }, 'The activation energy here is 12 kJ mol⁻¹, or 8 with a catalyst. Real ones are usually 50 or more. The shaded area would then be too small to see.')), el('div', { class: 'stage' }, pic, out)));
+  host.append(el('div', { class: 'tool see' }, el('div', { class: 'ctl' }, el('div', {}, l, r), el('div', { class: 'inl' }, el('label', {}, c, 'Add a catalyst')), el('p', { class: 'note' }, 'The activation energy here is 12 kJ mol⁻¹, or 8 with a catalyst. Real ones are usually 50 or more. The shaded area would then be too small to see.')), el('div', { class: 'stage' }, pic, out)));
   function draw() {
     const Ea = cat ? 8 : 12, X = E => 50 + E * 22, Y = y => 300 - y * 1050, cur = T => { let d = ''; for (let E = 0; E <= 24; E += .1) d += (d ? 'L' : 'M') + X(E).toFixed(1) + ' ' + Y(f(E, T)).toFixed(1); return d; };
     let a = `M${X(Ea)} 300`; for (let E = Ea; E <= 24; E += .1) a += `L${X(E).toFixed(1)} ${Y(f(E, T)).toFixed(1)}`; a += `L${X(24)} 300Z`;
