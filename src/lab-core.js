@@ -12,8 +12,8 @@
   const loop = (node, f) => new Promise(done => { const t0 = performance.now(); const go = t => { if (!node.isConnected) return; f(Math.max(0, t - t0) / 1000) ? done() : requestAnimationFrame(go); }; requestAnimationFrame(go); });
 
   function kit(host) {
-    let sec, n = 0;
-    const show = node => { const y = node.getBoundingClientRect(); if (y.top < 130 || y.top > innerHeight - 180) scrollTo({ top: y.top + scrollY - 150, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
+    let sec, n = 0, began = false; ['pointerdown', 'keydown'].forEach(t => host.addEventListener(t, () => began = true, { capture: true }));
+    const show = node => { if (!began) return; const y = node.getBoundingClientRect(); if (y.top < 58 || y.top > innerHeight * .45) scrollTo({ top: y.top + scrollY - 76, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
     const add = (...k) => { sec.append(...k); return k[0]; };
     const L = {
       ch, h, svg, T, rnd, pick, jit, fx, round, sg, loop, add,

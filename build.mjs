@@ -7,6 +7,7 @@ import { figure } from './lib/figures.mjs';
 import { MECH } from './lib/mechanisms.mjs';
 import { tools, dataPage } from './lib/pages.mjs';
 import { labs } from './lib/labs.mjs';
+import { howHtml } from './lib/labs-how.mjs';
 import { GAME } from './lib/game.mjs';
 
 const OUT = 'dist';
@@ -36,7 +37,7 @@ const icon = {
   search: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   theme: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>',
 };
-function page({ file, title, desc, body, sec = '', depth = 0, scripts = [], nav = '' }) {
+function page({ file, title, desc, body, sec = '', depth = 0, scripts = [], nav = '', cls = '' }) {
   const r = depth ? '../' : '';
   const full = title ? `${title} | ${cfg.name}` : `${cfg.name}: ${cfg.tagline}`;
   const html = `<!doctype html>
@@ -47,7 +48,7 @@ function page({ file, title, desc, body, sec = '', depth = 0, scripts = [], nav 
 <link rel="preload" href="${r}assets/fonts/next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${r}assets/katex.css?${v}"><link rel="stylesheet" href="${r}assets/site.css?${v}">
 <script>try{var t=localStorage.getItem('titre-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head>
-<body class="${sec ? 's-' + sec : ''}" data-root="${r}"><a class="skip" href="#main">Skip to content</a>
+<body class="${[sec && 's-' + sec, cls].filter(Boolean).join(' ')}" data-root="${r}"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><a class="brand" href="${r}index.html"><svg viewBox="0 0 20 28" width="17" height="24" aria-hidden="true"><path d="M4 1h12M6 1v19a4 4 0 0 0 8 0V1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 12h6v8a3 3 0 0 1-6 0z" fill="var(--manganate)"/></svg>${cfg.name}</a>
 <nav aria-label="Main">${NAV.map(([h, n]) => `<a href="${r}${h}"${nav === h ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
 <div class="top-r"><button class="ib" id="search-b" aria-label="Search">${icon.search}</button><button class="ib" id="theme-b" aria-label="Switch between light and dark">${icon.theme}</button></div></div></header>
@@ -114,7 +115,7 @@ page({ file: 'practicals.html', title: 'Required practicals', desc: 'All 12 AQA 
 
 /* ---- labs ---- */
 page({ file: 'labs.html', nav: 'labs.html', title: 'Labs', desc: 'All 12 AQA A-Level Chemistry required practicals as interactive labs.', scripts: ['../data/game.js', 'lab-game.js', 'labs-list.js'], body: `<div class="wrap nar"><header class="ph"><h1>Labs</h1><p class="lead">Do all 12 required practicals on screen. Pick up the equipment, pour, weigh and measure, and earn stars for getting things right first time.</p></header><div id="rank"></div><p>For a written summary of each one, see <a href="practicals.html">required practicals</a>.</p><ol class="rows labs">${labs.map(l => `<li class="s-${pracs[l.n - 1].t.sec}"><a class="row" href="${l.file}" data-id="${l.id}"><span class="r-ref">${l.n}</span><span class="r-t"><strong>${l.title}</strong><span>${l.desc}</span></span><span class="r-d"></span></a></li>`).join('')}</ol><h2>Badges</h2><p id="bdg-n"></p><div class="bdgs" id="bdgs"></div></div>` });
-for (const l of labs) { const t = pracs[l.n - 1].t; page({ file: l.file, nav: 'labs.html', title: l.title, desc: l.desc, sec: t.sec, scripts: ['../data/game.js', 'lab-core.js', 'lab-game.js', 'lab-bench.js', 'lab-shelf.js', l.js], body: `<div class="wrap nar"><header class="ph"><p class="note"><a href="labs.html">Labs</a>, required practical ${l.n}</p><h1>${l.title}</h1><p class="lead">${l.desc}</p><p class="note">Revise it first: <a href="practicals.html#rp${l.n}">method and exam tips</a>, or the lesson on <a href="t/${t.id}.html">${esc(t.title)}</a>.</p></header><div id="lb" data-lab="${l.id}"></div></div>` }); }
+for (const l of labs) { const t = pracs[l.n - 1].t; page({ file: l.file, nav: 'labs.html', title: l.title, desc: l.desc, sec: t.sec, cls: 'lab-p', scripts: ['../data/game.js', 'lab-core.js', 'lab-game.js', 'lab-bench.js', 'lab-shelf.js', l.js], body: `<div class="wrap nar"><header class="ph"><p class="note"><a href="labs.html">Labs</a>, required practical ${l.n}</p><h1>${l.title}</h1><p class="lead">${l.desc}</p><p class="note">Revise it first: <a href="practicals.html#rp${l.n}">method and exam tips</a>, or the lesson on <a href="t/${t.id}.html">${esc(t.title)}</a>.</p></header>${howHtml(l.n)}<div id="lb" data-lab="${l.id}"></div></div>` }); }
 
 /* ---- tools ---- */
 page({ file: 'tools.html', nav: 'tools.html', title: 'Tools', desc: 'Interactive chemistry tools: mechanisms, molecular shapes, pH curves, a virtual ion lab and more.', body: `<div class="wrap nar"><header class="ph"><h1>Tools</h1><p class="lead">For the parts of chemistry that are easier to understand when you can change something and see what happens.</p></header><ul class="tools">${tools.map(t => `<li><a href="${t.file}"><strong>${t.title}</strong><span>${t.desc}</span></a></li>`).join('')}</ul></div>` });

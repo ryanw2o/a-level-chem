@@ -55,5 +55,8 @@ Then serve the `dist` folder, for example with `npx http-server dist`.
 - `lib/labs.mjs` lists the 12 labs. `src/labs-a.js` to `labs-d.js` hold three labs each, in order.
 - `src/lab-core.js` has questions, tables and graphs. `src/lab-bench.js` has the drag-and-drop bench and the drawings of the equipment. `src/lab-shelf.js` is the test tube bench used by labs 4, 6 and 11.
 - Everything on the bench works by dragging, by tapping an item and then a place, or by keyboard.
+- `lib/labs-how.mjs` has the instructions shown at the top of each lab. Keep its parts in the same order as the numbered sections in the lab.
+- On the bench, `B.pour`, `B.dip`, `B.sprinkle` and `B.place` move equipment over the rim of a container, not through its side. Liquids drawn with `A.lq` stay level when tipped.
+- `B.need('...', 'item>place')` is one step. The guide uses the item and place names to say what to move.
 - `lib/game.mjs` holds the ranks and badges, and `src/lab-game.js` the scoring. The best score for a lab is saved as `qs.lab1` (0 to 1) and a badge as `read['badge-b1']`, so both follow the visitor's sync code.
 - `src/formulae-core.js` holds the molecules for the formula tool, one per line: name, family, SMILES, structural formula. Both drawings are made from the SMILES. `npm test` checks that the atoms match and that nothing overlaps.
