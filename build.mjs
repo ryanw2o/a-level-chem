@@ -6,6 +6,7 @@ import { parseTopic, inline, esc } from './lib/markup.mjs';
 import { figure } from './lib/figures.mjs';
 import { MECH } from './lib/mechanisms.mjs';
 import { tools, dataPage } from './lib/pages.mjs';
+import { labs } from './lib/labs.mjs';
 
 const OUT = 'dist';
 const SYNC = process.env.SYNC_PROJECT || cfg.sync; // Firebase project ID for sync codes, or '' for none
@@ -29,7 +30,7 @@ for (const t of topics) {
 }
 const v = Date.now().toString(36);
 
-const NAV = [['topics.html', 'Topics'], ['bridging.html', 'Bridging'], ['flashcards.html', 'Flashcards'], ['practice.html', 'Tests'], ['tools.html', 'Tools']];
+const NAV = [['topics.html', 'Topics'], ['bridging.html', 'Bridging'], ['flashcards.html', 'Flashcards'], ['practice.html', 'Tests'], ['labs.html', 'Labs'], ['tools.html', 'Tools']];
 const icon = {
   search: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   theme: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>',
@@ -88,6 +89,7 @@ page({ file: 'index.html', title: '', desc: `Free AQA A-Level Chemistry lessons,
 <section class="wrap" id="today" hidden></section>
 <section class="wrap split"><div class="s-bridge"><h2>Coming from Combined Higher?</h2><p>A-Level assumes some chemistry that only triple students were taught, such as titrations, percentage yield, fuel cells and esters. The ${topics.filter(t => t.sec === 'bridge').length} bridging lessons cover it.</p><p><a class="btn" href="bridging.html#check">Take the starting check</a></p></div>
 <div><h2>Preparing for an exam?</h2><p>Build a test from any mix of topics, or sit a timed paper with the same topics, marks and length as the real Paper 1, 2 or 3. You mark written answers against a mark scheme.</p><p><a class="btn" href="practice.html">Start a test</a></p></div></section>
+<section class="wrap"><h2>Do the practicals</h2><p>All 12 required practicals, as labs you can do on screen. You take the readings, and the results are different every time. <a href="labs.html">Go to the labs</a>.</p></section>
 <section class="wrap"><h2>Things you can move and try</h2><ul class="tools">${tools.map(t => `<li><a href="${t.file}"><strong>${t.title}</strong><span>${t.desc}</span></a></li>`).join('')}</ul></section>` });
 
 page({ file: 'topics.html', nav: 'topics.html', title: 'Topics', desc: `All ${count.t} AQA A-Level Chemistry topics with lessons, flashcards and questions.`, body: `<div class="wrap nar"><header class="ph"><h1>Topics</h1><p class="lead">The order and numbers match the AQA specification. Year 1 topics are also the AS course.</p></header>
@@ -107,11 +109,15 @@ page({ file: 'progress.html', title: 'Your progress', desc: 'See, back up or res
 /* ---- practicals: pulled from the lessons ---- */
 const pracs = topics.flatMap(t => [...t.html.matchAll(/<aside class="box practical">([\s\S]*?)<\/aside>/g)].map(m => ({ n: +m[1].match(/(\d+):/)[1], h: m[1], t }))).sort((a, b) => a.n - b.n);
 if (pracs.map(p => p.n).join() !== '1,2,3,4,5,6,7,8,9,10,11,12') throw new Error('Practicals missing: ' + pracs.map(p => p.n));
-page({ file: 'practicals.html', title: 'Required practicals', desc: 'All 12 AQA A-Level Chemistry required practicals.', body: `<div class="wrap nar"><header class="ph"><h1>Required practicals</h1><p class="lead">At least 15% of the marks across your papers test practical work. These are the 12 practicals and the details examiners ask about.</p></header><div class="prose">${pracs.map(p => `<section class="s-${p.t.sec}" id="rp${p.n}"><aside class="box practical">${p.h.replaceAll('href="../', 'href="')}</aside><p class="after">From <a href="t/${p.t.id}.html">${esc(p.t.title)}</a></p></section>`).join('')}</div></div>` });
+page({ file: 'practicals.html', title: 'Required practicals', desc: 'All 12 AQA A-Level Chemistry required practicals.', body: `<div class="wrap nar"><header class="ph"><h1>Required practicals</h1><p class="lead">At least 15% of the marks across your papers test practical work. These are the 12 practicals and the details examiners ask about.</p></header><div class="prose">${pracs.map(p => `<section class="s-${p.t.sec}" id="rp${p.n}"><aside class="box practical">${p.h.replaceAll('href="../', 'href="')}</aside><p class="after"><a href="lab-${p.n}.html">Do this practical on screen</a>. From <a href="t/${p.t.id}.html">${esc(p.t.title)}</a>.</p></section>`).join('')}</div></div>` });
+
+/* ---- labs ---- */
+page({ file: 'labs.html', nav: 'labs.html', title: 'Labs', desc: 'All 12 AQA A-Level Chemistry required practicals as interactive labs.', scripts: ['labs-list.js'], body: `<div class="wrap nar"><header class="ph"><h1>Labs</h1><p class="lead">Do all 12 required practicals on screen. You make the choices, take the readings and work out the result. The numbers change every time.</p></header><p>For a written summary of each one, see <a href="practicals.html">required practicals</a>.</p><ol class="rows labs">${labs.map(l => `<li class="s-${pracs[l.n - 1].t.sec}"><a class="row" href="${l.file}" data-id="${l.id}"><span class="r-ref">${l.n}</span><span class="r-t"><strong>${l.title}</strong><span>${l.desc}</span></span><span class="r-d"></span></a></li>`).join('')}</ol></div>` });
+for (const l of labs) { const t = pracs[l.n - 1].t; page({ file: l.file, nav: 'labs.html', title: l.title, desc: l.desc, sec: t.sec, scripts: ['lab-core.js', l.js], body: `<div class="wrap nar"><header class="ph"><p class="note"><a href="labs.html">Labs</a>, required practical ${l.n}</p><h1>${l.title}</h1><p class="lead">${l.desc}</p><p class="note">Revise it first: <a href="practicals.html#rp${l.n}">method and exam tips</a>, or the lesson on <a href="t/${t.id}.html">${esc(t.title)}</a>.</p></header><div id="lb" data-lab="${l.id}"></div></div>` }); }
 
 /* ---- tools ---- */
 page({ file: 'tools.html', nav: 'tools.html', title: 'Tools', desc: 'Interactive chemistry tools: mechanisms, molecular shapes, pH curves, a virtual ion lab and more.', body: `<div class="wrap nar"><header class="ph"><h1>Tools</h1><p class="lead">For the parts of chemistry that are easier to understand when you can change something and see what happens.</p></header><ul class="tools">${tools.map(t => `<li><a href="${t.file}"><strong>${t.title}</strong><span>${t.desc}</span></a></li>`).join('')}</ul></div>` });
-for (const t of tools) page({ file: t.file, nav: 'tools.html', title: t.title, desc: t.desc, sec: t.sec, scripts: [t.js], body: `<div class="wrap"><header class="ph"><h1>${t.title}</h1><p class="lead">${t.lead || t.desc}</p></header>${t.html}</div>` });
+for (const t of tools) page({ file: t.file, nav: 'tools.html', title: t.title, desc: t.desc, sec: t.sec, scripts: [].concat(t.js), body: `<div class="wrap"><header class="ph"><h1>${t.title}</h1><p class="lead">${t.lead || t.desc}</p></header>${t.html}</div>` });
 page({ file: 'data.html', title: 'Data and formulae', desc: 'Constants, formulae, spectroscopy data and colours for AQA A-Level Chemistry.', body: `<div class="wrap nar"><header class="ph"><h1>Data and formulae</h1><p class="lead">What you're given in the exam, and what you have to remember.</p></header><div class="prose">${dataPage(figure)}</div></div>` });
 page({ file: 'about.html', title: 'About this site', desc: `About ${cfg.name}.`, body: `<div class="wrap nar"><header class="ph"><h1>About this site</h1></header><div class="prose">
 <p>${cfg.name} is a free study site for students taking AQA A-Level Chemistry (7405) or AS Chemistry (7404). In a titration, the titre is the volume you measure to find something out.</p>
@@ -128,7 +134,7 @@ const idx = topics.flatMap(t => {
   const parts = t.html.split(/(?=<h2 id=")/);
   const txt = h => h.replace(/<span class="katex">.*?<\/span><\/span><\/span>/g, ' ').replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<annotation[\s\S]*?<\/annotation>/g, ' ').replace(/<(sub|sup|\/sub|\/sup|strong|\/strong|em|\/em|span[^>]*|\/span)>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
   return parts.map(p => { const m = p.match(/^<h2 id="([^"]+)">(.*?)<\/h2>/); return { u: `t/${t.id}.html${m ? '#' + m[1] : ''}`, t: t.title, h: m ? txt(m[2]) : '', x: txt(p.replace(/^<h2.*?<\/h2>/, '')) }; });
-}).concat(tools.map(t => ({ u: t.file, t: t.title, h: '', x: t.desc })), pracs.map(p => ({ u: `practicals.html#rp${p.n}`, t: `Required practical ${p.n}`, h: '', x: p.h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') })), [{ u: 'data.html', t: 'Data and formulae', h: '', x: 'constants gas constant avogadro infrared nmr chemical shift formula colours' }]);
+}).concat(tools.map(t => ({ u: t.file, t: t.title, h: '', x: t.desc })), labs.map(l => ({ u: l.file, t: `Lab: ${l.title}`, h: '', x: `required practical ${l.n} ${l.desc}` })), pracs.map(p => ({ u: `practicals.html#rp${p.n}`, t: `Required practical ${p.n}`, h: '', x: p.h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') })), [{ u: 'data.html', t: 'Data and formulae', h: '', x: 'constants gas constant avogadro infrared nmr chemical shift formula colours' }]);
 fs.writeFileSync(`${OUT}/data/search.js`, 'window.IDX=' + JSON.stringify(idx));
 fs.writeFileSync(`${OUT}/data/mech.js`, 'window.MECH=' + JSON.stringify(MECH.map(m => ({ id: m.id, t: m.t, type: m.type, topic: m.topic, eq: inline(m.eq), cond: inline(m.cond), pre: m.pre ? inline(m.pre) : '', steps: m.steps.map(s => ({ svg: s.svg, cap: inline(s.cap) })) }))));
 

@@ -1,6 +1,6 @@
 # Titre
 
-A free study site for AQA A-Level Chemistry (7405): lessons, flashcards, exam-style questions, timed papers and interactive tools. It includes bridging lessons for students who took Combined Science Higher.
+A free study site for AQA A-Level Chemistry (7405): lessons, flashcards, exam-style questions, timed papers, interactive labs for the 12 required practicals, and other tools. It includes bridging lessons for students who took Combined Science Higher.
 
 It is a static site with no accounts and no tracking. Progress is saved in the visitor's own browser. If they create a sync code, it is also saved in a small Firebase database so they can use it on other devices.
 
@@ -49,3 +49,8 @@ You need Node 22 or later.
     npm test
 
 Then serve the `dist` folder, for example with `npx http-server dist`.
+
+## Labs and formula tool
+
+- `lib/labs.mjs` lists the 12 labs. `src/lab-core.js` holds the shared parts (questions, tables, graphs). `src/labs-measure.js` and `src/labs-make.js` hold the labs. A finished lab is saved with the visitor's progress as `lab1` to `lab12`.
+- `src/formulae-core.js` holds the molecules for the formula tool, one per line: name, family, SMILES, structural formula. Both drawings are made from the SMILES. `npm test` checks that the atoms match and that nothing overlaps.

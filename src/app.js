@@ -174,7 +174,7 @@
   /* ---- home page ---- */
   const td = $('#today');
   if (td) {
-    const n = due(Object.keys(S.cards).filter(id => cIndex[id])).length, last = Object.entries(S.read).sort((a, b) => b[1] - a[1])[0], bits = [];
+    const n = due(Object.keys(S.cards).filter(id => cIndex[id])).length, last = Object.entries(S.read).filter(e => DB.topics.some(t => t.id === e[0])).sort((a, b) => b[1] - a[1])[0], bits = [];
     if (n) bits.push(el('p', {}, `${plural(n, 'flashcard')} ready to review.`), el('a', { class: 'btn', href: 'flashcards.html' }, 'Review now'));
     if (last) { const k = DB.topics.findIndex(t => t.id === last[0]), nx = DB.topics.slice(k + 1).find(t => !S.read[t.id]); if (nx) bits.push(el('p', {}, 'Next lesson: ', el('a', { href: `t/${nx.id}.html` }, nx.t))); }
     if (bits.length) { td.append(...bits); td.hidden = false; }

@@ -22,5 +22,9 @@ for (const f of files) {
 globalThis.window = {}; new Function('window', fs.readFileSync(D + '/data/db.js', 'utf8'))(window);
 const seen = new Set(); let q = 0, c = 0;
 for (const t of window.DB.topics) for (const x of [...t.q, ...t.c]) { if (seen.has(x.id)) fail('duplicate id ' + x.id); seen.add(x.id); x.k ? q++ : c++; const s = JSON.stringify(x).replace(/<annotation.*?<\/annotation>/g, ''); if (/\*\*|~|\$/.test(s)) fail(`${t.id}: leftover markup in ${s.slice(0, 160)}`); }
+// Formula tool: the structural formula must match the drawn molecule, and no two atoms may overlap
+await import('../src/formulae-core.js'); const F = globalThis.FORM, no = (...a) => { bad++; console.error('Formula:', ...a); };
+for (const m of F.mols) { if (F.hill(F.count(m.parts.join(''))) !== m.mf || m.grp.length !== m.g.at.length) no(m.name, 'atoms don’t match'); for (const k of ['full', 'sk']) { const p = [...m[k].P, ...m[k].H.map(h => h[1])]; p.forEach((a, i) => p.slice(0, i).forEach(b => Math.hypot(a[0] - b[0], a[1] - b[1]) < .72 && no(m.name, k, 'atoms overlap'))); } for (const o of F.mols) if (o !== m && !(o.ez && m.ez) && F.same(o.g, m.g)) no(m.name, o.name, 'are the same'); }
+console.log(`${F.mols.length} molecules drawn`);
 console.log(`${files.length} pages, ${links} links, ${q} questions, ${c} cards. ${bad ? bad + ' problems' : 'All good'}`);
 process.exit(bad ? 1 : 0);
