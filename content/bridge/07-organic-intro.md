@@ -118,3 +118,34 @@ Name the ester made from ethanol and ethanoic acid :: Ethyl ethanoate
 + Methyl propanoate
 + Water
 ! The alcohol gives the first word, "methyl".
+
+? What is the general formula of the alkenes?
+* ~C_nH_{2n}~
+- ~C_nH_{2n+2}~
+- ~C_nH_{2n-2}~
+- ~C_nH_{2n+1}OH~
+! Alkenes have two hydrogens fewer than the alkane with the same number of carbons.
+
+? What is formed when ethene reacts with steam and a catalyst?
+* Ethanol
+- Ethane
+- Ethanoic acid
+- Poly(ethene)
+! Water adds across the double bond.
+
+? What is the formula of butan-1-ol?
+* ~CH3CH2CH2CH2OH~
+- ~CH3CH2CH2OH~
+- ~CH3CH2CH2COOH~
+- ~CH3CH2CH2CH3~
+! *But-* means four carbons, and *-ol* means an –OH group.
+
+@? [2] Describe two things you see when a small piece of sodium is added to ethanol.
++ Bubbles of gas (hydrogen)
++ The sodium sinks, gets smaller and disappears
+! It is like the reaction with water, but gentler. The other product is sodium ethoxide.
+
+@? [2] Fermentation makes ethanol from sugar. State two conditions it needs, with a reason for one of them.
++ Yeast, warm conditions of about 30 to 40 °C, water and no air (any two)
++ For example, a higher temperature would denature the enzymes in yeast, or oxygen would let ethanol be oxidised
+! ~C6H12O6 -> 2C2H5OH + 2CO2~

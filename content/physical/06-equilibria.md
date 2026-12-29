@@ -121,3 +121,73 @@ Why is a compromise temperature used for an exothermic industrial reaction? :: A
 + There are 3 moles of gas on the left and 1 on the right
 + The equilibrium shifts to the right to oppose the increase in pressure
 ! Mentioning only "fewer moles" without the opposing idea often loses a mark.
+
+? What is the effect of a catalyst on a reversible reaction in a closed container?
+* Equilibrium is reached sooner, and Kc stays the same
+- Equilibrium is reached sooner, and Kc increases
+- The yield of product increases, and Kc stays the same
+- The forward reaction speeds up, but the reverse doesn't
+! A catalyst speeds up both directions equally.
+
+? Kc for a reaction is 0.25 at a certain temperature. What is Kc for the reverse reaction at the same temperature?
+* 4.0
+- −0.25
+- 0.25
+- 0.50
+! The expression is turned upside down, so it is 1 ÷ 0.25.
+
+? Sodium hydroxide is added to an orange mixture at equilibrium: ~2CrO4^2- + 2H^+ <=> Cr2O7^2- + H2O~. ~CrO4^2-~ is yellow and ~Cr2O7^2-~ is orange. What happens?
+* It turns yellow, because the equilibrium shifts to replace ~H^+~
+- It turns a deeper orange, because the equilibrium shifts to use up ~OH^-~
+- It turns yellow, because Kc decreases
+- Nothing, because ~OH^-~ isn't in the equation
+! ~OH^-~ removes ~H^+~, so the equilibrium shifts left. Kc changes only with temperature.
+
+? Which statement is true of any reaction at equilibrium?
+* The forward and reverse reactions have the same rate
+- The concentrations of reactants and products are equal
+- Both reactions have stopped
+- Kc is equal to 1
+! Concentrations stay constant, but they don't have to be equal.
+
+#? [4] A 5.00 dm³ flask contains 0.200 mol of ~SO2~, 0.150 mol of ~O2~ and 0.600 mol of ~SO3~ at equilibrium. ~2SO2 + O2 <=> 2SO3~. Calculate Kc.
+= 300 mol⁻¹ dm³ ;; (0.12*0.12)/(0.04*0.04*0.03)
+! Concentrations are 0.0400, 0.0300 and 0.120 mol dm⁻³. Kc = 0.120² ÷ (0.0400² × 0.0300) = 300 mol⁻¹ dm³.
+
+#? [5] 1.00 mol of ~N2~ and 3.00 mol of ~H2~ are mixed in a 2.00 dm³ flask. At equilibrium there is 0.400 mol of ~NH3~. ~N2 + 3H2 <=> 2NH3~. Calculate Kc.
+= 0.0579 mol⁻² dm⁶ ;; (0.2*0.2)/(0.4*1.2*1.2*1.2)
+! At equilibrium ~N2~ = 0.800 mol and ~H2~ = 2.40 mol. Concentrations: ~N2~ 0.400, ~H2~ 1.20, ~NH3~ 0.200. Kc = 0.200² ÷ (0.400 × 1.20³) = 0.0579.
+
+#? [3] For ~H2(g) + I2(g) <=> 2HI(g)~, Kc = 54.0. At equilibrium [~H2~] = 0.0200 and [~I2~] = 0.0300 mol dm⁻³. Calculate [HI] in mol dm⁻³.
+= 0.180 mol dm⁻³ ;; sqrt(54*0.02*0.03)
+! [HI]² = 54.0 × 0.0200 × 0.0300 = 0.0324, so [HI] = 0.180.
+
+#? [2] 0.500 mol of ~PCl5~ is heated. At equilibrium 0.150 mol of ~PCl5~ is left. ~PCl5(g) <=> PCl3(g) + Cl2(g)~. Calculate the total amount of gas at equilibrium, in mol.
+= 0.850 mol ;; 0.15+0.35+0.35
+! 0.350 mol of ~PCl5~ has reacted, so there is 0.350 mol of each product. The total is 0.150 + 0.350 + 0.350.
+
+@? [4] Methanol is made from carbon monoxide and hydrogen in an exothermic reaction at about 250 °C. Explain why this temperature is described as a compromise.
++ A lower temperature would shift the equilibrium in the exothermic (forward) direction and give a higher yield
++ But a lower temperature would make the reaction too slow
++ A higher temperature would be faster, but the yield would be lower
++ So 250 °C gives a reasonable yield at a reasonable rate
+! "Compromise" questions always need both the yield and the rate.
+
+@? [2] You can calculate Kc for making an ester from an acid and an alcohol without knowing the volume of the mixture. Explain why.
++ There are the same number of moles on each side of the equation
++ So the volumes cancel in the Kc expression
+! For the same reason, this Kc has no units.
+
+@? [3] ~N2O4(g) <=> 2NO2(g)~, Δ*H* = +57 kJ mol⁻¹. ~N2O4~ is colourless and ~NO2~ is brown. State and explain what you see when a sealed tube of the mixture is cooled.
++ The brown colour gets paler
++ The equilibrium shifts in the exothermic direction, to the left
++ This opposes the decrease in temperature
+! Name the direction and say what the shift opposes.
+
+@? [5] Describe how to find Kc for ~CH3COOC2H5 + H2O <=> CH3COOH + C2H5OH~, using hydrochloric acid as a catalyst and sodium hydroxide solution for a titration.
++ Mix known amounts of the ester, water and hydrochloric acid in a sealed flask
++ Leave it at constant temperature for about a week to reach equilibrium
++ Titrate a sample with standard sodium hydroxide using phenolphthalein
++ Subtract the amount of hydrochloric acid to find the amount of ethanoic acid at equilibrium
++ Work out the other amounts from the equation and put them into the Kc expression
+! The flask is sealed so that the volatile ester and ethanol can't escape.

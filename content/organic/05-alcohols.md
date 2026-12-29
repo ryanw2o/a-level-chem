@@ -137,3 +137,78 @@ How do you dry an organic liquid? :: Add an anhydrous salt such as ~MgSO4~ or ~C
 + To remove water (it is a drying agent)
 + The liquid changes from cloudy to clear
 ! Don't write "colourless" for "clear".
+
+? How many alkenes, including stereoisomers, form when pentan-3-ol is dehydrated?
+* 2
+- 1
+- 3
+- 4
+! Losing a hydrogen from either side gives pent-2-ene, which has E and Z isomers.
+
+? What do you see when acidified potassium dichromate(VI) oxidises an alcohol?
+* Orange to green
+- Green to orange
+- Purple to colourless
+- Orange to colourless
+! ~Cr2O7^2-~ is orange and ~Cr^3+~ is green.
+
+? What type of alcohol is 3-methylbutan-2-ol?
+* Secondary
+- Primary
+- Tertiary
+- Diol
+! The carbon with –OH is joined to two other carbons.
+
+? Which conditions are used to make ethanol from ethene and steam in industry?
+* Concentrated phosphoric acid, 300 °C and a high pressure
+- Yeast, 35 °C and no air
+- Nickel, 150 °C and hydrogen
+- Acidified potassium dichromate(VI), under reflux
+! It is an addition reaction, with an atom economy of 100%.
+
+? Why is a mixture heated under reflux when a primary alcohol is changed into a carboxylic acid?
+* Volatile substances condense and go back into the flask, so oxidation is complete
+- It lets the aldehyde escape as it forms
+- It keeps oxygen out of the mixture
+- It raises the boiling point of the alcohol
+! Distillation does the opposite. It takes the aldehyde out before it is oxidised further.
+
+#? [2] What is the greatest mass of ethanol (Mr = 46.0), in g, that can be made by fermenting 90.0 g of glucose (Mr = 180.0)? ~C6H12O6 -> 2C2H5OH + 2CO2~
+= 46.0 g ;; 90/180*2*46
+! 0.500 mol of glucose gives 1.00 mol of ethanol.
+
+#? [3] 10.0 g of cyclohexanol (Mr = 100.0) is dehydrated and gives 5.33 g of cyclohexene (Mr = 82.0). Calculate the percentage yield.
+= 65.0 % ;; 5.33/(10/100*82)*100
+! 0.100 mol could give 8.20 g. 5.33 ÷ 8.20 × 100 = 65.0%.
+
+@? [2] Write equations, using [O] for the oxidising agent, for changing propan-1-ol into propanal and then into propanoic acid.
++ ~CH3CH2CH2OH + [O] -> CH3CH2CHO + H2O~
++ ~CH3CH2CHO + [O] -> CH3CH2COOH~
+! The first step makes water and the second doesn't.
+
+@? [5] Crude cyclohexene is distilled from a mixture of cyclohexanol and concentrated phosphoric acid. Describe how to purify it.
++ Put the distillate in a separating funnel and shake it with sodium carbonate or saturated sodium chloride solution
++ Open the tap now and then to release the pressure
++ Let the layers separate, then run off and discard the lower aqueous layer
++ Add an anhydrous salt, such as calcium chloride, to the organic layer until it is clear, and filter or decant
++ Distil again and collect the liquid that boils at about 83 °C
+! Cyclohexene is the upper layer, because it is less dense than water.
+
+@? [4] Compare making ethanol by fermentation with making it from ethene. Give two advantages of each method.
++ Fermentation uses a renewable raw material (sugar)
++ Fermentation needs only a low temperature and simple equipment
++ Hydration of ethene is fast and continuous
++ Hydration of ethene gives a pure product, with no other product
+! Give *advantages* only. A disadvantage of one method can be turned around into an advantage of the other.
+
+@? [4] Outline the mechanism for the acid-catalysed dehydration of propan-2-ol.
++ An arrow from a lone pair on O to ~H^+~
++ The protonated alcohol, with –~OH2^+~, and an arrow from the C–O bond to O
++ The carbocation ~CH3CH^+CH3~
++ An arrow from a C–H bond next to it to the C–C bond, to form C=C and release ~H^+~
+! ~H^+~ is released at the end, so the acid is a catalyst.
+
+@? [2] An alcohol was oxidised to either an aldehyde or a ketone. Describe a test to find out which.
++ Warm with Tollens' reagent (or Fehling's solution)
++ An aldehyde gives a silver mirror (or a brick-red precipitate), and a ketone gives no change
+! State the result for *both* compounds.

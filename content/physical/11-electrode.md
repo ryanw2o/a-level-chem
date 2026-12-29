@@ -150,3 +150,71 @@ Negative electrode reaction in a lithium cell when discharging :: ~Li -> Li^+ + 
 + Advantage: it doesn't need electrical recharging, or it can be refuelled quickly
 + Disadvantage: hydrogen is flammable or hard to store, or making it may release ~CO2~
 ! Make each point a comparison.
+
+? Which is the correct representation of a cell made from ~Fe^2+~/Fe (−0.44 V) and ~Cu^2+~/Cu (+0.34 V)?
+* Fe(s) ∣ ~Fe^2+(aq)~ ∥ ~Cu^2+(aq)~ ∣ Cu(s)
+- ~Fe^2+(aq)~ ∣ Fe(s) ∥ Cu(s) ∣ ~Cu^2+(aq)~
+- Cu(s) ∣ ~Cu^2+(aq)~ ∥ ~Fe^2+(aq)~ ∣ Fe(s)
+- Fe(s) ∣ ~Fe^2+(aq)~ ∥ Cu(s) ∣ ~Cu^2+(aq)~
+! The more negative half-cell goes on the left, and the ions go next to the salt bridge.
+
+? Which is *not* a condition for a standard hydrogen electrode?
+* A temperature of 273 K
+- Hydrogen gas at 100 kPa
+- 1.00 mol dm⁻³ ~H^+(aq)~
+- A platinum electrode
+! The standard temperature is 298 K.
+
+? Why is potassium chloride not used in the salt bridge of a cell with an ~Ag^+~/Ag half-cell?
+* Chloride ions form a precipitate with silver ions
+- Potassium ions are reduced by silver
+- Chloride ions oxidise silver
+- Potassium chloride solution doesn't conduct
+! Losing ~Ag^+~ ions would change the electrode potential. Potassium nitrate is used instead.
+
+? ~VO2^+~/~VO^2+~ = +1.00 V, ~VO^2+~/~V^3+~ = +0.34 V, ~V^3+~/~V^2+~ = −0.26 V. Which species reduces vanadium from +5 to +3, but no further?
+* Sn (~Sn^2+~/Sn = −0.14 V)
+- Zn (~Zn^2+~/Zn = −0.76 V)
+- Fe (~Fe^2+~/Fe = −0.44 V)
+- ~Fe^2+~ (~Fe^3+~/~Fe^2+~ = +0.77 V)
+! The potential must be less than +0.34 V, but greater than −0.26 V. Zinc and iron go on to ~V^2+~, and ~Fe^2+~ stops at ~VO^2+~.
+
+? How does the oxidation state of cobalt change when a lithium-ion cell discharges? ~Li^+ + CoO2 + e^- -> Li^+[CoO2]^-~
+* From +4 to +3
+- From +3 to +4
+- From +2 to +3
+- From +4 to +2
+! Cobalt gains the electron at the positive electrode, so it is reduced.
+
+#? [1] A cell made from ~Cu^2+~/Cu (+0.34 V) and ~X^2+~/X has an EMF of 0.59 V. X is the negative electrode. Calculate *E*⦵ for ~X^2+~/X in V.
+= -0.25 V ;; 0.34-0.59
+! 0.59 = 0.34 − *E*, so *E* = −0.25 V.
+
+#? [1] Calculate the EMF, in V, for the reaction ~Cl2 + 2Fe^2+ -> 2Cl^- + 2Fe^3+~. *E*⦵: ~Cl2~/~Cl^-~ = +1.36 V, ~Fe^3+~/~Fe^2+~ = +0.77 V.
+= 0.59 V ;; 1.36-0.77
+! 1.36 − 0.77 = +0.59 V. Don't double the iron value.
+
+@? [3] *E*⦵ for ~Cu^+~/Cu is +0.52 V and for ~Cu^2+~/~Cu^+~ is +0.15 V. Explain why copper(I) ions are not stable in aqueous solution.
++ The EMF for the reaction is 0.52 − 0.15 = +0.37 V, which is positive
++ So ~Cu^+~ disproportionates
++ ~2Cu^+ -> Cu^2+ + Cu~
+! ~Cu^+~ oxidises and reduces itself, because it is on the left of one half-equation and the right of the other.
+
+@? [5] Describe the apparatus and conditions you would use to measure the standard electrode potential of ~Zn^2+~/Zn.
++ A piece of clean zinc in 1.00 mol dm⁻³ ~Zn^2+(aq)~
++ Connected to a standard hydrogen electrode: hydrogen at 100 kPa, 1.00 mol dm⁻³ ~H^+(aq)~ and platinum
++ A salt bridge, such as filter paper soaked in potassium nitrate solution, between the solutions
++ A high-resistance voltmeter between the electrodes
++ A temperature of 298 K
+! The reading is the electrode potential of zinc, because the hydrogen electrode is 0.00 V.
+
+@? [2] Write half-equations for the reactions at the negative and positive electrodes of a hydrogen–oxygen fuel cell that uses an *acidic* electrolyte.
++ Negative: ~H2 -> 2H^+ + 2e^-~
++ Positive: ~O2 + 4H^+ + 4e^- -> 2H2O~
+! The overall equation, ~2H2 + O2 -> 2H2O~, and the EMF are the same as in the alkaline cell.
+
+@? [3] In a zinc–copper cell, the concentration of ~Zn^2+~ is increased above 1.00 mol dm⁻³. State and explain the effect on the EMF.
++ The equilibrium ~Zn^2+ + 2e^- <=> Zn~ shifts to the right
++ So the electrode potential of zinc becomes less negative
++ The EMF decreases
+! The gap between the two electrode potentials gets smaller.

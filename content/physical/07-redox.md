@@ -125,3 +125,71 @@ Half-equation for ~Cr2O7^2-~ being reduced in acid :: ~Cr2O7^2- + 14H^+ + 6e^- -
 - It has only been reduced
 - Its oxidation state hasn't changed
 ! It goes from +1 to −1 and from +1 to +5, which is disproportionation.
+
+? What is the oxidation state of oxygen in ~H2O2~?
+* −1
+- −2
+- 0
+- +1
+! Each hydrogen is +1, so the two oxygens total −2.
+
+? What is the oxidation state of iron in the ferrate ion, ~FeO4^2-~?
+* +6
+- +2
+- +3
+- +8
+! Four oxygens make −8 and the total is −2, so Fe = +6.
+
+? What is the reducing agent in ~2FeCl2 + Cl2 -> 2FeCl3~?
+* ~Fe^2+~
+- ~Cl2~
+- ~Cl^-~
+- ~Fe^3+~
+! ~Fe^2+~ loses an electron and is oxidised, so it reduces the chlorine.
+
+? How many electrons balance this half-equation? ~IO3^- + 6H^+ + ?e^- -> ½I2 + 3H2O~
+* 5
+- 1
+- 3
+- 6
+! The left side has a charge of +5 without electrons and the right side is 0. Iodine goes from +5 to 0.
+
+? Which reaction is *not* a redox reaction?
+* ~2CrO4^2- + 2H^+ -> Cr2O7^2- + H2O~
+- ~2H2O2 -> 2H2O + O2~
+- ~Mg + 2HCl -> MgCl2 + H2~
+- ~Cl2 + 2Br^- -> 2Cl^- + Br2~
+! Chromium is +6 on both sides, and nothing else changes either.
+
+? What is the systematic name of ~NaClO3~?
+* Sodium chlorate(V)
+- Sodium chlorate(I)
+- Sodium chlorate(III)
+- Sodium chloride(V)
+! Na is +1 and three O atoms make −6, so Cl is +5.
+
+#? [3] 0.0100 mol of ~VO2^+~ ions, with vanadium in the +5 state, is fully reduced by exactly 0.0150 mol of zinc, which forms ~Zn^2+~. Calculate the final oxidation state of the vanadium.
+= 2 ;; 5-2*0.015/0.01
+! Zinc gives 2 × 0.0150 = 0.0300 mol of electrons. Each vanadium gains 0.0300 ÷ 0.0100 = 3, so +5 becomes +2.
+
+@? [1] Write a half-equation for the oxidation of ~SO2~ to ~SO4^2-~ in aqueous solution.
++ ~SO2 + 2H2O -> SO4^2- + 4H^+ + 2e^-~
+! Check the charge: 0 on the left, and −2 + 4 − 2 = 0 on the right.
+
+@? [3] Copper reacts with concentrated nitric acid to form ~Cu^2+~ and ~NO2~. Write the two half-equations and the overall ionic equation.
++ ~Cu -> Cu^2+ + 2e^-~
++ ~NO3^- + 2H^+ + e^- -> NO2 + H2O~
++ ~Cu + 2NO3^- + 4H^+ -> Cu^2+ + 2NO2 + 2H2O~
+! Double the second half-equation so that the electrons cancel.
+
+@? [3] Hydrogen peroxide breaks down into water and oxygen. Use oxidation states to show that this is a disproportionation reaction.
++ Oxygen is −1 in ~H2O2~
++ It is reduced to −2 in ~H2O~
++ It is oxidised to 0 in ~O2~
+! Finish with the point that the same element is both oxidised and reduced.
+
+@? [3] Concentrated sulfuric acid oxidises iodide ions to iodine and is reduced to sulfur. Write the two half-equations and the overall equation.
++ ~2I^- -> I2 + 2e^-~
++ ~H2SO4 + 6H^+ + 6e^- -> S + 4H2O~
++ ~H2SO4 + 6H^+ + 6I^- -> S + 3I2 + 4H2O~
+! Sulfur goes from +6 to 0, so six electrons are needed.

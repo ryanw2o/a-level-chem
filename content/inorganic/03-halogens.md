@@ -136,3 +136,80 @@ Test for ammonium ions :: Warm with NaOH. The gas turns damp red litmus blue.
 + ~Cl2 + H2O <=> HCl + HClO~
 + The benefits outweigh the risks because only low concentrations are used
 ! ~HClO~ (or ~ClO^-~) is the species that does the disinfecting.
+
+? What is the role of sulfuric acid in its reaction with solid sodium chloride?
+* An acid (proton donor)
+- An oxidising agent
+- A reducing agent
+- A catalyst
+! ~NaCl + H2SO4 -> NaHSO4 + HCl~. No oxidation states change, because ~Cl^-~ is too weak a reducing agent.
+
+? How does the oxidation state of sulfur change when concentrated sulfuric acid is reduced to hydrogen sulfide?
+* From +6 to −2
+- From +6 to +4
+- From +6 to 0
+- From +4 to −2
+! Iodide ions are strong enough to do this. Bromide ions reduce sulfur only to +4.
+
+? What are the products when chlorine reacts with cold, dilute sodium hydroxide?
+* ~NaCl~, ~NaClO~ and ~H2O~
+- ~NaCl~, ~NaClO3~ and ~H2~
+- ~NaClO~ and ~H2~ only
+- ~NaCl~, ~O2~ and ~H2O~
+! Chlorine disproportionates: it goes from 0 to −1 and from 0 to +1.
+
+? Which prediction about astatine is correct?
+* Its hydride, HAt, is a good reducing agent
+- It is a gas at room temperature
+- It displaces iodine from potassium iodide solution
+- Silver astatide dissolves in dilute ammonia
+! Reducing ability of the halides increases down the group. Astatine is a solid, a weak oxidising agent, and AgAt is insoluble even in concentrated ammonia.
+
+? An unknown solution could contain carbonate, sulfate and chloride ions. In which order should you test one sample?
+* Carbonate, sulfate, chloride
+- Chloride, sulfate, carbonate
+- Sulfate, carbonate, chloride
+- Chloride, carbonate, sulfate
+! Barium carbonate and silver carbonate are also white, and silver sulfate is only slightly soluble. Remove each ion before the next test.
+
+#? [5] 5.00 cm³ of bleach is diluted to 100 cm³. A 10.0 cm³ portion reacts with excess acidified KI: ~ClO^- + 2I^- + 2H^+ -> Cl^- + I2 + H2O~. The iodine needs 14.20 cm³ of 0.100 mol dm⁻³ sodium thiosulfate: ~I2 + 2S2O3^2- -> 2I^- + S4O6^2-~. Calculate [~ClO^-~] in the original bleach in mol dm⁻³.
+= 1.42 mol dm⁻³ ;; 0.0142*0.1/2*10/0.005
+! Thiosulfate = 1.42 × 10⁻³ mol, so ~I2~ = ~ClO^-~ = 7.10 × 10⁻⁴ mol in 10.0 cm³. In 100 cm³ (and in 5.00 cm³ of bleach) there is 7.10 × 10⁻³ mol. ÷ 0.00500 = 1.42 mol dm⁻³.
+
+#? [3] 0.150 g of impure sodium chloride is dissolved, and excess silver nitrate gives 0.287 g of AgCl (Mr = 143.4). Calculate the percentage by mass of NaCl (Mr = 58.5) in the sample.
+= 78.1 % ;; 0.287/143.4*58.5/0.15*100
+! AgCl = 2.001 × 10⁻³ mol = NaCl. × 58.5 = 0.1171 g. ÷ 0.150 × 100 = 78.1%.
+
+@? [2] Explain why electronegativity decreases down Group 7.
++ The atoms get larger, with more shielding
++ So there is less attraction between the nucleus and the bonding pair of electrons
+! Electronegativity is about the pair of electrons in a covalent bond. Don't write about gaining an electron.
+
+@? [2] Explain why the boiling points of the halogens increase from chlorine to iodine.
++ The molecules get larger, with more electrons
++ So the van der Waals forces between the molecules get stronger
+! The covalent bonds aren't broken when a halogen boils.
+
+@? [3] Solid sodium bromide reacts with concentrated sulfuric acid in a redox reaction. Write the two half-equations and the overall equation.
++ ~2Br^- -> Br2 + 2e^-~
++ ~H2SO4 + 2H^+ + 2e^- -> SO2 + 2H2O~
++ ~2Br^- + 2H^+ + H2SO4 -> Br2 + SO2 + 2H2O~
+! An acid–base reaction that makes HBr happens first.
+
+@? [5] Three bottles contain solutions of sodium chloride, sodium bromide and sodium iodide. Describe how to identify them.
++ Add dilute nitric acid and then silver nitrate solution to a sample of each
++ Chloride gives a white precipitate, which dissolves in dilute ammonia
++ Bromide gives a cream precipitate
++ The cream precipitate dissolves in concentrated but not dilute ammonia
++ Iodide gives a yellow precipitate, which doesn't dissolve in concentrated ammonia
+! The three colours are hard to tell apart, and that is why the ammonia step matters.
+
+@? [2] Chlorine gas is bubbled through potassium iodide solution. State what you see and write an ionic equation.
++ The colourless solution turns brown (or a black solid forms)
++ ~Cl2 + 2I^- -> 2Cl^- + I2~
+! Purple is the colour of iodine *vapour*, not the solution in water.
+
+@? [2] Chlorine water is left in sunlight. A gas slowly collects and the solution becomes more acidic. Identify the gas and write an equation.
++ Oxygen
++ ~2Cl2 + 2H2O -> 4HCl + O2~
+! Without sunlight you get the reversible reaction that makes HCl and HClO.

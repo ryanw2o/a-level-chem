@@ -125,3 +125,34 @@ What is true of the rates at equilibrium? :: The forward and reverse rates are e
 + There are strong electrostatic forces of attraction between ~Mg^2+~ and ~O^2-~ ions
 + A lot of energy is needed to overcome these attractions
 ! At A-Level you would add that the 2+ and 2− charges make the attraction stronger than in sodium chloride.
+
+? An atom of an element has 19 protons and 20 neutrons. Which statement is correct?
+* It is in Group 1
+- It is in Period 3
+- It has 20 electrons
+- Its mass number is 19
+! The electrons are arranged 2, 8, 8, 1. One outer electron means Group 1, and four shells mean Period 4.
+
+? Which substance conducts electricity when molten but not when solid?
+* Sodium chloride
+- Copper
+- Diamond
+- Iodine
+! Ions can move only when an ionic compound is molten or dissolved.
+
+? What is the balanced ionic equation for hydrochloric acid reacting with sodium hydroxide?
+* ~H^+ + OH^- -> H2O~
+- ~H2 + O -> H2O~
+- ~Na^+ + Cl^- -> NaCl~
+- ~HCl + OH^- -> H2O + Cl~
+! ~Na^+~ and ~Cl^-~ are spectator ions. They don't change.
+
+#? [2] What is the concentration, in g dm⁻³, of a solution made by dissolving 6.00 g of sodium hydroxide in 250 cm³ of water?
+= 24.0 g dm⁻³ ;; 6/0.25
+! 250 cm³ = 0.250 dm³. 6.00 ÷ 0.250 = 24.0 g dm⁻³.
+
+@? [3] Explain, using collision theory, why powdered calcium carbonate reacts faster with acid than lumps of the same mass.
++ The powder has a larger surface area (to volume ratio)
++ So there are more frequent collisions between acid particles and the solid
++ So there are more successful collisions each second, and a higher rate
+! Say "more frequent", not just "more".

@@ -107,3 +107,79 @@ Why is the barium chloride acidified? :: To remove carbonate ions, which would a
 + Barium sulfate is insoluble
 + So barium ions are not absorbed into the bloodstream
 ! "It doesn't react" isn't enough.
+
+? Which Group 2 hydroxide is the least soluble in water?
+* ~Mg(OH)2~
+- ~Ca(OH)2~
+- ~Sr(OH)2~
+- ~Ba(OH)2~
+! Hydroxides get more soluble down the group. Sulfates go the other way.
+
+? What do you see when barium is added to cold water?
+* Bubbles, and a colourless solution
+- Bubbles, and a thick white precipitate
+- A bright white flame, and a white solid
+- No visible change
+! Barium hydroxide is soluble, so it makes a clear, colourless, strongly alkaline solution.
+
+? Calcium is added to dilute sulfuric acid. It fizzes, but the reaction soon slows down although both reactants are left. Why?
+* A layer of calcium sulfate forms on the metal
+- Calcium is less reactive than hydrogen
+- The hydrogen forms a layer on the metal
+- The acid is a weak acid
+! Calcium sulfate is only slightly soluble, so it coats the surface and keeps the acid out.
+
+? Which Group 2 element has the highest first ionisation energy?
+* Magnesium
+- Calcium
+- Strontium
+- Barium
+! Its outer electrons are closest to the nucleus and least shielded (of these four).
+
+? Which substance is formed when calcium oxide removes sulfur dioxide from flue gases?
+* ~CaSO3~
+- ~CaSO4~
+- ~CaS~
+- ~Ca(HSO4)2~
+! ~CaO + SO2 -> CaSO3~. Oxidation states don't change, so it's calcium sulfite, or calcium sulfate(IV).
+
+#? [4] 25.0 cm³ of saturated calcium hydroxide solution needs 11.25 cm³ of 0.100 mol dm⁻³ HCl. Calculate the concentration of the calcium hydroxide in g dm⁻³. (Mr = 74.1)
+= 1.67 g dm⁻³ ;; 0.01125*0.1/2/0.025*74.1
+! HCl = 1.125 × 10⁻³ mol, so ~Ca(OH)2~ = 5.625 × 10⁻⁴ mol in 25.0 cm³. That is 0.0225 mol dm⁻³. × 74.1 = 1.67 g dm⁻³.
+
+#? [2] Excess barium chloride is added to 50.0 cm³ of a sulfate solution. 0.466 g of ~BaSO4~ (Mr = 233.4) forms. Calculate the concentration of sulfate ions in mol dm⁻³.
+= 0.0399 mol dm⁻³ ;; 0.466/233.4/0.05
+! *n* = 0.466 ÷ 233.4 = 1.997 × 10⁻³ mol. ÷ 0.0500 dm³ = 0.0399 mol dm⁻³.
+
+#? [2] What mass of magnesium, in g, is needed to make 500 g of titanium? ~TiCl4 + 2Mg -> Ti + 2MgCl2~ (Ar: Ti = 47.9, Mg = 24.3)
+= 507 g ;; 500/47.9*2*24.3
+! Ti = 10.44 mol, so Mg = 20.88 mol. × 24.3 = 507 g.
+
+@? [3] Magnesium is heated in steam. Give two observations and an equation.
++ A bright white light or flame
++ A white solid (powder) forms
++ ~Mg(s) + H2O(g) -> MgO(s) + H2(g)~
+! Magnesium with cold water is a different, very slow reaction and it gives the hydroxide.
+
+@? [2] A student acidifies barium chloride solution with sulfuric acid before testing for sulfate ions. Explain why the test won't work.
++ Sulfuric acid contains sulfate ions
++ So a white precipitate of ~BaSO4~ always forms, whatever the sample is
+! Use hydrochloric or nitric acid.
+
+@? [3] Explain why the melting point decreases from calcium to barium.
++ The metal ions get larger (more shells), with the same 2+ charge
++ The delocalised electrons are further from the nuclei
++ So the attraction between the ions and the delocalised electrons gets weaker
+! Say "ions" and "delocalised electrons", not "atoms".
+
+@? [2] Explain why magnesium hydroxide is safe to use in an indigestion medicine, but barium hydroxide isn't.
++ ~Mg(OH)2~ is only slightly soluble, so its solution is only weakly alkaline
++ ~Ba(OH)2~ is soluble, so it is strongly alkaline and gives toxic ~Ba^2+~ ions in solution
+! The two reasons are how alkaline the solution is and how toxic the ion is.
+
+@? [4] Two unlabelled bottles hold magnesium chloride solution and barium chloride solution. Describe how to tell them apart using sodium hydroxide solution, and then using dilute sulfuric acid.
++ With NaOH, ~MgCl2~ gives a white precipitate
++ With NaOH, ~BaCl2~ stays colourless (or gives only a faint precipitate if concentrated)
++ With ~H2SO4~, ~MgCl2~ stays colourless
++ With ~H2SO4~, ~BaCl2~ gives a white precipitate
+! The two tests give opposite results, because the two solubility trends run in opposite directions.

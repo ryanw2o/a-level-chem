@@ -128,3 +128,70 @@ Why does ~MgO~ give a lower pH than ~Na2O~? :: ~Mg(OH)2~ is only sparingly solub
 + ~Al2O3 + 2NaOH + 3H2O -> 2NaAl(OH)4~
 + Amphoteric
 ! Ionic versions are fine too.
+
+? Magnesium oxide gives a solution of about pH 9 with water, but sodium oxide gives about pH 14. Why?
+* Magnesium hydroxide is only slightly soluble
+- Magnesium oxide contains covalent molecules
+- Magnesium oxide is amphoteric
+- Magnesium ions react with water to give ~H^+~
+! Few ~OH^-~ ions are released into the solution. Both oxides are ionic and basic.
+
+? What is formed when sulfur dioxide reacts with water?
+* ~H2SO3~
+- ~H2SO4~
+- ~H2S~
+- ~H2S2O3~
+! ~SO2 + H2O -> H2SO3~. Sulfur stays at +4. ~SO3~ gives sulfuric acid.
+
+? What do you see when sodium is heated in oxygen?
+* A yellow flame and a white solid
+- A bright white flame and a white solid
+- A blue flame and a colourless gas
+- A white flame and white fumes
+! The bright white flames belong to magnesium and phosphorus. The blue flame is sulfur.
+
+? Which equation shows how silicon dioxide reacts with a base?
+* ~SiO2 + 2NaOH -> Na2SiO3 + H2O~
+- ~SiO2 + 4NaOH -> Na4Si + 2H2O + 3O2~
+- ~SiO2 + 2H2O -> Si(OH)4~
+- ~SiO2 + 2NaOH -> Na2O + H2SiO3~
+! It acts as an acidic oxide, even though it doesn't dissolve in water.
+
+? What type of structure does ~P4O10~ have?
+* Simple molecular
+- Giant ionic
+- Macromolecular
+- Metallic
+! It has covalent molecules with van der Waals forces between them, so it melts at a fairly low temperature.
+
+#? [3] 14.2 g of ~P4O10~ (Mr = 284.0) reacts completely with water, and the solution is made up to 500 cm³. ~P4O10 + 6H2O -> 4H3PO4~. Calculate the concentration of ~H3PO4~ in mol dm⁻³.
+= 0.400 mol dm⁻³ ;; 14.2/284*4/0.5
+! ~P4O10~ = 0.0500 mol, so ~H3PO4~ = 0.200 mol. ÷ 0.500 = 0.400 mol dm⁻³.
+
+@? [4] Sodium oxide and sulfur trioxide are added to separate beakers of water. Write an equation for each reaction and give an approximate pH for each solution.
++ ~Na2O + H2O -> 2NaOH~
++ pH 13 to 14
++ ~SO3 + H2O -> H2SO4~
++ pH 0 to 1
+! ~Na2O~ contains ~O^2-~ ions, which take ~H^+~ from water to make ~OH^-~.
+
+@? [3] Compare how sodium and magnesium react with cold water. Give one difference that you would see, and an equation for sodium.
++ Sodium reacts vigorously: it melts, moves on the surface and fizzes
++ Magnesium reacts very slowly, with only a few bubbles
++ ~2Na + 2H2O -> 2NaOH + H2~
+! A comparison needs a statement about both metals.
+
+@? [2] The melting point of aluminium oxide is lower than that of magnesium oxide, although ~Al^3+~ has a higher charge than ~Mg^2+~. Suggest why.
++ ~Al^3+~ is small and highly charged, so it polarises the oxide ion
++ So the bonding has some covalent character
+! The ionic attraction is less than you would expect from the charges alone.
+
+@? [2] Write equations for the reactions of sulfur dioxide and phosphorus(V) oxide with excess sodium hydroxide solution.
++ ~SO2 + 2NaOH -> Na2SO3 + H2O~
++ ~P4O10 + 12NaOH -> 4Na3PO4 + 6H2O~
+! Acidic oxides react with bases to make a salt and water.
+
+@? [2] Explain why ~P4O10~ has a higher melting point than ~SO2~.
++ ~P4O10~ is a larger molecule with more electrons
++ So the van der Waals forces between its molecules are stronger
+! Both are simple molecular, so compare the forces *between* the molecules.

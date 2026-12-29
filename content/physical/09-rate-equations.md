@@ -149,3 +149,75 @@ Why is the total volume kept constant in clock experiments? :: So that the conce
 + Find the gradient of the straight line
 + E_a_ = −gradient × *R*
 ! Rate or 1/t can replace k if the concentrations are the same in every run.
+
+? Experiment 1: [A] = 0.10, [B] = 0.10, rate = 2.0 × 10⁻⁴. Experiment 2: [A] = 0.20, [B] = 0.10, rate = 8.0 × 10⁻⁴. Experiment 3: [A] = 0.20, [B] = 0.30, rate = 2.4 × 10⁻³. What is the rate equation?
+* rate = *k*[A]²[B]
+- rate = *k*[A][B]
+- rate = *k*[A][B]²
+- rate = *k*[A]²[B]²
+! Doubling [A] makes the rate 4 times larger, so it's second order. Tripling [B] makes it 3 times larger, so it's first order.
+
+? A rate–concentration graph is a straight line through the origin. What is the order with respect to that reactant?
+* First
+- Zero
+- Second
+- Third
+! Rate is proportional to concentration. A zero-order graph would be a horizontal line.
+
+? Which change increases the value of the rate constant, *k*?
+* Raising the temperature
+- Raising the concentration of a reactant
+- Raising the pressure of the gases
+- Using a larger volume of solution
+! *k* depends on temperature and activation energy, not on concentration.
+
+? For ~CH3COCH3 + I2 -> CH3COCH2I + HI~, rate = *k*[~CH3COCH3~][~H^+~]. What does this show?
+* Iodine takes part only after the rate-determining step
+- Iodine is a catalyst
+- ~H^+~ ions are used up in the reaction
+- The reaction happens in one step
+! Iodine is zero order, so it isn't involved in or before the slowest step. ~H^+~ is in the rate equation but not in the overall equation, so it is a catalyst.
+
+#? [2] rate = *k*[A]²[B]. When [A] = 0.10 and [B] = 0.10 mol dm⁻³, the rate is 2.0 × 10⁻⁴ mol dm⁻³ s⁻¹. Calculate *k*.
+= 0.20 mol⁻² dm⁶ s⁻¹ ;; 2e-4/(0.1*0.1*0.1)
+! *k* = 2.0 × 10⁻⁴ ÷ (0.10² × 0.10) = 0.20 mol⁻² dm⁶ s⁻¹.
+
+#? [2] rate = *k*[P]² and *k* = 0.150 mol⁻¹ dm³ s⁻¹. Calculate [P] in mol dm⁻³ when the rate is 5.40 × 10⁻⁴ mol dm⁻³ s⁻¹.
+= 0.0600 mol dm⁻³ ;; sqrt(5.4e-4/0.15)
+! [P]² = 5.40 × 10⁻⁴ ÷ 0.150 = 3.60 × 10⁻³, so [P] = 0.0600.
+
+#? [4] *k* = 1.20 × 10⁻⁴ s⁻¹ at 300 K and 4.80 × 10⁻⁴ s⁻¹ at 320 K. Calculate the activation energy in kJ mol⁻¹. (*R* = 8.31)
+= 55.3 kJ mol⁻¹ ;; 8.31*ln(4)/(1/300-1/320)/1000
+! ln(*k*₂ ÷ *k*₁) = (E_a_ ÷ *R*)(1/*T*₁ − 1/*T*₂). ln 4 = 1.386 and the bracket is 2.083 × 10⁻⁴. E_a_ = 8.31 × 1.386 ÷ 2.083 × 10⁻⁴ = 55 300 J mol⁻¹.
+
+#? [3] A reaction has E_a_ = 60.0 kJ mol⁻¹ and *k* = 2.50 × 10⁻³ s⁻¹ at 298 K. Calculate the Arrhenius constant, A, in s⁻¹. (*R* = 8.31)
+= 8.33e7 s⁻¹ ;; 2.5e-3*exp(60000/(8.31*298))
+! A = *k* × $e^{E_a/RT}$. E_a_ ÷ *RT* = 60 000 ÷ (8.31 × 298) = 24.23. A = 2.50 × 10⁻³ × $e^{24.23}$ = 8.33 × 10⁷ s⁻¹.
+
+#? [4] At what temperature, in K, is *k* = 0.0500 s⁻¹ for a reaction with A = 2.00 × 10¹¹ s⁻¹ and E_a_ = 75.0 kJ mol⁻¹? (*R* = 8.31)
+= 311 K ;; 75000/(8.31*ln(2e11/0.05))
+! E_a_ ÷ *RT* = ln(A ÷ *k*) = ln(4.00 × 10¹²) = 29.02. *T* = 75 000 ÷ (8.31 × 29.02) = 311 K.
+
+@? [5] Describe how an iodine clock method can be used to find the order with respect to iodide ions in ~H2O2 + 2H^+ + 2I^- -> I2 + 2H2O~.
++ Mix the acid, potassium iodide, starch and a small fixed amount of sodium thiosulfate, then add hydrogen peroxide and start timing
++ Time how long it takes for the blue-black colour to appear
++ Repeat with different volumes of potassium iodide, adding water to keep the total volume the same
++ Keep the temperature and all other concentrations constant
++ Use 1/*t* as a measure of the initial rate, and plot it against [~I^-~] (or log rate against log [~I^-~], where the gradient is the order)
+! The colour appears once the iodine has used up all the thiosulfate.
+
+@? [3] For ~NO2(g) + CO(g) -> NO(g) + CO2(g)~, rate = *k*[~NO2~]². Suggest a two-step mechanism, and show which step is the slower one.
++ Step 1: ~2NO2 -> NO3 + NO~
++ Step 2: ~NO3 + CO -> NO2 + CO2~
++ Step 1 is the rate-determining step, because it involves two ~NO2~ molecules and no CO
+! The two steps must add up to the overall equation.
+
+@? [2] In a rate experiment, one reactant is often used in large excess. Explain why.
++ Its concentration stays almost constant during the reaction
++ So any change in rate is caused only by the other reactant
+! The excess reactant then looks as if it were zero order.
+
+@? [2] Describe how to find the initial rate from a graph of concentration against time.
++ Draw a tangent to the curve at time zero
++ Find its gradient (ignore the negative sign)
+! Use a large triangle to reduce the uncertainty in the gradient.

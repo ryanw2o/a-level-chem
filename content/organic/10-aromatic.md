@@ -90,3 +90,66 @@ Product of benzene with ethanoyl chloride :: Phenylethanone, ~C6H5COCH3~
 + In benzene the electrons are delocalised over six carbons, so electron density is lower
 + So benzene can't induce a large enough dipole in ~Br2~ (it polarises bromine less)
 ! Comparing electron density is the key step.
+
+? What can be said about the carbon–carbon bonds in benzene?
+* All six are the same length, between a single and a double bond
+- Three are short and three are long
+- All six are the same length as a single bond
+- All six are the same length as a double bond
+! The delocalised electrons are shared around the whole ring.
+
+? What is the electrophile when benzene reacts with ethanoyl chloride and aluminium chloride?
+* ~CH3CO^+~
+- ~AlCl4^-~
+- ~Cl^+~
+- ~CH3CH2^+~
+! ~CH3COCl + AlCl3 -> CH3CO^+ + AlCl4^-~
+
+? How many isomers of dichlorobenzene, ~C6H4Cl2~, are there?
+* 3
+- 2
+- 4
+- 6
+! 1,2-, 1,3- and 1,4-dichlorobenzene.
+
+? Why is the temperature kept at about 50 °C when making nitrobenzene?
+* To reduce further substitution
+- To stop benzene from freezing
+- To stop addition reactions
+- To make the reaction reversible
+! At higher temperatures more 1,3-dinitrobenzene forms.
+
+? Why is nitration of benzene and its compounds important?
+* It is a step in making explosives and amines for dyes
+- It makes polymers for plastic bags
+- It makes soaps and detergents
+- It turns benzene into a fuel
+! Nitro compounds are reduced to aromatic amines, and TNT is made by nitrating methylbenzene.
+
+#? [3] 7.80 g of benzene (Mr = 78.0) is nitrated and gives 8.61 g of nitrobenzene (Mr = 123.0). Calculate the percentage yield.
+= 70.0 % ;; 8.61/(7.8/78*123)*100
+! 0.100 mol could give 12.3 g. 8.61 ÷ 12.3 × 100 = 70.0%.
+
+@? [2] Write two equations to show how the nitronium ion, ~NO2^+~, forms from concentrated nitric and sulfuric acids.
++ ~HNO3 + H2SO4 -> H2NO3^+ + HSO4^-~
++ ~H2NO3^+ -> NO2^+ + H2O~
+! One overall equation also works: ~HNO3 + 2H2SO4 -> NO2^+ + 2HSO4^- + H3O^+~.
+
+@? [4] Give evidence that benzene has a delocalised structure and not three separate double bonds.
++ All the C–C bond lengths are equal, not alternately long and short
++ The enthalpy of hydrogenation is less exothermic than three times the value for cyclohexene
++ So benzene is more stable than the structure with three double bonds
++ Benzene doesn't decolourise bromine water, and reacts by substitution and not by addition
+! Give the thermochemical evidence with a comparison to −120 × 3 = −360 kJ mol⁻¹.
+
+@? [4] Outline the mechanism for the reaction of ~CH3CO^+~ with benzene, and name the organic product.
++ An arrow from the ring of delocalised electrons to the carbon of ~CH3CO^+~
++ The intermediate, with a broken ring (open towards the new group) and a positive charge inside it
++ An arrow from the C–H bond into the ring, which releases ~H^+~
++ Phenylethanone
+! The horseshoe in the intermediate must not reach the carbon that has the new group.
+
+@? [2] Aluminium chloride is a catalyst in the acylation of benzene. Use two equations to show how it is used and then re-formed.
++ ~CH3COCl + AlCl3 -> CH3CO^+ + AlCl4^-~
++ ~AlCl4^- + H^+ -> AlCl3 + HCl~
+! It must be anhydrous, because it reacts with water.

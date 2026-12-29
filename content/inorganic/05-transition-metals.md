@@ -191,3 +191,106 @@ How can a catalyst be poisoned? :: Impurities block its active sites
 + Electrons absorb some wavelengths of visible light and move to a higher level
 + The remaining wavelengths are transmitted or reflected, and we see those
 ! Don't describe electrons falling back and emitting light. That is a flame test.
+
+? What is the oxidation state of chromium in ~[CrCl2(H2O)4]^+~?
+* +3
+- +1
+- +2
+- +6
+! Two chlorides make −2, water is neutral and the total is +1, so Cr = +3.
+
+? What is the overall charge on a complex of ~Fe^3+~ with three ethanedioate ions, ~C2O4^2-~?
+* 3−
+- 3+
+- 6−
+- 0
+! +3 + (3 × −2) = −3. The complex is ~[Fe(C2O4)3]^3-~.
+
+? 1 mol of a compound ~CrCl3.6H2O~ gives only 2 mol of AgCl with excess silver nitrate. What is the formula of the complex ion?
+* ~[CrCl(H2O)5]^2+~
+- ~[Cr(H2O)6]^3+~
+- ~[CrCl2(H2O)4]^+~
+- ~[CrCl3(H2O)3]~
+! Only the free ~Cl^-~ ions precipitate. Two are free, so one is a ligand and the complex has a 2+ charge.
+
+? Which complex shows optical isomerism?
+* ~[Co(H2NCH2CH2NH2)3]^3+~
+- ~[Co(NH3)6]^3+~
+- ~[CuCl4]^2-~
+- ~[Pt(NH3)2Cl2]~
+! Octahedral complexes with three bidentate ligands have mirror images that can't be superimposed.
+
+? A graph of concentration against time for ~MnO4^-~ reacting with ~C2O4^2-~ starts almost flat, gets steep, then levels off. Why does it get steeper?
+* ~Mn^2+~ forms and acts as a catalyst
+- The mixture is heated by the reaction
+- ~CO2~ stirs the mixture
+- ~C2O4^2-~ is in excess
+! This is autocatalysis: a product catalyses the reaction.
+
+? What happens to the oxidation state of vanadium in the Contact process as ~SO2~ is oxidised?
+* It falls from +5 to +4, and then goes back to +5
+- It rises from +4 to +5, and then stays there
+- It falls from +5 to +2, and then goes back to +5
+- It stays at +5 throughout
+! ~V2O5~ oxidises ~SO2~, and then oxygen changes ~V2O4~ back to ~V2O5~.
+
+? What are the colours of vanadium in its +5, +4, +3 and +2 states, in that order?
+* Yellow, blue, green, violet
+- Violet, green, blue, yellow
+- Yellow, green, blue, violet
+- Orange, blue, violet, green
+! A mixture of the yellow and blue solutions looks green, so look for the green in the +3 state separately.
+
+#? [2] A complex absorbs light of wavelength 490 nm. Calculate Δ*E* in J. (*h* = 6.63 × 10⁻³⁴ J s, *c* = 3.00 × 10⁸ m s⁻¹)
+= 4.06e-19 J ;; 6.63e-34*3e8/490e-9
+! Δ*E* = *hc* ÷ λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ 490 × 10⁻⁹ = 4.06 × 10⁻¹⁹ J.
+
+#? [3] 25.0 cm³ of acidified sodium ethanedioate solution needs 22.40 cm³ of 0.0200 mol dm⁻³ ~KMnO4~. ~2MnO4^- + 16H^+ + 5C2O4^2- -> 2Mn^2+ + 10CO2 + 8H2O~. Calculate [~C2O4^2-~] in mol dm⁻³.
+= 0.0448 mol dm⁻³ ;; 0.0224*0.02*2.5/0.025
+! ~MnO4^-~ = 4.48 × 10⁻⁴ mol. × 5 ÷ 2 = 1.12 × 10⁻³ mol of ~C2O4^2-~. ÷ 0.0250 = 0.0448 mol dm⁻³.
+
+#? [5] 1.60 g of steel is dissolved in acid to give ~Fe^2+~ and made up to 250 cm³. 25.0 cm³ of this needs 27.50 cm³ of 0.0200 mol dm⁻³ ~KMnO4~. Calculate the percentage by mass of iron in the steel. (Ar = 55.8)
+= 95.9 % ;; 0.0275*0.02*5*10*55.8/1.6*100
+! ~MnO4^-~ = 5.50 × 10⁻⁴ mol, so ~Fe^2+~ = 2.75 × 10⁻³ mol in 25.0 cm³ and 0.0275 mol in 250 cm³. Mass = 1.535 g. ÷ 1.60 × 100 = 95.9%.
+
+#? [1] A calibration graph of absorbance against concentration is a straight line through the origin. A 0.0200 mol dm⁻³ solution has an absorbance of 0.48. Calculate the concentration, in mol dm⁻³, of a solution with an absorbance of 0.30.
+= 0.0125 mol dm⁻³ ;; 0.02*0.3/0.48
+! Absorbance is proportional to concentration here: 0.0200 × 0.30 ÷ 0.48 = 0.0125 mol dm⁻³.
+
+@? [4] Concentrated hydrochloric acid is added to a solution containing ~[Co(H2O)6]^2+~. State the colour change, write an equation, and explain the change in co-ordination number.
++ The solution changes from pink to blue
++ ~[Co(H2O)6]^2+ + 4Cl^- <=> [CoCl4]^2- + 6H2O~
++ The co-ordination number changes from 6 to 4
++ ~Cl^-~ ligands are larger than water (and charged, so they repel), so fewer fit around the ion
+! The shape changes from octahedral to tetrahedral.
+
+@? [4] Explain how ~Fe^2+~ ions catalyse the reaction between ~S2O8^2-~ and ~I^-~. Include two equations.
++ ~S2O8^2- + 2Fe^2+ -> 2SO4^2- + 2Fe^3+~
++ ~2Fe^3+ + 2I^- -> 2Fe^2+ + I2~
++ Each step is between ions of opposite charge, which attract
++ So the activation energy is lower than for two negative ions, and ~Fe^2+~ is regenerated
+! ~Fe^3+~ works too. The two steps just happen in the other order.
+
+@? [4] Describe how a solid catalyst such as iron speeds up a reaction between gases.
++ The gas molecules are adsorbed onto active sites on the surface
++ Bonds in the molecules are weakened, or the molecules are held closer together or in a better orientation
++ The reaction happens on the surface, with a lower activation energy
++ The products are desorbed and leave the active sites free
+! Write *ad*sorbed, not *ab*sorbed.
+
+@? [2] Explain how sulfur poisons the iron catalyst in the Haber process, and give one consequence.
++ Sulfur is adsorbed strongly and blocks the active sites
++ The catalyst becomes less efficient, or has to be replaced, which raises costs
+! It explains why the reactants are purified first.
+
+@? [2] Explain why carbon monoxide is toxic.
++ It forms a stronger co-ordinate bond to ~Fe^2+~ in haemoglobin than oxygen does
++ So it replaces oxygen, and less oxygen is carried in the blood
+! It is a ligand substitution reaction that is hard to reverse.
+
+@? [4] Describe how to use a colorimeter to find the concentration of a coloured copper(II) complex.
++ Choose a filter for the colour that the solution absorbs most
++ Measure the absorbance of several solutions of known concentration
++ Plot a calibration graph of absorbance against concentration
++ Measure the absorbance of the unknown and read its concentration from the graph
+! A ligand such as ammonia is often added first, to make the colour stronger.

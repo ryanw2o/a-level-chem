@@ -108,3 +108,73 @@ Monomer of PVC :: Chloroethene, ~CH2=CHCl~
 + Plasticiser molecules get between the polymer chains and push them apart
 + This weakens the intermolecular forces, so the chains can move over each other
 ! Say "between the chains" to make it clear which forces you mean.
+
+? What is the organic product when ethene reacts with cold concentrated sulfuric acid?
+* Ethyl hydrogensulfate
+- Ethanol
+- Ethane
+- Ethanoic acid
+! ~CH3CH2OSO2OH~ forms. Adding water and warming it then gives ethanol.
+
+? What does the term *electrophile* mean?
+* An electron pair acceptor
+- An electron pair donor
+- A species with an unpaired electron
+- A proton donor
+! Electrophiles are attracted to the high electron density of the C=C bond.
+
+? Which alkene gives only one product when it reacts with HBr?
+* But-2-ene
+- But-1-ene
+- Propene
+- 2-methylpropene
+! But-2-ene is symmetrical, so it doesn't matter which carbon the hydrogen joins.
+
+? Why does a bromine molecule react with an alkene even though it isn't polar?
+* The C=C electrons repel the electrons in Br–Br and make a dipole
+- Water makes bromine polar
+- Bromine first splits into two radicals
+- The alkene has a permanent dipole that attracts bromine
+! It is an *induced* dipole. The nearer bromine atom becomes δ+.
+
+? What is the repeating unit of poly(propene)?
+* ~-CH2-CH(CH3)-~
+- ~-CH2-CH2-CH2-~
+- ~-CH2-CH=CH-~
+- ~-CH(CH3)-CH(CH3)-~
+! Only the two carbons of the C=C bond are in the main chain. The ~CH3~ group is a side group.
+
+#? [1] A poly(ethene) molecule has an Mr of 84 000. How many ethene molecules (Mr = 28.0) joined to make it?
+= 3000 ;; 84000/28
+! Nothing is lost in addition polymerisation: 84 000 ÷ 28.0 = 3000.
+
+@? [5] Outline the mechanism for the reaction of propene with hydrogen bromide to form 2-bromopropane.
++ An arrow from the C=C bond to the δ+ H of HBr
++ An arrow from the H–Br bond to Br
++ The carbocation ~CH3CH^+CH3~, with the charge on the middle carbon
++ An arrow from a lone pair on ~Br^-~
++ to the positive carbon
+! Show the dipole on HBr: ~H^{δ+}-Br^{δ-}~.
+
+@? [4] Outline the mechanism for the reaction of ethene with bromine.
++ An arrow from the C=C bond to the nearer (δ+) Br atom
++ An arrow from the Br–Br bond to the other Br atom
++ The carbocation ~^+CH2CH2Br~
++ An arrow from a lone pair on ~Br^-~ to the positive carbon
+! It is electrophilic addition, and the product is 1,2-dibromoethane.
+
+@? [3] Propene reacts with cold concentrated sulfuric acid, and the product is then warmed with water. Name the final organic product, name the type of the first reaction, and state the role of the acid overall.
++ Propan-2-ol
++ Electrophilic addition
++ Catalyst, because the acid is regenerated
+! The secondary carbocation is more stable, so the main product is propan-2-ol and not propan-1-ol.
+
+@? [2] Explain why poly(ethene) is unreactive.
++ It is a saturated molecule with strong C–C and C–H bonds
++ The bonds are non-polar, so they aren't attacked by nucleophiles or electrophiles
+! It is useful for containers, but it also means the polymer isn't biodegradable.
+
+@? [2] Describe a chemical test for an alkene, and give the result.
++ Shake it with bromine water
++ The mixture changes from orange to colourless
+! Say "colourless", not "clear".

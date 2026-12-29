@@ -163,3 +163,84 @@ Why does graphite conduct electricity? :: It has delocalised electrons that can 
 + This induces a dipole in a neighbouring molecule
 + The two dipoles attract each other
 ! Use the words "temporary" and "induced".
+
+? What is the shape of a ~XeF4~ molecule?
+* Square planar
+- Tetrahedral
+- Octahedral
+- Trigonal pyramidal
+! Xenon has six electron pairs around it: four bonding pairs, and two lone pairs opposite each other.
+
+? Which species is trigonal pyramidal?
+* ~PF3~
+- ~BF3~
+- ~CO3^2-~
+- ~ClF3~
+! Phosphorus has three bonding pairs and one lone pair. ~BF3~ and ~CO3^2-~ are trigonal planar.
+
+? How many lone pairs are there on the chlorine atom in ~ClF3~?
+* 2
+- 0
+- 1
+- 3
+! Chlorine has 7 outer electrons and shares one with each F. That leaves 4 electrons, which is 2 lone pairs.
+
+? Which compound contains ionic, covalent and co-ordinate bonds?
+* ~NH4Cl~
+- ~NaCl~
+- ~NH3~
+- ~HCl~
+! ~NH4^+~ has covalent bonds, one of them formed as a co-ordinate bond. Ionic bonding holds it to ~Cl^-~.
+
+? A solid melts at 1710 °C and doesn't conduct electricity as a solid or as a liquid. What is its structure?
+* Macromolecular
+- Ionic
+- Metallic
+- Simple molecular
+! The high melting point means strong bonds must break. An ionic compound would conduct when molten.
+
+? Which bond is the most polar?
+* H–F
+- H–Cl
+- H–N
+- H–C
+! Fluorine is the most electronegative element, so the difference is greatest in H–F.
+
+@? [4] Predict the shape and the bond angle of the ~NH2^-~ ion, and explain your answer.
++ Nitrogen has four electron pairs: two bonding pairs and two lone pairs
++ Electron pairs repel to get as far apart as possible, and lone pairs repel more than bonding pairs
++ The shape is bent (V-shaped)
++ The bond angle is about 104.5°
+! It has the same number of electron pairs as water, so it has the same shape.
+
+@? [6] Compare the structure and bonding of sodium, sodium chloride and iodine, and use them to explain the difference in melting points.
++ Sodium is metallic: a lattice of ~Na^+~ ions with delocalised electrons
++ Sodium chloride is a giant ionic lattice of ~Na^+~ and ~Cl^-~ ions
++ Iodine is a molecular crystal of ~I2~ molecules, with covalent bonds inside the molecules
++ Iodine has only weak van der Waals forces between its molecules
++ Sodium has attraction between the ions and the delocalised electrons, which is moderate because ~Na^+~ has only one charge
++ Sodium chloride has strong electrostatic attraction between oppositely charged ions, so it has the highest melting point
+! To get full marks, name the particles and the force for all three. Sodium melts at 98 °C and iodine at 114 °C, and sodium chloride is far higher.
+
+@? [3] Carbon dioxide has polar bonds but no permanent dipole. Water has polar bonds and a permanent dipole. Explain the difference.
++ Oxygen is more electronegative than carbon and hydrogen, so all the bonds are polar
++ ~CO2~ is linear and symmetrical, so its dipoles cancel
++ Water is bent, so its dipoles don't cancel
+! Always bring in the shape when you explain whether a molecule is polar.
+
+@? [2] Explain why ice is less dense than liquid water.
++ In ice, hydrogen bonds hold the molecules in an open, regular lattice
++ So the molecules are further apart, on average, than in the liquid
+! The hydrogen bonds don't break when water freezes. They become fixed in place.
+
+@? [3] Explain why graphite conducts electricity but diamond doesn't.
++ Each carbon in graphite forms three covalent bonds, and in diamond it forms four
++ So graphite has one delocalised electron per carbon, which can move through the structure
++ In diamond all the outer electrons are in bonds, so there are no free electrons
+! Say that the electrons move along the layers, not that the layers move.
+
+@? [3] The boiling point of HF is higher than that of HCl, but the boiling points then rise from HCl to HI. Explain both facts.
++ HF has hydrogen bonds between its molecules, which are the strongest intermolecular force
++ HCl, HBr and HI have only van der Waals and permanent dipole forces
++ From HCl to HI the molecules have more electrons, so the van der Waals forces get stronger
+! None of these changes involve breaking the covalent H–X bond.

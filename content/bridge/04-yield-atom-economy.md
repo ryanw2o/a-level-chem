@@ -95,3 +95,23 @@ Two benefits of high atom economy :: Less waste, and fewer raw materials used
 + Nearly all of the possible product is obtained
 + Most of the mass of the reactants ends up in unwanted products
 ! The reaction works well in practice, but the equation is wasteful.
+
+? Which is *not* a reason for a yield of less than 100%?
+* Mass is destroyed in the reaction
+- Some product is lost when it is filtered
+- The reaction is reversible and doesn't finish
+- Some reactants form other products
+! Mass is always conserved. It may just end up somewhere else.
+
+#? [2] Calculate the percentage atom economy for making iron: ~Fe2O3 + 3CO -> 2Fe + 3CO2~. (Mr: ~Fe2O3~ = 159.6, CO = 28.0; Ar: Fe = 55.8)
+= 45.8 % ;; 2*55.8/(159.6+3*28)*100
+! 111.6 ÷ (159.6 + 84.0) × 100 = 45.8%.
+
+#? [3] 6.00 g of magnesium burns in excess oxygen, and 8.50 g of magnesium oxide is collected. Calculate the percentage yield. (Ar: Mg = 24.3; Mr: MgO = 40.3)
+= 85.4 % ;; 8.5/(6/24.3*40.3)*100
+! Mg = 0.2469 mol, so the most MgO is 0.2469 × 40.3 = 9.95 g. 8.50 ÷ 9.95 × 100 = 85.4%.
+
+@? [2] Give two reasons why a high atom economy is important for a sustainable industry.
++ Less raw material is used, so finite resources last longer
++ Less waste is made, so there is less pollution and less cost to deal with it
+! Yield and atom economy are different ideas. A process needs both to be high.

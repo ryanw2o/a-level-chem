@@ -103,3 +103,58 @@ Why use a water bath to warm organic liquids? :: They are flammable, so a naked 
 + Propanal gives a red precipitate (or silver mirror), and propan-2-ol doesn't react
 + Warm with acidified potassium dichromate(VI): propan-2-ol turns it from orange to green
 ! Propanal also turns dichromate green, so do the Fehling's test first.
+
+? 0.740 g of a compound with Mr = 74.0 burns to give 1.76 g of ~CO2~ and 0.900 g of ~H2O~. What is its molecular formula?
+* ~C4H10O~
+- ~C3H6O2~
+- ~C5H14~
+- ~C2H2O3~
+! The sample is 0.0100 mol. ~CO2~ = 0.0400 mol, so 4 C. ~H2O~ = 0.0500 mol, so 10 H. 74 − 48 − 10 = 16, so 1 O.
+
+? Which part of an infrared spectrum is compared with a database to identify a compound?
+* The region below 1500 cm⁻¹
+- The region above 3000 cm⁻¹
+- The tallest peak only
+- The region from 1680 to 1750 cm⁻¹
+! It is called the fingerprint region, and it's unique to each compound.
+
+? A compound has a sharp infrared absorption at 2250 cm⁻¹. Which functional group could it have?
+* C≡N
+- C=O
+- C=C
+- O–H
+! C≡N absorbs at 2220–2260 cm⁻¹.
+
+? Which two compounds can be told apart by high-resolution mass spectrometry, but not by low resolution?
+* ~C3H8O~ and ~C2H4O2~
+- Propan-1-ol and propan-2-ol
+- ~C2H6O~ and ~C3H8O~
+- Butanal and butanone
+! Both have an Mr of 60, but their precise values differ. Isomers have exactly the same Mr, so high resolution can't separate them.
+
+#? [2] Use ~^{12}C~ = 12.0000, ~^{1}H~ = 1.0078 and ~^{16}O~ = 15.9949 to calculate the precise Mr of ~C3H8O~ to 4 decimal places.
+= 60.0573 ;; 36+8*1.0078+15.9949
+! 36.0000 + 8.0624 + 15.9949 = 60.0573. For comparison, ~C2H4O2~ is 60.0210.
+
+@? [2] Explain how carbon dioxide and methane contribute to global warming.
++ Their bonds (C=O and C–H) absorb infrared radiation given off by the Earth
++ So the energy is trapped, and doesn't escape from the atmosphere
+! Water vapour does this too, through its O–H bonds.
+
+@? [3] A compound ~C3H6O~ absorbs strongly at 1720 cm⁻¹, has no absorption at 3230–3550 cm⁻¹, and gives a silver mirror with Tollens' reagent. Identify it and explain your reasoning.
++ The absorption at 1720 cm⁻¹ shows C=O, and there is no O–H of an alcohol
++ The silver mirror shows an aldehyde
++ So it is propanal, ~CH3CH2CHO~
+! Propanone has the same formula, but gives no silver mirror.
+
+@? [4] Three unlabelled bottles contain ethanol, ethanal and ethanoic acid. Describe chemical tests to identify all three.
++ Add sodium hydrogencarbonate or sodium carbonate solution to each
++ Only ethanoic acid gives bubbles
++ Warm the other two with Tollens' reagent (or Fehling's solution)
++ Only ethanal gives a silver mirror (or a red precipitate), so the last one is ethanol
+! Don't use acidified potassium dichromate(VI) alone, because ethanol and ethanal both turn it green.
+
+@? [2] Explain how infrared spectroscopy could show that a sample of a known compound is impure.
++ Compare its fingerprint region with the spectrum of the pure compound
++ Extra absorptions show that impurities are present
+! For example, a C=O absorption in a sample of an alcohol suggests that it has been partly oxidised.

@@ -84,3 +84,33 @@ What reacts to make ammonium nitrate? :: Ammonia and nitric acid
 + But the rate would be too slow at a lower temperature
 + So 450 °C is a compromise between yield and rate
 ! This answer transfers directly to A-Level questions on methanol and ethanol production.
+
+? Where do the raw materials for the Haber process come from?
+* Nitrogen from air, and hydrogen from natural gas
+- Nitrogen from natural gas, and hydrogen from air
+- Nitrogen from ammonia, and hydrogen from water vapour in air
+- Both from crude oil
+! Air is about 78% nitrogen. Hydrogen is made by reacting methane with steam.
+
+? How is ammonia separated from the unreacted gases?
+* The mixture is cooled, so ammonia turns to a liquid
+- The mixture is filtered
+- Ammonia is burned off
+- The iron catalyst absorbs ammonia
+! Ammonia has a much higher boiling point than nitrogen or hydrogen.
+
+? What does an NPK fertiliser contain?
+* Compounds of nitrogen, phosphorus and potassium
+- Compounds of sodium, phosphorus and krypton
+- Nitrogen, phosphorus and potassium as elements
+- Compounds of nickel, phosphorus and potassium
+! The elements themselves would be dangerous or unusable. Plants take in soluble salts.
+
+#? [2] What mass of ammonia (Mr = 17.0), in tonnes, could be made from 14.0 tonnes of nitrogen (Mr = 28.0)? ~N2 + 3H2 -> 2NH3~
+= 17 tonnes ;; 14/28*2*17
+! 28.0 tonnes of nitrogen would give 34.0 tonnes of ammonia, so 14.0 tonnes gives 17.0 tonnes.
+
+@? [2] Explain why the iron catalyst doesn't change the yield of ammonia, but is still used.
++ It speeds up the forward and reverse reactions equally, so the position of equilibrium doesn't change
++ Equilibrium is reached faster, or a lower temperature can be used, which saves energy
+! Rate and yield are separate questions, so keep them apart in your answer.

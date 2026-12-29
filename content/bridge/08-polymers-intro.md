@@ -84,3 +84,30 @@ Monomer of starch and cellulose :: Glucose
 + Addition uses monomers with C=C, and condensation uses monomers with two functional groups
 + Addition gives only the polymer, and condensation also gives a small molecule such as water
 ! Compare both types in each point.
+
+? What are the monomers of proteins?
+* Amino acids
+- Nucleotides
+- Glucose molecules
+- Alkenes
+! Nucleotides are the monomers of DNA, and glucose is the monomer of starch and cellulose.
+
+? What is the repeating unit of poly(tetrafluoroethene), which is made from ~CF2=CF2~?
+* ~-CF2-CF2-~
+- ~-CF2=CF2-~
+- ~-CF-CF-~
+- ~-CF2-CF2-CF2-~
+! The double bond becomes a single bond, and each carbon keeps its two fluorine atoms.
+
+? How many strands does a DNA molecule have, and what is its shape?
+* Two strands in a double helix
+- One strand in a helix
+- Two strands in a flat sheet
+- Four strands in a double helix
+! Each strand is a polymer made from four different nucleotides.
+
+@? [3] Explain why the atom economy of making poly(ethene) is 100%, but that of making a polyester is lower.
++ Making poly(ethene) is addition polymerisation, and the polymer is the only product
++ Making a polyester is condensation polymerisation
++ A small molecule, water, is also made at each link
+! Atom economy counts every product, including the ones you don't want.

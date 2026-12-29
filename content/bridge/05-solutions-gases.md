@@ -123,3 +123,27 @@ Three steps of a titration calculation :: Moles of the known solution, ratio fro
 - 2 dm³ of ~O2~
 - 1 dm³ of ~C4H10~
 ! At a fixed temperature and pressure, the number of molecules depends only on volume.
+
+? Which piece of equipment measures out exactly 25.0 cm³ of alkali for a titration?
+* Pipette
+- Measuring cylinder
+- Beaker
+- Burette
+! A pipette is made to deliver one fixed volume. The burette delivers the variable volume, the titre.
+
+#? [2] What volume of oxygen, in dm³ at room temperature and pressure, reacts with 0.500 mol of methane? ~CH4 + 2O2 -> CO2 + 2H2O~. Use 24 dm³ mol⁻¹.
+= 24 dm³ ;; 0.5*2*24
+! 0.500 mol of methane needs 1.00 mol of oxygen, which is 24 dm³.
+
+#? [2] What mass of ~CO2~ (Mr = 44.0), in g, has a volume of 6.0 dm³ at room temperature and pressure? Use 24 dm³ mol⁻¹.
+= 11 g ;; 6/24*44
+! 6.0 ÷ 24 = 0.25 mol. 0.25 × 44.0 = 11 g.
+
+#? [3] 25.0 cm³ of NaOH solution is neutralised by 20.00 cm³ of 0.0500 mol dm⁻³ sulfuric acid. ~2NaOH + H2SO4 -> Na2SO4 + 2H2O~. Calculate the concentration of the NaOH in mol dm⁻³.
+= 0.0800 mol dm⁻³ ;; 0.02*0.05*2/0.025
+! Acid = 0.00100 mol, so NaOH = 0.00200 mol. ÷ 0.0250 = 0.0800 mol dm⁻³.
+
+@? [2] Explain why a titration is repeated, and which results are used for the mean.
++ To check that the results are repeatable and to spot anomalies
++ Only concordant titres, within 0.10 cm³ of each other, are used
+! The first rough titre isn't included.

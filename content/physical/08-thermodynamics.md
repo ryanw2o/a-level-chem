@@ -162,3 +162,76 @@ Enthalpy of solution in terms of lattice and hydration enthalpies :: Lattice dis
 + ~Mg^2+~ has a higher charge and a smaller radius (a higher charge density)
 + So it attracts the δ− oxygen of water molecules more strongly
 ! You must mention the attraction to water, not only the charge.
+
+? What is the value of Δ*G* for a pure substance that is melting at its melting point?
+* Zero
+- Greater than zero
+- Less than zero
+- Equal to Δ*H*
+! The solid and the liquid are in equilibrium. That is why Δ*S* = Δ*H* ÷ *T* for a change of state.
+
+? Which compound has the most exothermic lattice enthalpy of formation?
+* ~MgO~
+- ~CaO~
+- ~NaF~
+- ~NaCl~
+! Both ions have a charge of 2, and ~Mg^2+~ is smaller than ~Ca^2+~.
+
+? Which equation represents the first electron affinity of oxygen?
+* ~O(g) + e^- -> O^-(g)~
+- ~½O2(g) + e^- -> O^-(g)~
+- ~O^-(g) + e^- -> O^2-(g)~
+- ~O(g) -> O^+(g) + e^-~
+! Electron affinity starts from gaseous atoms, not molecules.
+
+? Which ion has the most exothermic enthalpy of hydration?
+* ~Al^3+~
+- ~Mg^2+~
+- ~Na^+~
+- ~K^+~
+! It is the smallest and has the highest charge, so it attracts water molecules most strongly.
+
+#? [4] Calculate the lattice enthalpy of formation of ~MgCl2~ in kJ mol⁻¹. Δ_f_*H*(~MgCl2~) = −642, Δ_at_*H*(Mg) = +148, ionisation energies of Mg = +738 and +1451, Δ_at_*H*(Cl) = +122, electron affinity of Cl = −349.
+= -2525 kJ mol⁻¹ ;; -642-148-738-1451-2*122+2*349
+! −642 = 148 + 738 + 1451 + (2 × 122) + (2 × −349) + Δ_latt_*H*. The first five terms total +1883, so Δ_latt_*H* = −642 − 1883 = −2525.
+
+#? [4] Calculate the second electron affinity of oxygen in kJ mol⁻¹. Δ_f_*H*(CaO) = −635, Δ_at_*H*(Ca) = +178, ionisation energies of Ca = +590 and +1145, Δ_at_*H*(O) = +249, first electron affinity of O = −141, lattice formation enthalpy of CaO = −3401.
+= +745 kJ mol⁻¹ ;; -635-178-590-1145-249+141+3401
+! −635 = 178 + 590 + 1145 + 249 − 141 + EA₂ − 3401. The known terms total −1380, so EA₂ = −635 + 1380 = +745.
+
+#? [2] The enthalpy of solution of LiCl is −37 kJ mol⁻¹. The hydration enthalpies are ~Li^+~ = −519 and ~Cl^-~ = −364 kJ mol⁻¹. Calculate the lattice enthalpy of dissociation of LiCl.
+= +846 kJ mol⁻¹ ;; -37+519+364
+! −37 = Δ_diss_*H* − 519 − 364, so Δ_diss_*H* = +846.
+
+#? [2] Calculate Δ*S* in J K⁻¹ mol⁻¹ for ~N2(g) + 3H2(g) -> 2NH3(g)~. *S* values: ~N2~ = 192, ~H2~ = 131, ~NH3~ = 193 J K⁻¹ mol⁻¹.
+= -199 J K⁻¹ mol⁻¹ ;; 2*193-192-3*131
+! (2 × 193) − (192 + 3 × 131) = 386 − 585 = −199. Four moles of gas become two.
+
+#? [2] For ~CaCO3(s) -> CaO(s) + CO2(g)~, Δ*H* = +178 kJ mol⁻¹ and Δ*S* = +165 J K⁻¹ mol⁻¹. Calculate the lowest temperature, in K, at which it is feasible.
+= 1079 K ;; 178000/165
+! At Δ*G* = 0, *T* = Δ*H* ÷ Δ*S* = 178 000 ÷ 165 = 1079 K.
+
+#? [2] A graph of Δ*G* against *T* is a straight line. Δ*G* is +53.0 kJ mol⁻¹ at 300 K and +21.0 kJ mol⁻¹ at 500 K. Calculate Δ*S* in J K⁻¹ mol⁻¹.
+= +160 J K⁻¹ mol⁻¹ ;; (53-21)/200*1000
+! The gradient is −Δ*S*. Gradient = −32.0 ÷ 200 = −0.160 kJ K⁻¹ mol⁻¹, so Δ*S* = +160 J K⁻¹ mol⁻¹.
+
+@? [3] The reaction of citric acid with sodium hydrogencarbonate solution is endothermic, but it happens at room temperature. Explain why.
++ A gas (~CO2~) is formed, so the entropy increases
++ *T*Δ*S* is larger than Δ*H*
++ So Δ*G* is negative and the reaction is feasible
+! Use Δ*G* = Δ*H* − *T*Δ*S* in the answer.
+
+@? [2] The entropy of water increases a little when ice melts and much more when water boils. Explain the difference.
++ Molecules in a liquid are only a little more disordered than in a solid
++ Molecules in a gas are far apart and move randomly, so there is much more disorder
+! The question asks you to compare, so talk about both changes.
+
+@? [2] Δ*G* for changing diamond into graphite is negative at 298 K, but diamonds don't change. Explain why.
++ The activation energy is very high
++ So the rate is far too slow to notice
+! Δ*G* tells you whether a reaction is feasible. It says nothing about how fast it is.
+
+@? [2] State two assumptions of the perfect ionic model.
++ The ions are perfect spheres (point charges)
++ There is only electrostatic attraction between them, with no covalent character
+! "The charge is spread evenly" is another way to put the first point.

@@ -84,3 +84,64 @@ Two ways to show colourless amino acids on a plate :: Ninhydrin or UV light
 + Show up the spots with UV light or iodine
 + The sample has a spot with the same Rf value as 2-hydroxybenzoic acid
 ! A pure sample would give one spot only.
+
+? Why is the starting line on a TLC plate drawn in pencil?
+* Pencil doesn't dissolve in the solvent
+- Pencil shows up in UV light
+- Pencil lets the solvent pass more quickly
+- Ink reacts with the stationary phase
+! Ink would dissolve and move up the plate with the sample.
+
+? Amino acids are colourless. How are their spots found on a TLC plate?
+* Spray with ninhydrin (developing agent) and warm
+- Spray with bromine water
+- Dip the plate in Tollens' reagent
+- Heat the plate until it melts
+! Some compounds can also be seen under UV light.
+
+? What is meant by retention time in gas chromatography?
+* The time from injection until the substance reaches the detector
+- The time taken for the column to heat up
+- The time for which the substance is a gas
+- The time for the carrier gas to pass through the empty column
+! It depends on how the substance is shared between the stationary phase and the mobile phase.
+
+? In column chromatography with a polar solid and a less polar solvent, which compound leaves the column last?
+* The most polar one
+- The least polar one
+- The one with the smallest Mr
+- The one present in the largest amount
+! It is attracted most strongly to the polar stationary phase.
+
+#? [1] A compound has an Rf value of 0.62. The solvent front moves 7.5 cm. How far does the spot move, in cm?
+= 4.65 cm ;; 0.62*7.5
+! 0.62 × 7.5 = 4.65 cm (4.7 cm to 2 significant figures).
+
+#? [1] A gas chromatogram has three peaks with areas of 36, 54 and 90. What percentage of the mixture is the substance with the area of 54?
+= 30 % ;; 54/(36+54+90)*100
+! The total area is 180. 54 ÷ 180 × 100 = 30%. This assumes that the detector responds equally to each substance.
+
+@? [5] Describe how to use TLC to find the Rf value of a compound.
++ Draw a pencil line about 1 cm from the bottom of the plate and put a small spot of the sample on it
++ Stand the plate in a beaker with solvent below the pencil line, and put a lid on
++ Let the solvent rise until it is near the top, then take the plate out and mark the solvent front straight away
++ Dry the plate, and find the spot with UV light or a developing agent
++ Rf = distance moved by the spot ÷ distance moved by the solvent front
+! Measure both distances from the pencil line, and measure to the centre of the spot.
+
+@? [2] Explain why two compounds on the same TLC plate have different Rf values.
++ They have different solubilities in the mobile phase
++ and different attractions to (retention by) the stationary phase
+! You need both phases for both marks.
+
+@? [2] Explain the advantage of linking a gas chromatograph to a mass spectrometer.
++ The gas chromatograph separates the mixture, and each substance then enters the mass spectrometer
++ Each mass spectrum is compared with a database to identify the substance
+! Retention time alone can't tell apart two substances that come out together.
+
+@? [4] A mixture of two coloured compounds is to be separated with column chromatography. Describe what to do and how to get solid samples of each one.
++ Pack a column with a solid such as silica or alumina in a solvent, and add the mixture to the top
++ Run solvent (eluent) through the column, and don't let it run dry
++ Collect each coloured band in a different container as it leaves
++ Evaporate the solvent from each one
+! The compound that is more soluble in the solvent and less attracted to the solid comes out first.

@@ -117,3 +117,72 @@ In the disappearing cross experiment, rate is proportional to what? :: 1 ÷ time
 + The catalyst provides an alternative route with a lower activation energy
 + So more molecules have energy greater than or equal to the activation energy
 ! Don't say it "gives particles more energy".
+
+? What does the total area under a Maxwell–Boltzmann curve represent?
+* The total number of molecules
+- The mean energy of the molecules
+- The number of molecules that can react
+- The activation energy
+! That is why the area stays the same when the temperature changes.
+
+? Why does a Maxwell–Boltzmann curve start at the origin?
+* No molecules have zero energy
+- The slowest molecules have already reacted
+- Energy can't be negative
+- The graph is drawn for standard conditions
+! The curve must pass through (0, 0). Leaving a gap at the axis loses a mark.
+
+? More of the same gas is added to a sealed container at constant temperature. What happens to the Maxwell–Boltzmann curve?
+* It gets higher, but its peak stays at the same energy
+- It gets higher, and its peak moves right
+- It gets lower, and its peak moves right
+- It doesn't change
+! There are more molecules, so there is more area. The energies depend only on temperature.
+
+? Marble chips react with excess acid. Which change makes the reaction faster at the start but gives the same final volume of gas?
+* Using the same mass of smaller chips
+- Using a larger mass of chips of the same size
+- Using acid of a lower concentration
+- Cooling the acid
+! The moles of ~CaCO3~ are the limiting amount and they don't change. The surface area is larger.
+
+#? [2] The concentration of a reactant falls from 0.200 to 0.155 mol dm⁻³ in 90 s. Calculate the mean rate in mol dm⁻³ s⁻¹.
+= 5.0e-4 mol dm⁻³ s⁻¹ ;; (0.2-0.155)/90
+! Change = 0.045 mol dm⁻³. 0.045 ÷ 90 = 5.0 × 10⁻⁴.
+
+#? [1] A tangent drawn at the start of a gas volume–time graph passes through (0, 0) and (25, 45), with time in s and volume in cm³. Calculate the initial rate in cm³ s⁻¹.
+= 1.8 cm³ s⁻¹ ;; 45/25
+! Rate = gradient = 45 ÷ 25 = 1.8 cm³ s⁻¹.
+
+#? [2] The rate of a reaction doubles for every 10 °C rise. It takes 320 s at 20 °C. Estimate the time it takes at 50 °C, in seconds.
+= 40 s ;; 320/8
+! A rise of 30 °C is three doublings, so the rate is 8 times greater. 320 ÷ 8 = 40 s.
+
+@? [2] State the meaning of *activation energy*, and explain why most collisions between molecules don't lead to a reaction.
++ The minimum energy that particles need to react when they collide
++ Most collisions have less energy than this
+! Collisions must also have the right orientation.
+
+@? [2] Explain why increasing the pressure of a mixture of gases increases the rate of reaction.
++ There are more molecules in the same volume
++ So there are more collisions in a given time (collisions are more frequent)
+! "More collisions" alone isn't enough. Say more *frequent*. The energy of the collisions doesn't change.
+
+@? [5] Describe how to use a gas syringe to follow the reaction between magnesium ribbon and hydrochloric acid, and how to find the initial rate.
++ Put a measured volume of acid of known concentration in a conical flask
++ Add a known mass or length of magnesium, put the bung in quickly and start the timer
++ Record the volume of gas at regular times until it stops changing
++ Plot volume against time and draw a smooth curve
++ Draw a tangent at time zero and find its gradient
+! Clean the ribbon with sandpaper first, so that oxide on the surface doesn't slow the start.
+
+@? [3] Describe how the Maxwell–Boltzmann curve changes when the temperature of a gas is increased.
++ The peak is lower
++ The peak moves to the right
++ There is a larger area to the right of the activation energy
+! The two curves should cross only once, and the hotter curve must stay above the cooler one at high energies.
+
+@? [2] In the thiosulfate and acid experiment, the results at high temperatures are less reliable. Suggest two reasons.
++ The time is short, so the percentage uncertainty in the time is larger
++ The mixture cools during the reaction, so its temperature isn't constant
+! You can use the mean of the temperatures at the start and end to deal with the cooling.

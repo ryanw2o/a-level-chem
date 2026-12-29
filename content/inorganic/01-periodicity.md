@@ -91,3 +91,52 @@ Why does melting point rise from Na to Al? :: Higher ion charge, more delocalise
 + ~S8~ is a larger molecule than ~Cl2~, with more electrons
 + So the van der Waals forces between ~S8~ molecules are stronger and need more energy to overcome
 ! Give the formulae of the molecules in your answer.
+
+? The first four ionisation energies of a Period 3 element are 738, 1451, 7733 and 10 541 kJ mol⁻¹. Which element is it?
+* Magnesium
+- Sodium
+- Aluminium
+- Silicon
+! The big jump is between the second and third electrons, so the atom has two outer electrons.
+
+? Why does argon have the lowest melting point in Period 3?
+* It exists as single atoms with very weak van der Waals forces between them
+- Its covalent bonds are weak
+- It has a full outer shell, so its atoms repel
+- It has the largest atomic radius in the period
+! Argon atoms aren't bonded to each other at all, and van der Waals forces between single atoms are very weak.
+
+? Which Period 3 element has a macromolecular structure?
+* Silicon
+- Phosphorus
+- Sulfur
+- Aluminium
+! Silicon's structure is like diamond. Phosphorus and sulfur are simple molecular, and aluminium is metallic.
+
+? Which element is in the d block?
+* Chromium
+- Calcium
+- Selenium
+- Krypton
+! Chromium's highest-energy electrons are in the 3d sub-level.
+
+@? [2] Explain why atomic radius decreases across Period 3.
++ The nuclear charge (number of protons) increases
++ The shielding is similar, because the outer electrons are in the same shell, so they are pulled in more strongly
+! Don't say there are more shells. The number of shells is the same across a period.
+
+@? [3] Explain why silicon has the highest melting point in Period 3.
++ It is macromolecular (a giant covalent structure)
++ It has many strong covalent bonds between its atoms
++ These bonds need a lot of energy to break
+! Never mention intermolecular forces for silicon.
+
+@? [2] Explain why the melting point of phosphorus is lower than that of sulfur.
++ Phosphorus is ~P4~ and sulfur is ~S8~, so sulfur molecules are larger, with more electrons
++ So the van der Waals forces between phosphorus molecules are weaker
+! Give both formulae. They are the key to this answer.
+
+@? [2] Aluminium has a higher melting point than magnesium. Explain why.
++ ~Al^3+~ ions have a higher charge (and are smaller), and there are more delocalised electrons per atom
++ So the attraction between the ions and the delocalised electrons is stronger
+! This is metallic bonding, so name the ions *and* the delocalised electrons.

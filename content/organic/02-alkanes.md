@@ -127,3 +127,68 @@ How is ~SO2~ removed from flue gases? :: It reacts with CaO or ~CaCO3~
 + It converts toxic CO and NO (and unburned hydrocarbons) into less harmful products
 + ~2CO + 2NO -> 2CO2 + N2~
 ! ~CO2~ is still a greenhouse gas, so say "less harmful" and not "harmless".
+
+? What are the main products of catalytic cracking with a zeolite?
+* Branched alkanes, cycloalkanes and aromatic hydrocarbons for motor fuels
+- Mostly straight-chain alkenes for making polymers
+- Hydrogen and carbon only
+- Alcohols for use as solvents
+! Catalytic cracking uses a slight pressure and a high temperature. Thermal cracking gives the alkenes.
+
+? How does nitrogen monoxide form in a car engine?
+* Nitrogen and oxygen from the air react at the high temperature
+- Nitrogen compounds in petrol burn
+- The catalytic converter oxidises nitrogen
+- Ammonia in the fuel is oxidised
+! ~N2 + O2 -> 2NO~. The nitrogen comes from the air, not from the fuel.
+
+? Ethane reacts with chlorine in UV light. Which step explains why a little butane forms?
+* ~CH3CH2• + •CH2CH3 -> CH3CH2CH2CH3~
+- ~CH3CH2• + CH3CH3 -> CH3CH2CH2CH3 + H•~
+- ~2CH3CH3 -> CH3CH2CH2CH3 + H2~
+- ~CH3CH2Cl + CH3CH3 -> CH3CH2CH2CH3 + HCl~
+! It is a termination step, in which two ethyl radicals join.
+
+? Which equation shows the incomplete combustion of pentane?
+* ~2C5H12 + 11O2 -> 10CO + 12H2O~
+- ~C5H12 + 8O2 -> 5CO2 + 6H2O~
+- ~C5H12 + 5O2 -> 5CO + 6H2~
+- ~2C5H12 + 6O2 -> 10CO + 12H2~
+! Incomplete combustion gives carbon monoxide or carbon, together with water. Oxygen: 22 on the left, and 10 + 12 on the right.
+
+? Methane reacts with a large excess of chlorine in UV light. What is the main organic product?
+* ~CCl4~
+- ~CH3Cl~
+- ~CH2Cl2~
+- ~C2H6~
+! Substitution carries on until all the hydrogen atoms have been replaced. Excess *methane* favours ~CH3Cl~.
+
+#? [2] How many moles of oxygen react with 1.00 mol of propane, ~C3H8~, if the only products are carbon monoxide and water?
+= 3.5 mol ;; (3+4)/2
+! 3CO and ~4H2O~ contain 7 oxygen atoms, which is 3.5 mol of ~O2~.
+
+#? [2] Calculate the mass of ~CO2~ made by the complete combustion of 57.0 g of octane, ~C8H18~. (Mr: octane = 114.0, ~CO2~ = 44.0)
+= 176 g ;; 57/114*8*44
+! 0.500 mol of octane gives 4.00 mol of ~CO2~. × 44.0 = 176 g.
+
+@? [4] Explain how crude oil is separated into fractions.
++ The oil is heated so that most of it vaporises, and the vapour enters a column
++ The column is hotter at the bottom and cooler at the top
++ Molecules rise until they reach a level cool enough for them to condense
++ Larger molecules have stronger van der Waals forces and higher boiling points, so they condense lower down
+! It is a physical separation. No covalent bonds are broken.
+
+@? [2] Explain the economic reason for cracking alkanes.
++ Smaller molecules are in higher demand than long-chain ones
++ So the products (fuels and alkenes) are worth more than the starting material
+! "To make shorter chains" describes cracking. It doesn't explain the economics.
+
+@? [2] Chloromethane reacts further with chlorine to form dichloromethane. Write the two propagation steps.
++ ~CH3Cl + Cl• -> •CH2Cl + HCl~
++ ~•CH2Cl + Cl2 -> CH2Cl2 + Cl•~
+! A radical is used and a radical is made in each step.
+
+@? [2] Burning a fuel that contains sulfur causes acid rain. Explain how, and how a power station can remove the gas responsible.
++ Sulfur burns to form ~SO2~, which dissolves in water (and is oxidised) to form acids
++ The flue gases are passed through calcium oxide or calcium carbonate, which reacts with ~SO2~
+! ~CaO + SO2 -> CaSO3~

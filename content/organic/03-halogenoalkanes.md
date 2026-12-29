@@ -122,3 +122,74 @@ Why is excess ammonia used to make a primary amine? :: To reduce further substit
 + ~ClO• + O3 -> 2O2 + Cl•~
 + The chlorine radical is regenerated, so it can react again
 ! Including the overall equation is good practice.
+
+? Why is 1-iodobutane hydrolysed faster than 1-chlorobutane?
+* The C–I bond is weaker than the C–Cl bond
+- The C–I bond is more polar than the C–Cl bond
+- Iodine is more electronegative than chlorine
+- 1-iodobutane has weaker van der Waals forces
+! Bond polarity would predict the opposite order. The results show that bond enthalpy matters more.
+
+? Which species can *not* act as a nucleophile?
+* ~NH4^+~
+- ~NH3~
+- ~CN^-~
+- ~OH^-~
+! A nucleophile needs a lone pair to donate. ~NH4^+~ has no lone pair.
+
+? What is the role of the hydroxide ion when 2-bromopropane reacts to form propene?
+* Base
+- Nucleophile
+- Catalyst
+- Oxidising agent
+! It takes a proton, ~H^+~, from a carbon next to the C–Br carbon.
+
+? Which bond breaks when ~CF3Cl~ is exposed to UV light in the upper atmosphere?
+* C–Cl
+- C–F
+- Cl–F
+- F–F
+! C–Cl is weaker than C–F, so chlorine radicals form.
+
+? What is the organic product when 2-bromo-2-methylpropane is warmed with aqueous sodium hydroxide?
+* 2-methylpropan-2-ol
+- 2-methylpropan-1-ol
+- Butan-2-ol
+- 2-methylpropanal
+! –OH takes the place of –Br on the same carbon.
+
+#? [3] 6.85 g of 1-bromobutane (Mr = 136.9) is hydrolysed to give 2.59 g of butan-1-ol (Mr = 74.0). Calculate the percentage yield.
+= 70.0 % ;; 2.59/(6.85/136.9*74)*100
+! 0.0500 mol of 1-bromobutane could give 3.70 g. 2.59 ÷ 3.70 × 100 = 70.0%.
+
+@? [5] Describe an experiment to compare how quickly 1-chlorobutane, 1-bromobutane and 1-iodobutane are hydrolysed.
++ Put equal volumes of ethanol and aqueous silver nitrate in three test tubes
++ Warm the tubes in a water bath, to the same temperature
++ Add the same amount of a different halogenoalkane to each tube
++ Time how long each precipitate takes to appear
++ The iodo compound is fastest (yellow precipitate), then bromo (cream), then chloro (white)
+! Ethanol is there to dissolve both the halogenoalkane and the aqueous solution. Water is the nucleophile.
+
+@? [4] Outline the mechanism for the elimination reaction of 2-bromopropane with hot ethanolic potassium hydroxide.
++ An arrow from the lone pair on ~OH^-~ to a hydrogen atom on a carbon next to the C–Br carbon
++ An arrow from that C–H bond to the C–C bond, to form C=C
++ An arrow from the C–Br bond to Br
++ The products are propene, ~CH3CH=CH2~, with ~H2O~ and ~Br^-~
+! All three arrows are drawn on the same diagram.
+
+@? [4] Outline the mechanism for the reaction of bromoethane with excess ammonia.
++ An arrow from the lone pair on N in ~NH3~ to the δ+ carbon
++ An arrow from the C–Br bond to Br
++ The intermediate, ~CH3CH2NH3^+~, with the positive charge on N
++ An arrow from an N–H bond to ~N^+~, with a second ~NH3~ removing the proton to give ~CH3CH2NH2~
+! The overall equation uses two ammonia molecules: ~CH3CH2Br + 2NH3 -> CH3CH2NH2 + NH4Br~.
+
+@? [2] Explain why the reaction of a halogenoalkane with potassium cyanide is useful in organic synthesis.
++ It makes a new C–C bond
++ So it makes the carbon chain one carbon longer
+! The nitrile can then be reduced to an amine or hydrolysed to a carboxylic acid.
+
+@? [2] Hydrofluorocarbons (HFCs) have replaced CFCs in fridges. Explain why HFCs don't damage the ozone layer.
++ They contain no chlorine, so no chlorine radicals form
++ The C–F bond is too strong to be broken by UV light
+! They are still powerful greenhouse gases.

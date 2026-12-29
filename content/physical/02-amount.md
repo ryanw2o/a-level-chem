@@ -164,3 +164,76 @@ Which solution do you rinse a burette with? :: The solution it is going to conta
 + Make up to the mark with distilled water, with the bottom of the meniscus on the line
 + Stopper and invert to mix
 ! Any four. The washings and the final mixing are the steps students leave out most.
+
+? Which sample contains the greatest number of atoms?
+* 16.0 g of ~CH4~
+- 18.0 g of ~H2O~
+- 32.0 g of ~O2~
+- 44.0 g of ~CO2~
+! Each sample is 1 mol of molecules. ~CH4~ has five atoms per molecule, more than any of the others.
+
+? An oxide of nitrogen contains 30.4% nitrogen by mass. What is its empirical formula?
+* ~NO2~
+- ~N2O~
+- ~NO~
+- ~N2O3~
+! N 30.4 ÷ 14.0 = 2.17 and O 69.6 ÷ 16.0 = 4.35, a ratio of 1 : 2.
+
+? 20 cm³ of propane burns completely in 150 cm³ of oxygen. ~C3H8 + 5O2 -> 3CO2 + 4H2O~. What is the final volume of gas at room temperature and pressure?
+* 110 cm³
+- 60 cm³
+- 50 cm³
+- 190 cm³
+! 100 cm³ of oxygen is used, so 50 cm³ is left. Add 60 cm³ of ~CO2~. The water is a liquid.
+
+? A burette is rinsed with water, but not with the acid it will hold. What is the effect on the titre?
+* It is too large, because the acid is diluted
+- It is too small, because the acid is diluted
+- It is too large, because the alkali is diluted
+- There is no effect, because the moles don't change
+! Dilute acid has fewer moles in each cm³, so you need more of it.
+
+#? [3] A 500 cm³ flask holds 0.880 g of carbon dioxide (Mr = 44.0) at 20 °C. Calculate the pressure in kPa. (*R* = 8.31 J K⁻¹ mol⁻¹)
+= 97.4 kPa ;; 0.88/44*8.31*293/5e-4/1000
+! *n* = 0.0200 mol. *p* = *nRT* ÷ *V* = 0.0200 × 8.31 × 293 ÷ 5.00 × 10⁻⁴ = 97 400 Pa = 97.4 kPa.
+
+#? [4] 2.10 g of ~NaHCO3~ (Mr = 84.0) is heated until it has all decomposed. ~2NaHCO3 -> Na2CO3 + H2O + CO2~. Calculate the volume of ~CO2~ in cm³ at 298 K and 100 kPa. (*R* = 8.31)
+= 310 cm³ ;; 2.1/84/2*8.31*298/1e5*1e6
+! ~NaHCO3~ = 0.0250 mol, so ~CO2~ = 0.0125 mol. *V* = 0.0125 × 8.31 × 298 ÷ 100 000 = 3.10 × 10⁻⁴ m³ = 310 cm³.
+
+#? [3] 4.86 g of magnesium (Ar = 24.3) is added to 100 cm³ of 2.50 mol dm⁻³ hydrochloric acid. ~Mg + 2HCl -> MgCl2 + H2~. Calculate the mass of magnesium left at the end.
+= 1.82 g ;; (4.86/24.3-0.25/2)*24.3
+! HCl = 0.250 mol, which reacts with 0.125 mol of Mg. There is 0.200 mol of Mg, so 0.075 mol is left. 0.075 × 24.3 = 1.82 g.
+
+#? [4] 1.39 g of a Group 1 carbonate, ~M2CO3~, is dissolved in water and made up to 250 cm³. 25.0 cm³ of this solution needs 20.10 cm³ of 0.100 mol dm⁻³ HCl. Calculate the Mr of ~M2CO3~.
+= 138 ;; 1.39/(0.1*0.0201/2*10)
+! HCl = 2.01 × 10⁻³ mol, so carbonate = 1.005 × 10⁻³ mol in 25.0 cm³ and 0.01005 mol in 250 cm³. Mr = 1.39 ÷ 0.01005 = 138, so M is potassium.
+
+#? [5] 1.25 g of impure chalk is added to 50.0 cm³ of 0.500 mol dm⁻³ HCl. The acid left over needs 17.50 cm³ of 0.200 mol dm⁻³ NaOH. Calculate the percentage by mass of ~CaCO3~ in the chalk. (Mr = 100.1)
+= 86.1 % ;; (0.025-0.0175*0.2)/2*100.1/1.25*100
+! HCl at the start = 0.0250 mol and left over = 0.00350 mol, so 0.0215 mol reacted. ~CaCO3~ = 0.01075 mol = 1.076 g. 1.076 ÷ 1.25 × 100 = 86.1%.
+
+#? [5] 3.15 g of hydrated ethanedioic acid, ~H2C2O4.xH2O~, is dissolved and made up to 250 cm³. 25.0 cm³ of the solution needs 25.00 cm³ of 0.200 mol dm⁻³ NaOH. The acid is diprotic. Calculate *x*. (Mr of ~H2C2O4~ = 90.0)
+= 2 ;; (3.15/(0.2*0.025/2*10)-90)/18
+! NaOH = 5.00 × 10⁻³ mol, so acid = 2.50 × 10⁻³ mol in 25.0 cm³ and 0.0250 mol in 250 cm³. Mr = 126. (126 − 90) ÷ 18 = 2.
+
+#? [2] A solid is weighed by difference on a balance with an uncertainty of ±0.005 g in each reading. The mass is 0.250 g. Calculate the percentage uncertainty.
+= 4 % ;; 2*0.005/0.25*100
+! Two readings give ±0.010 g. 0.010 ÷ 0.250 × 100 = 4.0%.
+
+#? [2] How many oxygen atoms are there in 4.90 g of ~H2SO4~? (Mr = 98.1, *L* = 6.022 × 10²³ mol⁻¹)
+= 1.20e23 ;; 4.9/98.1*4*6.022e23
+! 4.90 ÷ 98.1 = 0.04995 mol of acid, so 0.1998 mol of O atoms. × 6.022 × 10²³ = 1.20 × 10²³.
+
+@? [5] You have a standard solution of sodium carbonate, and hydrochloric acid of unknown concentration. Describe how to carry out a titration to get a reliable mean titre.
++ Rinse the burette with the acid and fill it, making sure the jet is full
++ Use a pipette and filler to put 25.0 cm³ of the carbonate solution in a conical flask
++ Add a few drops of methyl orange
++ Add acid while swirling, and go drop by drop near the end point until the colour just changes
++ Repeat until two titres are concordant (within 0.10 cm³), and take the mean of the concordant titres
+! Methyl orange suits a strong acid with a carbonate. Phenolphthalein would change colour halfway through the reaction.
+
+@? [2] During a titration, a student washes the inside of the conical flask with distilled water. Explain why this improves the accuracy and doesn't change the titre.
++ It makes sure that all of the acid that was added has mixed with the alkali
++ Water doesn't change the number of moles of either reactant
+! The same goes for a flask that is still wet from washing.

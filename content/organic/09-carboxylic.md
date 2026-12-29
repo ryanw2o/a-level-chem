@@ -136,3 +136,76 @@ How does an impurity change a melting point? :: It lowers it and makes it happen
 + Filter hot: to remove insoluble impurities while the aspirin stays dissolved
 + Wash with cold solvent: to remove soluble impurities without dissolving the crystals
 ! Each step has its own reason, so match them clearly.
+
+? What is the name of ~CH3COOCH2CH2CH3~?
+* Propyl ethanoate
+- Ethyl propanoate
+- Propyl methanoate
+- Ethyl butanoate
+! The ~CH3CO~ part comes from ethanoic acid, and the ~OCH2CH2CH3~ part comes from propan-1-ol.
+
+? What is the other product when ethanoic anhydride reacts with ethanol?
+* Ethanoic acid
+- Water
+- Hydrogen chloride
+- Ethanal
+! ~(CH3CO)2O + CH3CH2OH -> CH3COOCH2CH3 + CH3COOH~
+
+? What do you see when ethanoyl chloride is added to water?
+* A vigorous reaction with steamy white fumes
+- A slow reaction with a white precipitate
+- Two layers that don't mix
+- Bubbles of a gas that turns limewater cloudy
+! The fumes are HCl. The other product is ethanoic acid.
+
+? A vegetable oil is boiled with aqueous sodium hydroxide. What are the products?
+* Propane-1,2,3-triol and the sodium salts of fatty acids
+- Propane-1,2,3-triol and fatty acids
+- Methanol and methyl esters
+- Ethanol and sodium carbonate
+! The salts are soap. You get the free fatty acids if you then add a strong acid.
+
+? Which is a common use of esters?
+* Plasticisers, solvents, perfumes and flavourings
+- Fertilisers and explosives
+- Cationic surfactants in fabric softener
+- Bleaches and disinfectants
+! Many esters have pleasant smells, and they dissolve other organic compounds.
+
+#? [3] 4.60 g of ethanol (Mr = 46.0) reacts with excess ethanoic acid. 5.72 g of ethyl ethanoate (Mr = 88.0) is collected. Calculate the percentage yield.
+= 65.0 % ;; 5.72/(4.6/46*88)*100
+! 0.100 mol of ethanol could give 8.80 g. 5.72 ÷ 8.80 × 100 = 65.0%.
+
+#? [2] What volume of 2.00 mol dm⁻³ NaOH, in cm³, is needed to hydrolyse 0.0500 mol of a triester completely?
+= 75.0 cm³ ;; 0.05*3/2*1000
+! Each molecule has three ester groups, so NaOH = 0.150 mol. 0.150 ÷ 2.00 = 0.0750 dm³ = 75.0 cm³.
+
+@? [5] Outline the mechanism for the reaction of ethanoyl chloride with ethanol, and name it.
++ An arrow from a lone pair on the O of ethanol to the δ+ carbon of C=O
++ An arrow from the C=O bond to O
++ The intermediate, with ~O^-~ and a positive charge on the oxygen from ethanol
++ Arrows from the lone pair on ~O^-~ to re-form C=O, from C–Cl to Cl, and from O–H to ~O^+~
++ Nucleophilic addition–elimination
+! The products are ethyl ethanoate and HCl.
+
+@? [2] Aspirin is made in industry with ethanoic anhydride, not ethanoyl chloride. Give two reasons.
++ It is cheaper, or less corrosive and less easily hydrolysed
++ It doesn't make toxic, corrosive HCl fumes
+! The reaction is also slower, so it is easier to control.
+
+@? [4] Impure ethyl ethanoate has been distilled from a reaction mixture. Explain the reason for each of these steps: shaking with sodium carbonate solution, separating the layers, adding anhydrous calcium chloride, and distilling again.
++ Sodium carbonate removes acid
++ Separating the layers removes the aqueous layer and the soluble impurities
++ Calcium chloride removes water (it dries the ester)
++ Distilling again separates the ester from other organic substances with different boiling points
+! Release the pressure in the funnel during the first step, because ~CO2~ forms.
+
+@? [2] Compare the hydrolysis of an ester by hot dilute acid with hydrolysis by hot aqueous sodium hydroxide.
++ With acid the reaction is reversible, and it gives a carboxylic acid and an alcohol
++ With alkali the reaction goes to completion, and it gives a carboxylate salt and an alcohol
+! The acid is a catalyst. The alkali is used up.
+
+@? [2] Describe how the melting point of a solid product such as aspirin shows how pure it is.
++ A pure sample melts sharply at the data-book value
++ An impure sample melts at a lower temperature and over a range
+! Heat slowly near the melting point, so that the thermometer keeps up with the sample.

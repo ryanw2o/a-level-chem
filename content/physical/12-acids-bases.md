@@ -174,3 +174,86 @@ How do you calibrate a pH meter? :: Measure buffer solutions of known pH and adj
 + The concentrations of ~H^+~ and ~OH^-~ are equal
 + Kw is larger at 50 °C because the ionisation of water is endothermic
 ! "Neutral means pH 7" is true only at 25 °C.
+
+? Hydrochloric acid with a pH of 2.0 is diluted 100 times with water. What is the new pH?
+* 4.0
+- 0.02
+- 3.0
+- 200
+! [~H^+~] falls from 1 × 10⁻² to 1 × 10⁻⁴ mol dm⁻³. Each tenfold dilution of a strong acid adds 1 to the pH.
+
+? A pH curve starts at pH 11, has its steep section centred on about pH 5, and levels off at about pH 1. Which titration is it?
+* Ammonia in the flask, with hydrochloric acid added
+- Sodium hydroxide in the flask, with hydrochloric acid added
+- Ammonia in the flask, with ethanoic acid added
+- Sodium hydroxide in the flask, with ethanoic acid added
+! The low starting pH shows a weak base, and the low final pH shows a strong acid.
+
+? Which mixture is a buffer solution?
+* 50 cm³ of 0.1 mol dm⁻³ ~CH3COOH~ and 25 cm³ of 0.1 mol dm⁻³ NaOH
+- 50 cm³ of 0.1 mol dm⁻³ HCl and 25 cm³ of 0.1 mol dm⁻³ NaOH
+- 50 cm³ of 0.1 mol dm⁻³ ~CH3COOH~ and 50 cm³ of 0.1 mol dm⁻³ NaOH
+- 50 cm³ of 0.1 mol dm⁻³ HCl and 50 cm³ of 0.1 mol dm⁻³ NaCl
+! Half of the weak acid is neutralised, so the mixture holds both the weak acid and its salt.
+
+? Why isn't an indicator used for a titration of ethanoic acid with ammonia?
+* The pH changes only gradually, so there is no sharp colour change
+- Both solutions would bleach the indicator
+- The equivalence point is at pH 7
+- The two solutions don't react
+! There is no steep section on a weak acid–weak base curve.
+
+#? [1] A solution has a pH of 3.40. Calculate [~H^+~] in mol dm⁻³.
+= 3.98e-4 mol dm⁻³ ;; exp(-3.4*ln(10))
+! [~H^+~] = $10^{-3.40}$ = 3.98 × 10⁻⁴ mol dm⁻³.
+
+#? [2] Calculate the pH of 0.150 mol dm⁻³ NaOH at 25 °C. (Kw = 1.00 × 10⁻¹⁴ mol² dm⁻⁶)
+= 13.18 ;; -log(1e-14/0.15)
+! [~H^+~] = 1.00 × 10⁻¹⁴ ÷ 0.150 = 6.67 × 10⁻¹⁴, so pH = 13.18.
+
+#? [2] Kw = 9.55 × 10⁻¹⁴ mol² dm⁻⁶ at 60 °C. Calculate the pH of pure water at this temperature.
+= 6.51 ;; -log(sqrt(9.55e-14))
+! In pure water [~H^+~] = [~OH^-~], so [~H^+~] = √Kw = 3.09 × 10⁻⁷ and pH = 6.51.
+
+#? [3] A 0.100 mol dm⁻³ solution of a weak acid HX has a pH of 2.94. Calculate Ka in mol dm⁻³.
+= 1.32e-5 mol dm⁻³ ;; exp(-2*2.94*ln(10))/0.1
+! [~H^+~] = $10^{-2.94}$ = 1.148 × 10⁻³. Ka = [~H^+~]² ÷ [HX] = 1.318 × 10⁻⁶ ÷ 0.100 = 1.32 × 10⁻⁵.
+
+#? [4] 1.64 g of sodium ethanoate (Mr = 82.0) is dissolved in 100 cm³ of 0.150 mol dm⁻³ ethanoic acid. Calculate the pH. (Ka = 1.74 × 10⁻⁵, no change in volume)
+= 4.88 ;; -log(1.74e-5*0.015/0.02)
+! Salt = 0.0200 mol and acid = 0.0150 mol. [~H^+~] = 1.74 × 10⁻⁵ × 0.0150 ÷ 0.0200 = 1.305 × 10⁻⁵, so pH = 4.88.
+
+#? [4] A buffer contains 0.0400 mol of ethanoic acid and 0.0300 mol of ethanoate ions. 0.00500 mol of hydrochloric acid is added. Calculate the new pH. (Ka = 1.74 × 10⁻⁵)
+= 4.50 ;; -log(1.74e-5*0.045/0.025)
+! ~H^+~ turns ethanoate into ethanoic acid, so acid = 0.0450 mol and ethanoate = 0.0250 mol. [~H^+~] = 1.74 × 10⁻⁵ × 0.0450 ÷ 0.0250 = 3.13 × 10⁻⁵, so pH = 4.50.
+
+#? [5] 20.0 cm³ of 0.100 mol dm⁻³ HCl is mixed with 30.0 cm³ of 0.120 mol dm⁻³ NaOH at 25 °C. Calculate the pH.
+= 12.51 ;; -log(1e-14/((3.6e-3-2e-3)/0.05))
+! ~OH^-~ left = 3.60 × 10⁻³ − 2.00 × 10⁻³ = 1.60 × 10⁻³ mol in 50.0 cm³ = 0.0320 mol dm⁻³. [~H^+~] = 3.125 × 10⁻¹³, so pH = 12.51.
+
+#? [5] 25.0 cm³ of 0.0500 mol dm⁻³ sulfuric acid is mixed with 25.0 cm³ of 0.0800 mol dm⁻³ NaOH. Assume the acid is fully ionised. Calculate the pH.
+= 2.00 ;; -log((2*0.05*0.025-0.08*0.025)/0.05)
+! ~H^+~ = 2 × 1.25 × 10⁻³ = 2.50 × 10⁻³ mol and ~OH^-~ = 2.00 × 10⁻³ mol. 5.0 × 10⁻⁴ mol of ~H^+~ is left in 50.0 cm³ = 0.0100 mol dm⁻³, so pH = 2.00.
+
+#? [2] Propanoic acid has Ka = 1.35 × 10⁻⁵ mol dm⁻³. Exactly half of it is neutralised by sodium hydroxide. Calculate the pH.
+= 4.87 ;; -log(1.35e-5)
+! At half-neutralisation [HA] = [~A^-~], so [~H^+~] = Ka and pH = pKa = 4.87.
+
+@? [2] State the two assumptions made when you calculate the pH of a weak acid with [~H^+~] = √(Ka[HA]).
++ All the ~H^+~ comes from the acid, so [~H^+~] = [~A^-~]
++ Very little of the acid ionises, so [HA] at equilibrium is the same as at the start
+! Neither assumption holds in a buffer, because the salt adds extra ~A^-~.
+
+@? [5] Describe how to obtain a pH curve for adding sodium hydroxide solution to 25.0 cm³ of ethanoic acid.
++ Calibrate the pH meter with buffer solutions of known pH
++ Measure 25.0 cm³ of the acid into a beaker with a pipette, and record its pH
++ Add the alkali from a burette in small measured amounts, stirring each time
++ Record the pH after each addition, using smaller amounts (such as 0.1 cm³) near the end point
++ Continue until the alkali is in excess, then plot pH against volume added
+! Rinse the pH probe with distilled water before you use it.
+
+@? [3] Explain how a buffer of ethanoic acid and sodium ethanoate resists a change in pH when a small amount of sodium hydroxide is added.
++ ~OH^-~ reacts with ~H^+~ (or with ~CH3COOH~) to form water
++ The equilibrium ~CH3COOH <=> CH3COO^- + H^+~ shifts to the right to replace the ~H^+~
++ There is a large reserve of ~CH3COOH~, so [~H^+~] stays almost constant
+! Use the equation in your answer.

@@ -166,3 +166,78 @@ Three factors that affect ionisation energy :: Nuclear charge, distance from the
 + Electrons are added to the same shell, so shielding is similar
 + The outer electrons are attracted more strongly to the nucleus, or the atomic radius decreases
 ! All three factors should appear in your answer.
+
+? Which two species have the same electron configuration?
+* ~S^2-~ and ~Ca^2+~
+- ~Na^+~ and ~Cl^-~
+- ~Mg^2+~ and ~Ar~
+- ~K^+~ and ~Ne~
+! Both have 18 electrons: 16 + 2 for ~S^2-~ and 20 − 2 for ~Ca^2+~.
+
+? How many neutrons are there in a ~^{81}Br^-~ ion?
+* 46
+- 35
+- 36
+- 45
+! Neutrons = 81 − 35 = 46. The charge changes only the number of electrons.
+
+? What is the electron configuration of a chromium atom?
+* ~[Ar] 3d^5 4s^1~
+- ~[Ar] 3d^4 4s^2~
+- ~[Ar] 3d^6~
+- ~[Ar] 3d^5 4s^2~
+! Chromium and copper are the two exceptions. Each has only one 4s electron.
+
+? The first five ionisation energies of an element are 590, 1145, 4912, 6491 and 8153 kJ mol⁻¹. Which group is it in?
+* Group 2
+- Group 1
+- Group 3
+- Group 5
+! The big jump comes after the second electron. The third electron comes from a shell closer to the nucleus.
+
+? Two 1+ ions are given the same kinetic energy in a TOF mass spectrometer. Which one reaches the detector first?
+* The one with the smaller mass, because it moves faster
+- The one with the larger mass, because it has more momentum
+- The one with the larger mass, because it is attracted more strongly
+- Neither, because they have the same kinetic energy
+! KE = ½*mv*², so for the same kinetic energy a smaller *m* gives a larger *v*.
+
+#? [2] A sample of magnesium is 79.0% ~^{24}Mg~, 10.0% ~^{25}Mg~ and 11.0% ~^{26}Mg~. Calculate its relative atomic mass to 1 decimal place.
+= 24.3 ;; (24*79+25*10+26*11)/100
+! (24 × 79.0 + 25 × 10.0 + 26 × 11.0) ÷ 100 = 24.32, which is 24.3.
+
+#? [2] Boron has a relative atomic mass of 10.8 and contains only ~^{10}B~ and ~^{11}B~. Calculate the percentage of ~^{11}B~.
+= 80 % ;; (10.8-10)*100
+! Let the percentage be *x*. 11*x* + 10(100 − *x*) = 1080, so *x* = 80%.
+
+#? [4] In a TOF mass spectrometer, a ~^{79}Br^+~ ion travels 0.950 m in 1.40 × 10⁻⁵ s. Calculate its kinetic energy in J. (*L* = 6.022 × 10²³ mol⁻¹)
+= 3.02e-16 J ;; 0.5*(79/1000/6.022e23)*(0.95/1.4e-5)*(0.95/1.4e-5)
+! *m* = 79 ÷ 1000 ÷ 6.022 × 10²³ = 1.312 × 10⁻²⁵ kg. *v* = 0.950 ÷ 1.40 × 10⁻⁵ = 6.786 × 10⁴ m s⁻¹. KE = ½*mv*² = 3.02 × 10⁻¹⁶ J.
+
+#? [3] A ~^{63}Cu^+~ ion takes 1.50 × 10⁻⁵ s to travel along a flight tube. How long does a ~^{65}Cu^+~ ion with the same kinetic energy take, in seconds?
+= 1.52e-5 s ;; 1.5e-5*sqrt(65/63)
+! For the same KE and distance, *t* is proportional to √*m*. *t* = 1.50 × 10⁻⁵ × √(65 ÷ 63) = 1.52 × 10⁻⁵ s.
+
+@? [3] Explain why the first ionisation energy of aluminium is lower than that of magnesium.
++ The outer electron of aluminium is in a 3p orbital
++ The 3p sub-level is higher in energy than 3s
++ So less energy is needed to remove the electron
+! The answer is about sub-levels here, not about nuclear charge.
+
+@? [2] Explain why the second ionisation energy of sodium is much larger than its first.
++ The second electron is removed from a shell closer to the nucleus (2p, not 3s)
++ It is less shielded, so it is attracted more strongly to the nucleus
+! Being removed from a positive ion also raises it a little, but the change of shell is the main reason.
+
+@? [4] Describe how a sample is ionised by electron impact and by electrospray. Include an equation for each, using X for the sample.
++ Electron impact: high-energy electrons from an electron gun knock an electron off each particle
++ ~X(g) + e^- -> X^+(g) + 2e^-~, or ~X(g) -> X^+(g) + e^-~
++ Electrospray: the sample is dissolved in a volatile solvent and forced through a fine needle at high voltage, so each particle gains a proton
++ ~X(g) + H^+ -> XH^+(g)~
+! Electrospray suits large molecules, because they rarely break up.
+
+@? [3] Explain how ions are detected in a TOF mass spectrometer, and how their abundance is measured.
++ Positive ions hit a negatively charged plate
++ They gain electrons from the plate, which makes a current flow
++ The size of the current is proportional to the abundance of the ion
+! Say that ions *gain* electrons at the detector.

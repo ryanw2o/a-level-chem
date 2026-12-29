@@ -121,3 +121,36 @@ Three advantages of instrumental methods :: Accurate, sensitive, rapid
 + It can measure concentration
 + It is more sensitive, or works with smaller samples
 ! "More accurate" on its own is usually accepted, but a specific reason is safer.
+
+? What colour is the flame of a copper compound?
+* Green
+- Lilac
+- Crimson
+- Orange-red
+! Lilac is potassium, crimson is lithium and orange-red is calcium.
+
+? Dilute acid is added to a solid. It fizzes, and the gas turns limewater cloudy. Which ion is present?
+* ~CO3^2-~
+- ~SO4^2-~
+- ~Cl^-~
+- ~NO3^-~
+! The gas is carbon dioxide.
+
+? What do you see when silver nitrate and nitric acid are added to potassium iodide solution?
+* A yellow precipitate
+- A white precipitate
+- A cream precipitate
+- A brown solution
+! Chloride gives white, bromide gives cream and iodide gives yellow.
+
+@? [4] A student has a blue solid. They think it is copper(II) sulfate. Describe two tests on a solution of the solid, with results, to show that it is.
++ Add sodium hydroxide solution
++ A blue precipitate shows ~Cu^2+~ ions
++ Add dilute hydrochloric acid and then barium chloride solution
++ A white precipitate shows ~SO4^2-~ ions
+! One test is needed for each ion. A flame test would also work for copper.
+
+@? [2] Explain why a flame test may give a misleading result for a mixture of sodium and potassium compounds.
++ Sodium gives a strong yellow flame
++ It hides (masks) the lilac flame of potassium
+! Flame emission spectroscopy solves this, because each ion has its own set of lines.

@@ -96,3 +96,60 @@ Hazard of using KCN :: It is toxic, and acid releases toxic HCN gas
 + Correct intermediate with ~O^-~
 + Curly arrow from the lone pair on ~O^-~ to ~H^+~ (or to H of water)
 ! The mechanism is nucleophilic addition.
+
+? What do you see when Fehling's solution is warmed with propanal?
+* The blue solution gives a brick-red precipitate
+- The blue solution turns green
+- A silver mirror forms
+- There is no change
+! ~Cu^2+~ is reduced to ~Cu2O~. Ketones give no change.
+
+? How many aldehydes and ketones have the molecular formula ~C4H8O~?
+* 3
+- 1
+- 2
+- 4
+! Butanal, 2-methylpropanal and butanone.
+
+? What is the name of the product when propanal reacts with KCN followed by dilute acid?
+* 2-hydroxybutanenitrile
+- 2-hydroxypropanenitrile
+- 1-hydroxypropanenitrile
+- 3-hydroxybutanenitrile
+! The nitrile carbon is carbon 1, so the chain now has four carbons.
+
+? What is the nucleophile when ~NaBH4~ reduces an aldehyde?
+* ~H^-~
+- ~H^+~
+- ~Na^+~
+- ~H2~
+! ~NaBH4~ is a source of hydride ions. ~H^+~ from water is added in the second step.
+
+@? [5] Outline the mechanism for the reaction of ethanal with KCN followed by dilute acid, and name it.
++ An arrow from the lone pair on C in ~CN^-~ to the C of the C=O group
++ An arrow from the C=O bond to O
++ The intermediate ~CH3CH(O^-)CN~
++ An arrow from the lone pair on ~O^-~ to ~H^+~
++ Nucleophilic addition
+! The arrow must start at the lone pair on carbon, not at N.
+
+@? [2] Write equations, using [O] and [H], for the oxidation of butanal and for the reduction of butanone.
++ ~CH3CH2CH2CHO + [O] -> CH3CH2CH2COOH~
++ ~CH3COCH2CH3 + 2[H] -> CH3CH(OH)CH2CH3~
+! Reducing a C=O group always needs 2[H].
+
+@? [2] Potassium cyanide and dilute acid are used to make hydroxynitriles, not hydrogen cyanide gas. Give two reasons.
++ HCN is a toxic gas that is hard to handle safely
++ KCN gives a higher concentration of ~CN^-~ ions, because HCN is a weak acid and hardly ionises
+! KCN is also very toxic, so it still needs gloves and a fume cupboard.
+
+@? [2] Explain why a nucleophile attacks the carbon atom of a carbonyl group.
++ Oxygen is more electronegative than carbon, so the C=O bond is polar
++ The carbon is δ+, so it attracts the lone pair of the nucleophile
+! The C=C bond in an alkene isn't polar, and that is why it reacts with electrophiles.
+
+@? [3] Butanone is reduced by ~NaBH4~ and the product has no effect on plane-polarised light. Explain why.
++ The product, butan-2-ol, has a chiral carbon
++ The C=O group is planar, so ~H^-~ attacks equally from both sides
++ A racemic mixture forms
+! Don't write that butan-2-ol isn't chiral.

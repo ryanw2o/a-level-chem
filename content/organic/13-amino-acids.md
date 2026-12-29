@@ -106,3 +106,65 @@ Why does only one enantiomer fit an active site? :: The active site is stereospe
 + G–C pairs have three hydrogen bonds and A–T pairs have two
 + So more energy is needed to separate the strands
 ! This is application: use the numbers of hydrogen bonds.
+
+? Which is the zwitterion of glycine?
+* ~H3N^+CH2COO^-~
+- ~H2NCH2COOH~
+- ~H2NCH2COO^-~
+- ~H3N^+CH2COOH~
+! It has both charges, so it has no overall charge. It is the main form in the solid.
+
+? How many different tripeptides can be made from one molecule each of glycine, alanine and serine?
+* 6
+- 3
+- 9
+- 27
+! There are 3 × 2 × 1 = 6 orders. The two ends of a peptide are different, so the order matters.
+
+? Which bonds hold an α-helix in shape?
+* Hydrogen bonds between C=O and N–H groups
+- Disulfide bonds between cysteine side chains
+- Ionic bonds between side chains
+- Peptide links between the turns
+! This is the secondary structure. Disulfide and ionic bonds are part of the tertiary structure.
+
+? What are the three parts of a nucleotide in DNA?
+* A phosphate, 2-deoxyribose and a base
+- A phosphate, glucose and an amino acid
+- A sulfate, 2-deoxyribose and a base
+- An amino acid, a sugar and a base
+! The chain has phosphate and sugar groups joined alternately.
+
+? How is a peptide broken down into its amino acids in the laboratory?
+* Heat with 6 mol dm⁻³ hydrochloric acid
+- Add cold dilute ethanoic acid
+- Warm with Tollens' reagent
+- Shake with bromine water
+! Water adds across each peptide link. It is a hydrolysis reaction.
+
+#? [1] 30% of the bases in a sample of double-stranded DNA are adenine. What percentage are guanine?
+= 20 % ;; (100-2*30)/2
+! Adenine pairs with thymine, so 60% are A or T. The other 40% is shared equally between G and C.
+
+@? [2] Glycine is a solid that melts at over 200 °C, but propanoic acid, with a similar Mr, is a liquid. Explain why.
++ Glycine exists as zwitterions, with ionic attraction between them
++ This is much stronger than the hydrogen bonds between propanoic acid molecules
+! You need to compare the forces in both substances.
+
+@? [4] Explain how cisplatin stops cancer cells from dividing, and why it can have side effects.
++ The chloride ligands are replaced
++ Platinum forms bonds to nitrogen atoms on two guanine bases in DNA
++ This changes the shape of the DNA, so it can't be copied (replicated)
++ It can also bond to DNA in healthy cells that divide quickly, such as hair cells
+! Say which atom and which base it bonds to.
+
+@? [3] Describe the primary, secondary and tertiary structure of a protein.
++ Primary: the sequence of amino acids, joined by peptide links
++ Secondary: an α-helix or β-pleated sheet, held by hydrogen bonds
++ Tertiary: the overall folded 3D shape, held by attractions between side chains such as disulfide bonds, ionic bonds and hydrogen bonds
+! Give the bonds as well as the shape for each level.
+
+@? [2] Explain how a drug can stop an enzyme from working.
++ The drug has a shape similar to the substrate, so it fits (binds to) the active site
++ It blocks the active site, so the substrate can't bind
+! Computers are used to design molecules that fit.

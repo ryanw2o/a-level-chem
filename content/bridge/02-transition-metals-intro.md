@@ -90,3 +90,29 @@ Colour of copper(II) sulfate solution :: Blue
 + Iron and its compounds can act as catalysts, but sodium does not typically do so
 + Iron reacts much less vigorously with water, oxygen or halogens
 ! Melting point, density and hardness are physical properties, so they would not score here.
+
+? Which is the best description of a typical transition metal?
+* Hard, dense, with a high melting point and coloured compounds
+- Soft, less dense than water, with white compounds
+- Brittle, with a low melting point and coloured vapours
+- Hard, with a low density and only white compounds
+! The other descriptions fit Group 1 metals or non-metals.
+
+? Which metal is used as the catalyst in the Haber process?
+* Iron
+- Nickel
+- Platinum
+- Vanadium
+! Nickel is used to add hydrogen to alkenes.
+
+? What is the charge on the copper ion in ~Cu2O~?
+* 1+
+- 2+
+- 4+
+- 2−
+! Oxygen is 2−, so two copper ions share a charge of 2+. The compound is copper(I) oxide.
+
+@? [2] Why does the name iron(III) chloride need a Roman numeral, when sodium chloride doesn't?
++ Iron can form ions with different charges, such as ~Fe^2+~ and ~Fe^3+~
++ Sodium forms only ~Na^+~
+! The numeral gives the charge on the metal ion, not the number of chlorides (although here it is the same).

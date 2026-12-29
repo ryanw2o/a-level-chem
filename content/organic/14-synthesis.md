@@ -108,3 +108,57 @@ Alkene to ketone in two steps :: Hydrate to a secondary alcohol with steam and ~
 + Ethanoic acid reacts with the rest of the ethanol to form ethyl ethanoate
 + Concentrated ~H2SO4~ catalyst, heat
 ! Splitting a product and using it in two places is a common twist.
+
+? Which route turns bromoethane into propanoic acid?
+* KCN, then heat with dilute acid
+- NaOH(aq), then acidified ~K2Cr2O7~
+- Excess ~NH3~, then dilute acid
+- KCN, then hydrogen with nickel
+! Three carbons are needed, so use KCN. Hydrolysis of propanenitrile gives the acid.
+
+? Which reagent turns phenylethanone into 1-phenylethanol?
+* ~NaBH4~ in aqueous solution
+- Acidified ~K2Cr2O7~
+- Tin and concentrated HCl
+- Concentrated ~H2SO4~
+! A ketone is reduced to a secondary alcohol.
+
+? Why do chemists try to design routes with few steps?
+* Some product is lost at every step, so the overall yield is higher
+- Each step uses a different catalyst
+- Short routes don't need solvents
+- Reactions are faster in short routes
+! Fewer steps also mean less waste, less energy and less time.
+
+#? [3] A two-step synthesis starts with 0.100 mol of a compound. The yields are 80.0% and 65.0%, and all the ratios are 1 : 1. Calculate the mass, in g, of product with Mr = 88.0.
+= 4.58 g ;; 0.1*0.8*0.65*88
+! 0.100 × 0.800 × 0.650 = 0.0520 mol. × 88.0 = 4.58 g.
+
+@? [6] Devise a three-step synthesis of *N*-phenylethanamide, ~C6H5NHCOCH3~, from benzene. Give the reagents for each step and the organic product of the first two steps.
++ Step 1: concentrated nitric acid and concentrated sulfuric acid (about 50 °C)
++ Product: nitrobenzene
++ Step 2: tin and concentrated hydrochloric acid
++ Then sodium hydroxide
++ Product: phenylamine
++ Step 3: ethanoyl chloride (or ethanoic anhydride)
+! Work backwards. An amide comes from an amine and an acyl chloride.
+
+@? [4] Describe a two-step synthesis of 2-hydroxypropanoic acid from ethanal. Give the reagents and name the intermediate.
++ Step 1: potassium cyanide
++ followed by dilute acid
++ Intermediate: 2-hydroxypropanenitrile
++ Step 2: heat with dilute hydrochloric acid
+! The nitrile group is hydrolysed to –COOH, and ~NH4^+~ also forms.
+
+@? [4] Describe a two-step synthesis of propan-2-amine, ~CH3CH(NH2)CH3~, from propene. Give reagents, and the name and type of mechanism for each step.
++ Step 1: hydrogen bromide
++ Electrophilic addition
++ Step 2: excess ammonia (in ethanol)
++ Nucleophilic substitution
+! 2-bromopropane is the major product of the first step, because it forms through the more stable secondary carbocation.
+
+@? [3] Give three ways in which a chemist can make an industrial synthesis less harmful to the environment.
++ Choose reactions with a high atom economy, so that there is less waste
++ Avoid solvents, or use safer ones
++ Use starting materials that are less hazardous or renewable, or use a catalyst so that less energy is needed
+! Give reasons, not just a list.

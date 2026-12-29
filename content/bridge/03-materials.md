@@ -98,3 +98,34 @@ Why is HD poly(ethene) denser than LD? :: Its chains have few branches, so they 
 + Put one nail in a sealed tube with the drying agent, so there is air but no water
 + Only the nail with both air and water rusts
 ! Boiling the water drives out dissolved oxygen, and the oil stops more from dissolving.
+
+? Which mixture of materials is a composite?
+* Glass fibres held in a polymer
+- Copper mixed with zinc
+- Sodium chloride dissolved in water
+- Pure poly(ethene)
+! A composite has a reinforcement held in a matrix. Copper and zinc make an alloy, brass.
+
+? Why is an alloy harder than the pure metal?
+* Atoms of different sizes disturb the layers, so they can't slide easily
+- The atoms are joined by covalent bonds
+- The atoms are closer together, with no gaps
+- The alloy has more delocalised electrons
+! The regular layers in a pure metal slide over each other.
+
+? What is the approximate size range of nanoparticles?
+* 1 to 100 nm
+- 0.01 to 0.1 nm
+- 100 to 2500 nm
+- 1 to 100 µm
+! Particles from 100 to 2500 nm are fine particles. A single atom is about 0.1 nm across.
+
+@? [2] Explain why a smaller mass of a nanoparticle catalyst is needed than of a normal powder.
++ Nanoparticles have a very high surface area to volume ratio
++ So more particles are at the surface, where the reaction happens
+! This also explains why their properties can differ from those of the bulk material.
+
+@? [2] Give two ways to stop an iron gate from rusting, and explain how one of them works.
++ Any two of: paint, oil or grease, plastic coating, electroplating, galvanising with zinc
++ A coating keeps out air and water, or zinc corrodes in place of the iron because it is more reactive
+! Rusting needs both oxygen and water.
