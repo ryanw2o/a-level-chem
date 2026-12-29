@@ -7,7 +7,7 @@
 
   /* ---- storage ---- */
   // S.m holds the time each item last changed and S.r the time of the last reset, so that two devices can be merged item by item.
-  const KEY = 'titre-v1', PARTS = ['read', 'cards', 'qs'], blank = () => ({ read: {}, cards: {}, qs: {}, tests: [], m: {}, r: 0 });
+  const KEY = 'titre-v1', PARTS = ['read', 'cards', 'qs', 'know'], blank = () => ({ read: {}, cards: {}, qs: {}, know: {}, tests: [], m: {}, r: 0 });
   let S; try { S = { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { S = blank(); }
   const write = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private mode: progress lasts for this page only */ } };
   const flat = o => { const f = {}; for (const p of PARTS) for (const id in o[p]) f[p + ':' + id] = JSON.stringify(o[p][id]); return f; };
@@ -154,6 +154,20 @@
   const fmt = s => { const m = String(s).match(/^(-?[\d.]+)e(-?\d+)$/i); return m ? `${m[1].replace('-', '−')} × 10<sup>${m[2].replace('-', '−')}</sup>` : String(s).replace('-', '−'); };
 
   window.App = { $, $$, el, shuffle, root, topic, progress, paint, due, deck, quiz, parseNum, near, fmt, plural, qIndex, cIndex, get S() { return S; }, save, merge, canon, blank, reset() { S = { ...blank(), r: Date.now() }; snap = {}; save(); }, load(o) { S = { ...blank(), ...o, m: S.m, r: S.r }; S.tests = S.tests.filter(t => t.d > S.r); save(); } };
+
+  /* ---- background ideas in the simple explanations ---- */
+  // An idea marked as known (S.know) is hidden in every panel on the site, behind a button that shows it again.
+  const lists = $$('.ids').map(box => {
+    const rows = $$('.id', box), name = r => $('summary', r).textContent, more = el('button', { class: 'id-m', onclick: () => { more.on = !more.on; ideas(); } });
+    rows.forEach(r => r.append(r.b = el('button', { class: 'id-b', onclick: () => { const k = r.dataset.k; if (S.know[k]) delete S.know[k]; else { S.know[k] = 1; $('details', r).open = false; } save(); ideas(); if (r.hidden) (rows.find(x => !x.hidden)?.b || more).focus(); } })));
+    box.append(more); return { box, rows, more, name };
+  });
+  const ideas = () => lists.forEach(({ box, rows, more, name }) => {
+    const n = rows.filter(r => S.know[r.dataset.k]).length; if (!n) more.on = false;
+    rows.forEach(r => { const k = !!S.know[r.dataset.k]; r.hidden = k && !more.on; r.classList.toggle('kn', k); r.b.textContent = k ? 'Keep showing' : 'I know this'; r.b.setAttribute('aria-label', `${r.b.textContent}: ${name(r)}`); });
+    $('h3', box).hidden = n === rows.length && !more.on; more.hidden = !n; more.textContent = more.on ? 'Hide what I know' : `Show ${plural(n, 'idea')} you know`;
+  });
+  ideas(); addEventListener('syncchange', ideas);
 
   /* ---- topic page ---- */
   const art = $('[data-topic]');

@@ -17,6 +17,8 @@ Every `##` heading in a lesson, and every lab, has a button that opens a plain-l
 - `bridge.txt`, `physical.txt`, `inorganic.txt`, `organic.txt` and `labs.txt` hold the explanations. `@@ topic-id` starts a topic, `## Heading` must match the lesson's heading, and the last line, `< mole, ratio`, lists the ideas to show underneath.
 - `ideas.txt` explains each idea once: `key | name shown | explanation | topic#section`.
 
+Ideas show by name only and open when tapped. Pressing **I know this** hides an idea everywhere on the site. That choice is saved with the rest of the person's progress (`S.know`), so it follows their sync code.
+
 The build stops if a heading has no explanation, or if one uses an idea that isn't in the list.
 
 The site's name and tagline are in `site.config.mjs`.
