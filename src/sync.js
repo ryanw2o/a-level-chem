@@ -5,6 +5,7 @@
   let code = null, dirty = false, seen = null, timer, timerSet = false, running = null, status = '', last = 0;
   try { code = localStorage.getItem(KEY); } catch { /* storage is blocked */ }
   const tell = s => { status = s; dispatchEvent(new Event('syncstatus')); };
+  const tidy = t => t.toUpperCase().replace(/[^0-9A-Z]/g, '');
   const say = m => Object.assign(new Error(m), { plain: true });
 
   async function read(c) {
@@ -49,14 +50,23 @@
 
   App.sync = {
     get code() { return code; }, get status() { return status; },
-    start: net(async () => {
-      let c = ''; while (c.length < 16) for (const b of crypto.getRandomValues(new Uint8Array(24))) if (b < 240 && c.length < 16) c += AB[b % 30];
+    // With no argument it makes a random code. Otherwise it uses the one the person chose, unless it's taken.
+    start: net(async typed => {
+      let c = '';
+      if (typed == null) while (c.length < 16) { for (const b of crypto.getRandomValues(new Uint8Array(24))) if (b < 240 && c.length < 16) c += AB[b % 30]; }
+      else {
+        c = tidy(typed);
+        if (c.length < 8) throw say('Use at least 8 letters or numbers.');
+        if (c.length > 40) throw say('That’s too long. Use 40 letters or numbers at most.');
+        if (new Set(c).size < 4 || /^(0?123456789?0?|ABCDEFGH.*|PASSWORD\d*|CHEMISTRY\d*|QWERTY.*)$/.test(c)) throw say('That one is too easy to guess. Try a few unrelated words.');
+        if (await read(c)) throw say('That code can’t be used. Choose a different one.');
+      }
       await pass(c); remember(c);
     }),
     join: net(async typed => {
-      const c = typed.toUpperCase().replace(/[^0-9A-Z]/g, '');
-      if (c.length !== 16 || [...c].some(x => !AB.includes(x))) throw say('That code isn’t complete. It has 16 letters and numbers, and never uses 0, 1, I, L, O or U.');
-      const doc = await read(c); if (!doc) throw say('No progress is saved under that code. Check it for a typing mistake.');
+      const c = tidy(typed);
+      if (c.length < 8) throw say('That code isn’t complete. Codes have at least 8 letters or numbers.');
+      const doc = c.length > 40 ? null : await read(c); if (!doc) throw say('No progress is saved under that code. Check it for a typing mistake.');
       await pass(c, doc); remember(c);
     }),
     stop() { remember(null); clearTimeout(timer); timerSet = false; dirty = false; },

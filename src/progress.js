@@ -2,7 +2,7 @@
   const { $, el, progress } = App, host = $('#pg'), sy = App.sync, box = $('#sync');
 
   /* ---- sync code ---- */
-  const nice = c => c.match(/.{4}/g).join('-');
+  const nice = c => c.length === 16 && /\d/.test(c) ? c.match(/.{4}/g).join('-') : c;
   const drawSync = (msg, typed = '') => {
     box.textContent = ''; const say = el('p', { role: 'status' }, msg || '');
     if (sy.code) {
@@ -12,11 +12,12 @@
         el('div', { class: 'acts' }, copy('Copy the code', () => nice(sy.code)), copy('Copy a link for my other device', () => location.origin + location.pathname + '#code=' + sy.code), el('button', { class: 'btn quiet', onclick: () => { sy.stop(); drawSync('This device has stopped syncing. Your progress is still saved here.'); } }, 'Stop syncing this device')));
       return;
     }
-    const inp = el('input', { type: 'text', id: 'sync-i', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', placeholder: 'XXXX-XXXX-XXXX-XXXX', value: typed });
+    const field = (id, value) => el('input', { type: 'text', id, autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', value });
+    const own = field('sync-n', ''), inp = field('sync-i', typed);
     const busy = on => { box.querySelectorAll('button').forEach(b => b.disabled = on); if (on) say.textContent = 'Connecting…'; };
     const go = async f => { busy(true); try { await f(); drawSync(); draw(); } catch (e) { busy(false); say.textContent = e.message; } };
     box.append(el('h2', {}, 'Use your progress on another device'), el('p', {}, 'Create a private code here, then enter it on your other device. Your progress stays the same on both. You don’t need to give a name or an email address.'),
-      el('div', { class: 'acts' }, el('button', { class: 'btn', onclick: () => go(sy.start) }, 'Create a sync code')),
+      el('form', { onsubmit: e => { e.preventDefault(); go(() => sy.start(own.value)); } }, el('label', { class: 'fl', for: 'sync-n' }, 'Choose a new code'), el('div', { class: 'join' }, own, el('button', { class: 'btn' }, 'Create')), el('small', {}, 'Use at least 8 letters or numbers. Capitals and spaces don’t matter. Pick something nobody would guess, so not just your name. A few unrelated words work well. ', el('button', { type: 'button', class: 'lk', onclick: () => go(() => sy.start()) }, 'Make a random code for me'))),
       el('form', { onsubmit: e => { e.preventDefault(); go(() => sy.join(inp.value)); } }, el('label', { class: 'fl', for: 'sync-i' }, 'Or enter a code you already have'), el('div', { class: 'join' }, inp, el('button', { class: 'btn quiet' }, 'Connect')), el('small', {}, 'Progress on this device will be added to the progress saved under the code.')), say);
   };
   const draw = msg => {
