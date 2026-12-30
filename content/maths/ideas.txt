@@ -1,0 +1,67 @@
+# key | Name shown | Plain explanation | topic#section to link to
+expand | Expanding brackets | Multiply everything inside the bracket by what's outside. For two brackets, multiply each term in one by each term in the other, so $(x+2)(x+3) = x^2+5x+6$. | gcse-algebra#expanding-brackets
+factorise | Factorising | The reverse of expanding. You put the brackets back, so $x^2+5x+6$ becomes $(x+2)(x+3)$. | gcse-algebra#factorising
+fraction | Algebraic fractions | They follow the same rules as number fractions. You need a common denominator to add them, and you can only cancel something that multiplies the whole top and the whole bottom. | gcse-algebra#algebraic-fractions
+index | Index laws | Multiplying adds the powers, dividing subtracts them, and a power of a power multiplies them. $x^{-n}$ means 1 over $x^n$, and $x^{1/2}$ means square root. | gcse-number#powers-and-roots
+surd | Surds | Roots that don't work out exactly, such as $\sqrt2$. Leaving them as roots keeps the answer exact. | indices-surds#surds
+rearrange | Rearranging | Do the same thing to both sides until the letter you want is on its own. | gcse-algebra#rearranging-formulae
+solve | Solving an equation | Finding the value of the letter that makes both sides equal. You can check it by putting it back in. | gcse-equations#linear-equations
+quad | Solving a quadratic | Get 0 on one side, then factorise, use the formula or complete the square. There can be 0, 1 or 2 answers. | gcse-equations#quadratic-equations
+simul | Simultaneous equations | Two equations that are true at the same time. The answer is where their graphs cross. | gcse-equations#simultaneous-equations
+ineq | Inequality signs | $<$ means less than, and $\le$ means less than or equal to. The sign flips if you multiply or divide both sides by a negative number. | gcse-equations#inequalities
+csq | Completing the square | Writing a quadratic as $(x+p)^2+q$. It shows you the turning point straight away. | quadratics#completing-the-square
+disc | Discriminant | The $b^2-4ac$ under the root in the quadratic formula. Positive means two roots, zero means one and negative means none. | quadratics#the-discriminant
+gradient | Gradient | How steep a line is: how far up it goes for each 1 across. A negative gradient slopes down. | gcse-graphs#straight-line-graphs
+line | Equation of a line | $y = mx+c$, where $m$ is the gradient and $c$ is where the line crosses the y-axis. | gcse-graphs#straight-line-graphs
+graph | Reading a graph | Every point on the graph is a pair of values that fits the equation. It crosses the x-axis where $y=0$. | gcse-graphs#shapes-of-graphs
+function | Function notation | $f(x)$ is a rule. $f(3)$ means "put 3 into the rule". | gcse-graphs#functions
+inverse | Inverse function | The rule that undoes another rule. If $f$ takes 3 to 10, then $f^{-1}$ takes 10 back to 3. | functions-modulus#inverse-functions
+percent | Percentage multipliers | An increase of 5% is × 1.05 and a decrease of 5% is × 0.95. Repeating it 4 times is × $1.05^4$. | gcse-ratio#percentages
+proportion | Proportion | If $y$ is proportional to $x$, then $y = kx$ for some fixed number $k$. | gcse-ratio#direct-and-inverse-proportion
+sf | Significant figures | Start counting at the first digit that isn't 0. Keep more digits in your working than in your final answer. | gcse-number#standard-form-and-rounding
+pythag | Pythagoras | In a right-angled triangle, $a^2+b^2=c^2$, where $c$ is the longest side. | gcse-geometry#pythagoras-and-circles
+soh | SOH CAH TOA | sin = opposite ÷ hypotenuse, cos = adjacent ÷ hypotenuse, tan = opposite ÷ adjacent. | gcse-trig#right-angled-triangles
+exact | Exact trig values | Values such as $\sin30^\circ=\frac12$ and $\cos30^\circ=\frac{\sqrt3}{2}$ that you're expected to know. | gcse-trig#exact-values
+radian | Radians | Another way to measure angles. $\pi$ radians is 180°. | radians#what-a-radian-is
+siden | Trig identity | A statement that's true for every angle, such as $\sin^2\theta+\cos^2\theta=1$. You can swap one side for the other whenever you like. | trig-equations#two-identities
+polyn | Polynomial | A sum of powers of $x$ with whole-number powers, such as $x^3-2x+5$. | polynomials#dividing-polynomials
+factor | Factor theorem | If putting $x=2$ in gives 0, then $(x-2)$ is a factor. | polynomials#the-factor-theorem
+asym | Asymptote | A line that a graph gets closer and closer to but never reaches. | graphs-transformations#shapes-to-know
+modulus | Modulus | $\lvert x\rvert$ means the size of $x$ without its sign, so $\lvert -3\rvert=3$. | functions-modulus#modulus-graphs
+log | Logarithm | The power you need. $\log_2 8=3$ because $2^3=8$. | exponentials-logs#what-a-logarithm-is
+e | The number e | About 2.718. It's special because the graph of $e^x$ has a gradient equal to its own height. | exponentials-logs#the-number-e
+ln | Natural log, ln | A log with base $e$. It undoes $e^x$, so $\ln(e^x)=x$. | exponentials-logs#the-number-e
+nfact | Factorial and nCr | $4! = 4\times3\times2\times1$. $^nC_r$ counts the ways to choose $r$ things from $n$. | binomial#counting-choices
+sigma | Sigma notation | $\sum$ means "add up". The numbers below and above it say where to start and stop. | sequences-series#sequences-and-sigma-notation
+deriv | Derivative | A formula for the gradient of a curve at any point, written $\frac{dy}{dx}$ or $f'(x)$. | differentiation#differentiating-powers-of-x
+statpt | Stationary point | A place where the gradient is 0, such as the top or bottom of a curve. | differentiation#stationary-points
+chain | Chain rule | For a function inside a function: differentiate the outside, then multiply by the derivative of the inside. | differentiation-rules#the-chain-rule
+integ | Integration | The reverse of differentiation. It also gives the area under a curve. | integration#integrating-powers-of-x
+plusc | The + c | Differentiating destroys constants, so when you go backwards you add an unknown constant, $c$. | integration#integrating-powers-of-x
+limits | Limits | The numbers on an integral sign. Put in the top one, put in the bottom one, and subtract. | integration#definite-integrals-and-area
+pfrac | Partial fractions | Splitting one complicated fraction into a sum of simple ones. | partial-fractions#splitting-into-partial-fractions
+vector | Vector | Something with a size and a direction. $3\mathbf{i}+2\mathbf{j}$ means 3 across and 2 up. | vectors#writing-vectors
+magnitude | Magnitude | The length of a vector, found with Pythagoras. | vectors#magnitude-and-direction
+even | Even and odd numbers | Any even number can be written $2n$ and any odd number $2n+1$, where $n$ is a whole number. | proof#proof-by-deduction
+mean | Mean | Add the values and divide by how many there are. | gcse-data#averages-and-spread
+quart | Quartiles | They split the ordered data into four equal parts. The middle one is the median. | gcse-data#averages-and-spread
+sd | Standard deviation | Roughly, the typical distance of a value from the mean. Bigger means more spread out. | data-measures#mean-and-standard-deviation
+prob | Probability | A number from 0 (impossible) to 1 (certain). All the possible outcomes add up to 1. | gcse-data#probability
+indep | Independent events | One happening doesn't change the chance of the other. | probability#independent-and-mutually-exclusive-events
+given | "Given that" | You already know something has happened, so you only look at the outcomes where it did. | conditional-probability#the-conditional-probability-formula
+binom | Binomial distribution | Counts the successes in a fixed number of independent tries that all have the same chance. | binomial-distribution#when-a-binomial-model-fits
+normal | Normal distribution | A symmetrical bell curve. Most values are near the mean and few are far away. | normal-distribution#the-shape-of-the-curve
+hyp | Null hypothesis | What you assume is true until the evidence says otherwise. | hypothesis-tests#how-a-test-works
+siglev | Significance level | How unlikely a result has to be before you stop believing the null hypothesis. Often 5%. | hypothesis-tests#how-a-test-works
+corr | Correlation | How close the points on a scatter diagram are to a straight line. | correlation-regression#scatter-diagrams-and-r
+si | SI units | Metres, kilograms and seconds. Change everything into these before you start. | units-modelling#units
+dispvel | Displacement and velocity | Distance and speed with a direction. A negative value means the opposite way. | constant-acceleration#motion-graphs
+accel | Acceleration | How much the velocity changes each second. | constant-acceleration#motion-graphs
+suvat | suvat equations | Five equations for motion with constant acceleration. Each one leaves out one letter. | constant-acceleration#the-suvat-equations
+weight | Weight | The pull of gravity on an object: mass × 9.8, in newtons. | forces#newton-laws
+newton | F = ma | The overall force on an object equals its mass × its acceleration. No overall force means no acceleration. | forces#newton-laws
+reaction | Normal reaction | The push from a surface, at right angles to it. | forces#drawing-a-force-diagram
+resolve | Resolving a force | Splitting a slanted force into two parts at right angles. The part next to the angle is $F\cos\theta$. | friction#resolving-forces
+frictionf | Friction | A force along the surface that tries to stop sliding. It can be at most $\mu R$. | friction#the-friction-model
+tension | Tension | The pull in a string. It's the same all the way along a light string. | connected-particles#strings-and-pulleys
+moment | Moment | The turning effect of a force: force × distance from the pivot. | moments#what-a-moment-is

@@ -1,8 +1,10 @@
 /* Shared code: storage, progress, search, theme, flashcard deck and quiz. No tracking. Only sync.js talks to a server, and only for people who use a sync code. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const root = document.body.dataset.root || '';
-  const el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) n === 'html' ? e.innerHTML = v : n.startsWith('on') ? e.addEventListener(n.slice(2), v) : v === true ? e.setAttribute(n, '') : v !== false && v != null && e.setAttribute(n, v); e.append(...k.filter(x => x != null && x !== false)); return e; };
+  const root = document.body.dataset.root || '', assets = document.body.dataset.assets || root, MATHS = DB.sub === 'm'; // root: top of this subject. assets: top of the site
+  // Draws the LaTeX in maths questions and flashcards
+  const tx = h => window.katex && typeof h === 'string' ? h.replace(/<span class="tx">([\s\S]*?)<\/span>/g, (_, t) => katex.renderToString(t.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&'), { throwOnError: false })) : h;
+  const el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) n === 'html' ? e.innerHTML = tx(v) : n.startsWith('on') ? e.addEventListener(n.slice(2), v) : v === true ? e.setAttribute(n, '') : v !== false && v != null && e.setAttribute(n, v); e.append(...k.filter(x => x != null && x !== false)); return e; };
   const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
   /* ---- storage ---- */
@@ -27,7 +29,7 @@
       if (t) S.m[k] = t;
     }
     for (const t of o.tests) { const mine = S.tests.find(x => x.d === t.d); if (mine) mine.s = Math.max(mine.s, t.s); else S.tests.push(t); }
-    S.tests = S.tests.filter(t => t.d > r).sort((a, b) => b.d - a.d).slice(0, 60);
+    S.tests = S.tests.filter(t => t.d > r).sort((a, b) => b.d - a.d).slice(0, 120);
     snap = flat(S); write(); return canon(S) !== was;
   };
   const topic = id => DB.topics.find(t => t.id === id);
@@ -63,7 +65,7 @@
     if (!ws.length || !window.IDX) return;
     const rx = new RegExp('(' + ws.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi');
     const hits = IDX.map(d => { const T = (d.t + ' ' + d.h).toLowerCase(), X = d.x.toLowerCase(); let s = 0; for (const w of ws) { const a = T.includes(w), b = X.includes(w); if (!a && !b) return null; s += (a ? 10 : 0) + (b ? Math.min(4, X.split(w).length - 1) : 0); } return { d, s }; }).filter(Boolean).sort((a, b) => b.s - a.s).slice(0, 14);
-    if (!hits.length) { res.append(el('p', {}, 'Nothing matches that. Try a shorter word, such as "titration" or "buffer".')); return; }
+    if (!hits.length) { res.append(el('p', {}, 'Nothing matches that. Try a shorter word, such as ' + (MATHS ? '"chain rule" or "friction".' : '"titration" or "buffer".'))); return; }
     for (const { d } of hits) { const i = Math.max(0, d.x.toLowerCase().indexOf(ws[0]) - 50); const mk = s => E(s).replace(rx, '<mark>$1</mark>'); res.append(el('a', { href: root + d.u, role: 'listitem', html: `<strong>${E(d.t)}${d.h ? ': ' + E(d.h) : ''}</strong><span>${i ? '…' : ''}${mk(d.x.slice(i, i + 140))}…</span>`, onclick: () => dlg.close() })); }
   }
   inp.oninput = doSearch;
@@ -95,24 +97,33 @@
   /* ---- questions ---- */
   const parseNum = s => { s = s.replace(/[\s,]/g, '').replace(/[−–]/g, '-').replace(/(?:x|×|\*)10\^?\(?([-+]?\d+)\)?/i, 'e$1').replace(/%$/, ''); return /^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i.test(s) ? +s : NaN; };
   const near = (v, a) => Math.abs(v - a) <= Math.max(Math.abs(a) * .015, a === 0 ? 1e-9 : 0);
+  // Maths answers can be typed as 2/3, sqrt(3)/2 or 5pi/6, or as algebra (kind 'e')
+  const val = t => { const v = parseNum(t); return isNaN(v) && MATHS ? MX.value(t) : v; };
+  const read = t => { try { return MX.parse(t.replace(/^\s*(y|f\(x\)|dy\/dx)\s*=/, '').replace(/\+\s*[cC]\s*$/, '')); } catch (e) { return e; } };
+  const ready = (q, t) => q.k === 'n' ? !isNaN(val(t || '')) : q.k === 'e' ? !(read(t || '') instanceof Error) : true;
+  const right = (q, t) => { if (q.k === 'n') { const v = val(t); return q.z != null ? Math.abs(v - q.a) <= q.z : near(v, q.a); } const a = read(t); return !(a instanceof Error) && MX.same(a, MX.parse(q.a), q.c); };
   const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
   /* mode 'learn' marks each question at once. mode 'exam' marks everything at the end. */
   function quiz(host, qs, { mode = 'learn', mins = 0, title = '', onEnd, again, record = true } = {}) {
     let i = 0, ended = false, tick, endAt = mins ? Date.now() + mins * 6e4 : 0;
     const st = qs.map(q => ({ o: q.k === 'm' ? shuffle(q.o.map((h, n) => ({ h, ok: n === 0 }))) : null, a: null, s: null, shown: false, pts: [] }));
     const total = qs.reduce((s, q) => s + q.n, 0);
-    const auto = n => { const q = qs[n], a = st[n]; if (q.k === 'm') a.s = a.a != null && a.o[a.a].ok ? 1 : 0; if (q.k === 'n') a.s = a.a && near(parseNum(a.a), q.a) ? q.n : 0; };
+    const auto = n => { const q = qs[n], a = st[n]; if (q.k === 'm') a.s = a.a != null && a.o[a.a].ok ? 1 : 0; if (q.k === 'n' || q.k === 'e') a.s = a.a && right(q, a.a) ? q.n : 0; };
     const keep = n => { if (!record || st[n].s == null) return; S.qs[qs[n].id] = st[n].s / qs[n].n; save(); };
     const markList = (n, after) => { const q = qs[n], a = st[n]; const sum = () => a.s = Math.min(q.n, a.pts.filter(Boolean).length); return el('div', {}, el('p', {}, el('strong', {}, `Mark scheme (${plural(q.n, 'mark')}${q.p.length > q.n ? `, any ${q.n} of ${q.p.length} points` : ''})`), el('br'), 'Tick each point that your answer made clearly.'), el('ul', { class: 'ms' }, ...q.p.map((p, k) => { const cb = el('input', { type: 'checkbox', onchange: () => { a.pts[k] = cb.checked; sum(); keep(n); after?.(); } }); cb.checked = !!a.pts[k]; return el('li', {}, el('label', {}, cb, el('span', { html: p }))); })), q.x ? el('p', { class: 'note', html: q.x }) : null); };
     const body = (n, locked, onAns) => {
       const q = qs[n], a = st[n], w = el('div');
       w.append(el('p', { class: 'q', html: q.q + ` <span class="mk">[${plural(q.n, 'mark')}]</span>` }));
       if (q.k === 'm') w.append(el('div', { class: 'opts' }, ...a.o.map((o, k) => el('button', { class: 'opt' + (locked ? o.ok ? ' ok' : a.a === k ? ' no' : '' : a.a === k ? ' sel' : ''), disabled: locked, 'aria-pressed': String(a.a === k), onclick: () => { a.a = k; onAns(true); } }, el('b', {}, 'ABCD'[k]), el('span', { html: o.h }), locked && o.ok ? el('span', { class: 'tag' }, 'Correct') : locked && a.a === k ? el('span', { class: 'tag' }, 'Your answer') : null))));
-      if (q.k === 'n') { const f = el('input', { type: 'text', inputmode: 'text', autocomplete: 'off', 'aria-label': 'Your answer', value: a.a || '', disabled: locked, oninput: () => { a.a = f.value; onAns(false); }, onkeydown: e => { if (e.key === 'Enter') { e.preventDefault(); onAns(false, true); } } }); w.append(el('div', { class: 'num' }, f, el('span', { html: q.u })), locked ? '' : el('p', { class: 'hint' }, 'You can type standard form as 1.2e-5 or 1.2x10^-5.')); }
+      if (q.k === 'e' || (q.k === 'n' && MATHS)) {
+        const pre = el('p', { class: 'hint pre', 'aria-live': 'polite' }), show = () => { const t = (a.a || '').trim(), r = t && read(t), plain = q.k === 'n' && !isNaN(parseNum(t)); pre.innerHTML = !t ? (q.k === 'n' ? 'Fractions and roots are fine, such as 2/3 or sqrt(3)/2.' : 'Type it like 3x^2, sqrt(x), e^(2x), sin(2x) or (x+1)/2.') : plain ? '' : r instanceof Error ? r.message + '.' : 'Read as ' + tx(`<span class="tx">${E(MX.tex(r))}</span>`); };
+        const f = el('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', 'aria-label': 'Your answer', class: q.k === 'e' ? 'wide' : '', value: a.a || '', disabled: locked, oninput: () => { a.a = f.value; show(); onAns(false); }, onkeydown: e => { if (e.key === 'Enter') { e.preventDefault(); onAns(false, true); } } });
+        w.append(el('div', { class: 'num' }, f, el('span', { html: q.u })), pre); if (!locked || q.k === 'e') show();
+      } else if (q.k === 'n') { const f = el('input', { type: 'text', inputmode: 'text', autocomplete: 'off', 'aria-label': 'Your answer', value: a.a || '', disabled: locked, oninput: () => { a.a = f.value; onAns(false); }, onkeydown: e => { if (e.key === 'Enter') { e.preventDefault(); onAns(false, true); } } }); w.append(el('div', { class: 'num' }, f, el('span', { html: q.u })), locked ? '' : el('p', { class: 'hint' }, 'You can type standard form as 1.2e-5 or 1.2x10^-5.')); }
       if (q.k === 'w') { const f = el('textarea', { 'aria-label': 'Your answer', disabled: locked, placeholder: 'Write your answer here, or on paper.', oninput: () => { a.a = f.value; onAns(false); } }); f.value = a.a || ''; w.append(f); }
       return w;
     };
-    const feedback = n => { const q = qs[n], a = st[n]; if (q.k === 'w') return el('div', { class: 'fb' }, markList(n), simpler(q.t)); const ok = a.s === q.n; return el('div', { class: 'fb ' + (ok ? 'ok' : 'no'), role: 'status' }, el('p', { class: 'v' }, ok ? 'Correct' : 'Not quite'), q.k === 'n' && !ok ? el('p', { html: `The answer is <strong>${fmt(q.s)} ${q.u}</strong>.` }) : null, el('p', { html: q.x }), ok ? null : simpler(q.t)); };
+    const feedback = n => { const q = qs[n], a = st[n]; if (q.k === 'w') return el('div', { class: 'fb' }, markList(n), simpler(q.t)); const ok = a.s === q.n; return el('div', { class: 'fb ' + (ok ? 'ok' : 'no'), role: 'status' }, el('p', { class: 'v' }, ok ? 'Correct' : 'Not quite'), 'ne'.includes(q.k) && !ok ? el('p', { html: `The answer is <strong>${fmt(q.s)}${q.k === 'e' || !q.u ? '' : ' ' + q.u}</strong>.` }) : null, el('p', { html: q.x }), ok ? null : simpler(q.t)); };
     const go = n => { i = n; draw(); host.scrollIntoView({ block: 'nearest' }); const h = $('.q', host); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } if (host.getBoundingClientRect().top < 0) scrollTo({ top: host.getBoundingClientRect().top + scrollY - 150 }); };
     const draw = () => {
       if (ended) return results();
@@ -121,10 +132,11 @@
       host.append(el('div', { class: 'qh' }, el('span', {}, `Question ${i + 1} of ${qs.length}${title ? ', ' + title : ''}`), endAt ? el('span', { class: 'clock', id: 'clock', 'aria-label': 'Time left' }) : el('span', {}, topic(q.t).s)), el('div', { class: 'qbar' }, el('i', { style: `width:${(mode === 'exam' ? nAns : i + (a.shown ? 1 : 0)) / qs.length * 100}%` })));
       const acts = el('div', { class: 'acts' });
       if (mode === 'learn') {
-        const check = () => { if (q.k !== 'w') auto(i); else a.s = 0; if (q.k === 'n' && isNaN(parseNum(a.a || ''))) return; a.shown = true; keep(i); draw(); $('.fb', host)?.scrollIntoView({ block: 'nearest' }); $('.acts .btn', host)?.focus({ preventScroll: true }); };
-        host.append(body(i, a.shown, (now, enter) => { if (now || enter) check(); else { const b = $('#chk', host); if (b) b.disabled = q.k === 'n' && isNaN(parseNum(a.a || '')); } }));
+        const check = () => { if (q.k !== 'w') auto(i); else a.s = 0; if (!ready(q, a.a)) return; a.shown = true; keep(i); draw(); $('.fb', host)?.scrollIntoView({ block: 'nearest' }); $('.acts .btn', host)?.focus({ preventScroll: true }); };
+        host.append(body(i, a.shown, (now, enter) => { if (now || enter) check(); else { const b = $('#chk', host); if (b) b.disabled = !ready(q, a.a); } }));
+        if (q.h && !a.shown) { const h = el('div', { class: 'qhint', 'aria-live': 'polite' }), open = () => { a.hint = 1; h.textContent = ''; h.append(el('p', { html: '<strong>Hint:</strong> ' + q.h })); }; if (a.hint) open(); else h.append(el('button', { class: 'lnk', onclick: open }, 'Show a hint')); host.append(h); }
         if (a.shown) { host.append(feedback(i)); acts.append(el('button', { class: 'btn', onclick: () => i + 1 < qs.length ? go(i + 1) : finish() }, i + 1 < qs.length ? 'Next question' : 'See your score')); }
-        else if (q.k !== 'm') acts.append(el('button', { class: 'btn', id: 'chk', disabled: q.k === 'n' && isNaN(parseNum(a.a || '')), onclick: check }, q.k === 'w' ? 'Show mark scheme' : 'Check answer'), el('button', { class: 'btn quiet', onclick: () => { a.s = 0; a.shown = true; keep(i); draw(); } }, 'I don’t know'));
+        else if (q.k !== 'm') acts.append(el('button', { class: 'btn', id: 'chk', disabled: !ready(q, a.a), onclick: check }, q.k === 'w' ? 'Show mark scheme' : 'Check answer'), el('button', { class: 'btn quiet', onclick: () => { a.s = 0; a.shown = true; keep(i); draw(); } }, 'I don’t know'));
       } else {
         const pal = () => $$('.pal button', host).forEach((b, k) => b.className = (st[k].a != null && st[k].a !== '' ? 'an ' : '') + (k === i ? 'cur' : ''));
         host.append(body(i, false, now => { if (now) draw(); else pal(); }));
@@ -136,7 +148,7 @@
     const ask = () => { const left = st.filter(x => x.a == null || x.a === '').length; if (!left) return finish(); host.textContent = ''; host.append(el('div', { class: 'panel' }, el('h2', {}, `${plural(left, 'question')} not answered`), el('p', {}, 'Unanswered questions score zero. You can go back to them, or finish now.'), el('div', { class: 'acts' }, el('button', { class: 'btn', onclick: () => go(st.findIndex(x => x.a == null || x.a === '')) }, 'Go back'), el('button', { class: 'btn quiet', onclick: finish }, 'Finish and mark')))); };
     const clock = () => { const c = $('#clock', host); if (!c) return; const s = Math.max(0, Math.round((endAt - Date.now()) / 1000)); c.textContent = `${s / 60 | 0}:${String(s % 60).padStart(2, '0')} left`; c.classList.toggle('low', s < 300); };
     const finish = () => { if (ended) return; ended = true; clearInterval(tick); qs.forEach((q, n) => { if (mode === 'exam') { if (q.k === 'w') st[n].s = 0; else { auto(n); keep(n); } } }); log(); results(); host.scrollIntoView({ block: 'start' }); };
-    let entry; const log = () => { if (!record || !title) return; entry = { d: Date.now(), t: title, s: 0, n: total }; upd(); S.tests.unshift(entry); S.tests.length = Math.min(S.tests.length, 60); save(); };
+    let entry; const log = () => { if (!record || !title) return; entry = { d: Date.now(), t: title, s: 0, n: total, ...(MATHS && { u: 'm' }) }; upd(); S.tests.unshift(entry); S.tests.length = Math.min(S.tests.length, 120); save(); };
     const score = () => st.reduce((s, a) => s + (a.s || 0), 0);
     const upd = () => { if (entry) { entry.s = score(); save(); } };
     const results = () => {
@@ -151,9 +163,9 @@
     if (endAt) tick = setInterval(() => { if (!host.isConnected) return clearInterval(tick); clock(); if (Date.now() >= endAt) finish(); }, 1000);
     draw();
   }
-  const fmt = s => { const m = String(s).match(/^(-?[\d.]+)e(-?\d+)$/i); return m ? `${m[1].replace('-', '−')} × 10<sup>${m[2].replace('-', '−')}</sup>` : String(s).replace('-', '−'); };
+  const fmt = s => { if (String(s)[0] === '<') return s; const m = String(s).match(/^(-?[\d.]+)e(-?\d+)$/i); return m ? `${m[1].replace('-', '−')} × 10<sup>${m[2].replace('-', '−')}</sup>` : String(s).replace('-', '−'); };
 
-  window.App = { $, $$, el, shuffle, root, topic, progress, paint, due, deck, quiz, parseNum, near, fmt, plural, qIndex, cIndex, get S() { return S; }, save, merge, canon, blank, reset() { S = { ...blank(), r: Date.now() }; snap = {}; save(); }, load(o) { S = { ...blank(), ...o, m: S.m, r: S.r }; S.tests = S.tests.filter(t => t.d > S.r); save(); } };
+  window.App = { $, $$, el, shuffle, root, assets, MATHS, tx, val, right, ready, read, E, topic, progress, paint, due, deck, quiz, parseNum, near, fmt, plural, qIndex, cIndex, get S() { return S; }, save, merge, canon, blank, reset() { S = { ...blank(), r: Date.now() }; snap = {}; save(); }, load(o) { S = { ...blank(), ...o, m: S.m, r: S.r }; S.tests = S.tests.filter(t => t.d > S.r); save(); } };
 
   /* ---- background ideas in the simple explanations ---- */
   // An idea marked as known (S.know) is hidden in every panel on the site, behind a button that shows it again.

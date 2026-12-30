@@ -1,6 +1,6 @@
 /* Points, streaks, stars, badges and ranks. The best score for a lab is saved as qs.lab1 (0 to 1) and a badge as read['badge-b1'], so both sync. */
 (() => {
-  const { el } = App, G = window.GAME, S = () => App.S, IDS = Array.from({ length: 12 }, (_, i) => 'lab' + (i + 1));
+  const { el } = App, G = window.GAME, S = () => App.S, IDS = G.ids || Array.from({ length: 12 }, (_, i) => 'lab' + (i + 1));
   const star = (on, big) => `<svg viewBox="0 0 24 24" class="star${on ? ' on' : ''}" width="${big || 20}" height="${big || 20}" aria-hidden="true"><path d="M12 2l3 6.700 7.300.8-5.500 4.900 1.600 7.200L12 17.900 5.600 21.600l1.600-7.200L1.700 9.500 9 8.700z"/></svg>`;
   const Game = window.LabGame = {
     stars: f => f == null ? 0 : f >= .9 ? 3 : f >= .7 ? 2 : 1, starHtml: (n, big) => `<span class="stars" role="img" aria-label="${n} of 3 stars">${[1, 2, 3].map(i => star(i <= n, big)).join('')}</span>`,

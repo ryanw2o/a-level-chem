@@ -1,10 +1,10 @@
 # Titre
 
-A free study site for AQA A-Level Chemistry (7405): lessons, flashcards, exam-style questions, timed papers, interactive labs for the 12 required practicals, and other tools. It includes bridging lessons for students who took Combined Science Higher.
+A free study site for AQA A-Level Chemistry (7405) and Edexcel A-Level Maths (9MA0), with a switch between them at the top. Each has lessons, flashcards, exam-style questions, timed papers, interactive labs and other tools. There are bridging lessons for students who took Combined Science Higher, and for the parts of GCSE maths that A-Level relies on.
 
 It is a static site with no accounts and no tracking. Progress is saved in the visitor's own browser. If they create a sync code, it is also saved in a small Firebase database so they can use it on other devices.
 
-This site is independent. It isn't made, checked or endorsed by AQA.
+This site is independent. It isn't made, checked or endorsed by AQA or Pearson.
 
 ## Change something
 
@@ -50,6 +50,25 @@ After `=== questions`:
 - `? Question`, then `* right answer`, `- wrong answers` and `! explanation`
 - `#? [marks] Question`, then `= answer unit ;; formula`. The build stops if the formula doesn't give the answer.
 - `@? [marks] Written question`, then one `+` line for each mark point
+
+## Maths
+
+The maths side is built by `lib/maths-site.mjs` into `dist/maths/`. Its lessons are in `content/maths/` (`gcse`, `pure`, `stats`, `mech`) and use the same format, with these differences:
+
+- Every `##` section of a lesson ends with its plain-language version, between `>>` and `<<`. The ideas it can use are in `content/maths/ideas.txt`.
+- Every question needs a hint: a line that starts with `> `.
+- `f? [marks] Question` takes algebra as the answer: `= 6x^2 - 4`. Put `+c` after the `=` for an integral. A line such as `% D x^3` makes the build check the answer by differentiating (`D`) or integrating (`I`), or compare it with another expression (`E`).
+- `= answer unit ;; formula` can use the functions in `lib/maths-check.mjs`, such as binomial and Normal probabilities.
+- `::: proof` is a box for proofs that have to be learned, and `[[fig:derive name]]` puts in an animated derivation.
+- Pearson's papers are linked in `content/maths/papers.txt` and never copied, as with AQA's.
+
+Code:
+
+- `src/maths/mexpr.js` reads typed maths, such as `3x^2 sin 2x`. The site and the build both use it.
+- `lib/maths-derive.mjs` has the derivations. Each step is a line of LaTeX, and `\A{...}` to `\D{...}` mark pieces that fly from one line to the next. The pictures are in `src/maths/scenes.js` and the player in `src/maths/derive.js`. The build stops if a derivation isn't used in a lesson.
+- `lib/maths-labs.mjs` lists the labs. `src/maths/lab.js` runs them (free play, then a five-round challenge), `src/maths/plot.js` draws the graphs, and `labs-a.js` to `labs-c.js` hold four labs each.
+- `lib/maths-tools.mjs` lists the tools. Endless practice (`src/maths/endless.js`) makes up its own questions.
+- Both subjects save to the same place, so one sync code covers both. Every id has to be different across the two, and `npm test` checks this.
 
 ## Sync codes
 

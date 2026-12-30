@@ -1,0 +1,320 @@
+# Pearson Edexcel past papers: links and a list of what each question is about. The descriptions are ours. Never paste Pearson's own text here (see README).
+# @@ year paper | name | question paper | mark scheme        question | PDF page (0 if not known) | marks | topics, main one first | description
+@@ 2025 1 | June 2025 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-que-20250605.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-rms-20250814.pdf
+1 | 2 | 4 | graphs-transformations, functions-modulus | Where a point goes under four transformations
+2 | 4 | 5 | circles | Centre and radius of a circle, and whether the origin is inside it
+3 | 6 | 5 | sequences-series | Arithmetic sequence with an unknown, and a sum of 50 terms
+4 | 8 | 5 | polynomials, quadratics | Factorising a cubic and proving it has one real root
+5 | 10 | 3 | integration | A limit of a sum, written and evaluated as an integral
+6 | 12 | 7 | exponentials-logs | A power model for height, fitted from two data points
+7 | 16 | 7 | graphs-transformations, differentiation | Quartic graph: sign of the gradient, equation and range of k
+8 | 20 | 5 | proof | Correcting a student’s proof about square numbers
+9 | 22 | 9 | numerical-methods, differentiation-rules | Speed model with a maximum, and iteration
+10 | 26 | 6 | vectors | Finding a side vector and proving a triangle is right-angled and isosceles
+11 | 28 | 8 | exponentials-logs | Exponential model for the value of a car, and its rate of change
+12 | 32 | 8 | polynomials, equations-inequalities | Where a line meets a rational curve, with an exact answer
+13 | 36 | 5 | integration-methods | Exact definite integral
+14 | 38 | 7 | compound-angles, trig-equations | Proving a compound angle identity and using it to solve an equation
+15 | 42 | 9 | radians, differentiation | Least perimeter of a stage made from a sector and a rectangle
+16 | 0 | 7 | integration-methods, trig-identities | Integrating with a trigonometric substitution
+@@ 2025 2 | June 2025 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-que-20250613.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-rms-20250814.pdf
+1 | 2 | 3 | polynomials | Factorising a cubic
+2 | 4 | 4 | integration | Integrating powers of x
+3 | 6 | 2 | indices-surds | An exact ratio from an equation with indices
+4 | 8 | 5 | radians, trig-ratios | Sector and triangle with the cosine rule
+5 | 12 | 7 | parametric, implicit-parametric | Parametric curve: Cartesian form and gradient
+6 | 14 | 6 | radians | Small-angle approximations
+7 | 16 | 4 | partial-fractions | Partial fractions with four constants
+8 | 18 | 9 | differentiation, graphs-transformations | Quartic curve: turning points and number of roots
+9 | 22 | 8 | exponentials-logs | Exponential model for sales
+10 | 26 | 9 | differential-equations | Water flowing into and out of a tank
+11 | 30 | 11 | straight-lines, quadratics | Linear demand model and a quadratic for profit
+12 | 34 | 8 | functions-modulus | Range, composite function and values of k with no solutions
+13 | 38 | 3 | trig-equations | Counting the solutions of a trigonometric equation
+14 | 40 | 8 | vectors | Trapezium, parallel lines and the ratio in which a line is divided
+15 | 0 | 13 | integration-methods, differentiation-rules | Stationary points, then a trigonometric substitution
+@@ 2025 31 | June 2025 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-que-20250620.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-rms-20250814.pdf
+1 | 2 | 9 | conditional-probability | Tree diagram and conditional probability
+2 | 4 | 5 | data-measures | Mean and standard deviation from sums, comparing two groups
+3 | 6 | 6 | hypothesis-tests, binomial-distribution | Binomial model and a test for a proportion
+4 | 8 | 9 | correlation-regression, sampling-data | Sampling, data cleaning, regression and a correlation test
+5 | 12 | 10 | normal-distribution | Normal probabilities, then finding the mean and standard deviation
+6 | 16 | 11 | probability, quadratics | Probability distribution, then the chance of real roots
+@@ 2025 32 | June 2025 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-que-20250620.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-rms-20250814.pdf
+1 | 2 | 4 | constant-acceleration, forces | Car with constant acceleration, and the driving force
+2 | 4 | 10 | friction, constant-acceleration | Box pulled at an angle over rough ground, then slowing down
+3 | 8 | 8 | vector-motion, forces | Forces as vectors on a smooth plane
+4 | 12 | 9 | vector-motion | Position and velocity vectors that change with time
+5 | 16 | 8 | projectiles | Projectile from a cliff
+6 | 20 | 11 | moments, friction | Rod resting against a wall
+@@ 2024 1 | June 2024 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-que-20240605.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-rms-20240815.pdf
+1 | 2 | 3 | polynomials | Factor theorem with an unknown constant
+2 | 4 | 4 | binomial-general | Binomial expansion and where it is valid
+3 | 6 | 6 | numerical-methods | Locating a root, then Newton–Raphson
+4 | 8 | 3 | differentiation | First principles
+5 | 10 | 6 | differentiation-rules | Quotient rule and where a function is decreasing
+6 | 12 | 6 | functions-modulus | Modulus graph, equation and intersections
+7 | 14 | 8 | differential-equations | Leaking tank
+8 | 18 | 11 | functions-modulus, quadratics | Composite and inverse functions, range and discriminant
+9 | 22 | 6 | sequences-series | Geometric sequence with an unknown, and sum to infinity
+10 | 24 | 9 | integration, differentiation | Tangent, and the area between a curve and lines
+11 | 28 | 4 | radians | Exact area of a badge made from arcs
+12 | 30 | 11 | compound-angles | R form and models for rabbits and foxes
+13 | 34 | 8 | integration-methods | Trigonometric substitution
+14 | 38 | 9 | differential-equations | Inflating balloon
+15 | 42 | 6 | proof, quadratics | Showing a quadratic is positive, then proof by contradiction
+@@ 2024 2 | June 2024 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-que-20240612.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-rms-20240815.pdf
+1 | 2 | 5 | differentiation | Second derivative of a cubic
+2 | 4 | 5 | sequences-series | Loan repayments as an arithmetic sequence
+3 | 6 | 4 | graphs-transformations | Where a point goes under transformations
+4 | 8 | 5 | sequences-series | Recurrence relation with an unknown, and a sum
+5 | 10 | 3 | radians | Small-angle approximation
+6 | 12 | 7 | differentiation-rules, numerical-methods | Exponential and log curves, a tangent and iteration
+7 | 16 | 5 | vectors | Points along a line in a given ratio
+8 | 18 | 7 | trig-identities | Proving a cosec and cot identity and solving an equation
+9 | 22 | 7 | quadratics | Quadratic model for the path of a ball
+10 | 26 | 6 | implicit-parametric | Tangent and greatest height from parametric equations
+11 | 28 | 5 | integration, differentiation-rules | Exact area under an exponential curve
+12 | 32 | 12 | differential-equations, partial-fractions | Model for the volume of a plant cell
+13 | 36 | 9 | exponentials-logs | World population model from a log graph
+14 | 40 | 8 | circles | Centre and radius, and when two circles cross
+15 | 0 | 12 | implicit-parametric | Implicit differentiation, tangent and normal
+@@ 2024 31 | June 2024 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-que-20240621.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-rms-20240815.pdf
+1 | 2 | 11 | binomial-distribution, normal-distribution | Binomial probabilities and a Normal approximation
+2 | 6 | 6 | correlation-regression | Regression, a correlation test and a transformed model
+3 | 10 | 6 | data-measures, sampling-data | Combining summary statistics from the large data set
+4 | 12 | 6 | hypothesis-tests | Two-tailed binomial test and actual significance level
+5 | 14 | 10 | normal-distribution | Normal probabilities, then finding the mean and standard deviation
+6 | 18 | 11 | probability, conditional-probability | Venn diagram, independence and conditional probability
+@@ 2024 32 | June 2024 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-que-20240621.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-rms-20240815.pdf
+1 | 2 | 3 | friction | Reaction and friction in limiting equilibrium
+2 | 4 | 8 | constant-acceleration | Speed–time graph for a runner
+3 | 8 | 7 | friction | Particle sliding down a rough plane
+4 | 10 | 11 | vector-motion | Position vectors, speed and bearings
+5 | 12 | 12 | projectiles | Equation of the path, range and limitations of the model
+6 | 16 | 9 | moments, friction | Rod resting on a smooth peg
+@@ 2023 1 | June 2023 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-que-20230607.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-rms-20230817.pdf
+1 | 2 | 4 | integration | Integrating powers of x
+2 | 4 | 6 | polynomials | Factor theorem and roots of a cubic
+3 | 6 | 3 | vectors-3d | Magnitudes and comparing lengths
+4 | 8 | 5 | radians, differentiation-rules | Stationary point with a small-angle approximation
+5 | 10 | 6 | numerical-methods | Trapezium rule
+6 | 12 | 6 | exponentials-logs | Laws of logarithms
+7 | 14 | 8 | functions-modulus | Range, inverse and composite functions
+8 | 18 | 10 | radians, trig-ratios | Arc length and area of a stage
+9 | 22 | 7 | sequences-series | Geometric sequence with an unknown, and sum to infinity
+10 | 24 | 9 | circles | Centre, radius and where a line meets the circle
+11 | 28 | 7 | exponentials-logs | Exponential model from a log graph
+12 | 32 | 5 | differentiation-rules | Derivative of sin x from first principles
+13 | 34 | 7 | compound-angles, quadratics | Two models for the height of a ride
+14 | 38 | 4 | proof | Proof about the difference of two cubes
+15 | 40 | 13 | differentiation-rules, numerical-methods | Turning points and an iteration with a staircase diagram
+@@ 2023 2 | June 2023 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-que-20230614.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-rms-20230817.pdf
+1 | 2 | 4 | differentiation | Second derivative and where a cubic is concave
+2 | 4 | 6 | sequences-series, radians | Periodic sequence with a cosine term
+3 | 6 | 5 | exponentials-logs | Log equation that becomes a quadratic
+4 | 8 | 4 | exponentials-logs | Cooling coffee
+5 | 10 | 5 | differentiation | Finding a constant from a turning point
+6 | 12 | 6 | vectors | Parallel vectors and average speed
+7 | 16 | 7 | implicit-parametric | Implicit differentiation and a normal
+8 | 18 | 6 | compound-angles, sequences-series | R form and an arithmetic series
+9 | 22 | 7 | parametric, implicit-parametric | Cartesian form and a tangent
+10 | 26 | 7 | partial-fractions, integration-methods | Partial fractions, then a definite integral
+11 | 30 | 10 | differential-equations | Tank being filled
+12 | 34 | 10 | functions-modulus | Modulus models for two streaming companies
+13 | 38 | 13 | binomial-general, integration-methods | Binomial expansion used to estimate an integral
+14 | 42 | 10 | trig-identities, trig-equations | Proving an identity and solving an equation
+@@ 2023 31 | June 2023 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-que-20230621.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-rms-20230817.pdf
+1 | 2 | 6 | probability, conditional-probability | Venn diagram, independence and conditional probability
+2 | 4 | 9 | binomial-distribution, hypothesis-tests | Binomial distribution and a one-tailed test
+3 | 8 | 7 | data-measures, sampling-data | Cleaning rainfall data, then estimating the mean and standard deviation
+4 | 10 | 6 | normal-distribution, hypothesis-tests | Normal probability and a test for a mean
+5 | 12 | 8 | conditional-probability | Probability distribution from a conditional model
+6 | 16 | 14 | data-measures, normal-distribution | Histogram, Normal model and a curve as a model
+@@ 2023 32 | June 2023 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-que-20230621.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-rms-20230817.pdf
+1 | 2 | 3 | constant-acceleration | Speed and distance after starting from rest
+2 | 4 | 4 | friction | Particle on a rough horizontal plane
+3 | 6 | 9 | vector-motion | Speed, direction and acceleration from a velocity vector
+4 | 8 | 10 | vector-motion | Constant acceleration with vectors
+5 | 12 | 11 | projectiles | Time of flight and greatest height
+6 | 16 | 13 | moments, friction | Rod in limiting equilibrium
+@@ 2022 1 | June 2022 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-que-20220608.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-rms-20220818.pdf
+1 | 2 | 4 | graphs-transformations | Transforming a graph
+2 | 4 | 3 | polynomials | Factor theorem with an unknown constant
+3 | 6 | 5 | circles | Centre, radius and the furthest point from the origin
+4 | 8 | 3 | integration | A limit of a sum, giving a logarithm
+5 | 10 | 6 | exponentials-logs | Model for the height of a tree
+6 | 12 | 6 | differentiation, graphs-transformations | Cubic from its turning points
+7 | 14 | 5 | proof | Proof by contradiction, and an inequality
+8 | 16 | 8 | differentiation-rules, numerical-methods | Speed model with a maximum, and iteration
+9 | 20 | 6 | vectors-3d | Showing a parallelogram is a rhombus, and its area
+10 | 24 | 8 | exponentials-logs | Two populations with exponential models
+11 | 28 | 7 | polynomials, equations-inequalities | Where two curves meet
+12 | 32 | 5 | integration-methods | Exact integral with a logarithm
+13 | 34 | 7 | sequences-series | Proof of the arithmetic series formula, and savings
+14 | 38 | 8 | trig-equations, compound-angles | Proving a tan identity and solving an equation
+15 | 42 | 10 | differentiation | Least surface area of a toy
+16 | 0 | 9 | parametric, integration-methods | Area under a parametric curve
+@@ 2022 2 | June 2022 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-que-20220615.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-rms-20220818.pdf
+1 | 2 | 4 | functions-modulus | Modulus equation
+2 | 4 | 4 | exponentials-logs | Sketching an exponential curve and solving an equation
+3 | 6 | 4 | sequences-series | Periodic sequence and a sum
+4 | 8 | 3 | differentiation | First principles
+5 | 10 | 6 | numerical-methods, exponentials-logs | Trapezium rule with logarithms
+6 | 12 | 7 | numerical-methods | Stationary point, locating a root and Newton–Raphson
+7 | 16 | 5 | binomial-general | Binomial expansion used for an estimate
+8 | 18 | 6 | integration | Exact area under a curve
+9 | 22 | 5 | trig-equations | Model for a Ferris wheel
+10 | 24 | 8 | functions-modulus | Inverse, composite and rational functions
+11 | 28 | 4 | proof | Proving an expression is even
+12 | 30 | 6 | differentiation-rules | Stationary points of a function with an exponential
+13 | 32 | 6 | vectors-3d | Points on a line, and a magnitude
+14 | 36 | 10 | differential-equations, partial-fractions | Partial fractions, then a model for oxygen
+15 | 40 | 10 | sequences-series, trig-equations | Geometric series with trigonometric terms
+16 | 44 | 12 | parametric, implicit-parametric | Normal to a parametric curve, and a range of values
+@@ 2022 31 | June 2022 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-que-20220622.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-rms-20220818.pdf
+1 | 2 | 6 | binomial-distribution, normal-distribution | Binomial probabilities and a Normal approximation
+2 | 4 | 12 | normal-distribution, binomial-distribution | Normal model for profit, and accepting a batch
+3 | 8 | 7 | data-measures | Mean and standard deviation from sums, with interpretation
+4 | 10 | 6 | hypothesis-tests | Two-tailed test for a proportion
+5 | 12 | 10 | probability, conditional-probability | Completing a Venn diagram, and conditional probability
+6 | 16 | 9 | correlation-regression | Correlation test and a power model using logs
+@@ 2022 32 | June 2022 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-que-20220622.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-rms-20220818.pdf
+1 | 2 | 8 | vector-motion | Speed, acceleration and position with calculus
+2 | 4 | 10 | friction | Particle on a rough slope, held and then released
+3 | 8 | 9 | vector-motion, forces | Newton’s second law with vectors
+4 | 12 | 11 | moments, friction | Rod held by a string
+5 | 16 | 12 | projectiles | Range and greatest height, and a better model
+@@ 2021 1 | Autumn 2021 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_01_que_20211007.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_01_rms_20211216.pdf
+1 | 2 | 3 | polynomials | Factor theorem with an unknown coefficient
+2 | 4 | 4 | quadratics | Completing the square and the turning point
+3 | 6 | 6 | sequences-series | Recurrence relation leading to a quadratic
+4 | 8 | 9 | numerical-methods, differentiation-rules | Turning point, then iteration
+5 | 12 | 6 | sequences-series | Geometric sequence for profits
+6 | 14 | 5 | vectors-3d | Angle in a triangle
+7 | 18 | 9 | circles | Centre and radius, and tangents with a given gradient
+8 | 22 | 9 | exponentials-logs | Exponential growth, and when two populations match
+9 | 26 | 11 | partial-fractions, binomial-general | Partial fractions and a binomial expansion
+10 | 30 | 8 | compound-angles, trig-equations | Proving an identity and solving an equation
+11 | 34 | 8 | numerical-methods, integration-methods | Trapezium rule and integration by parts
+12 | 38 | 9 | quadratics | Model for the path of a golf ball
+13 | 42 | 3 | parametric | Showing that a parametric curve is a circle
+14 | 0 | 4 | differentiation-rules | Differentiating a rational expression
+15 | 0 | 6 | proof | Proof by cases and by contradiction
+@@ 2021 2 | Autumn 2021 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_02_que_20211014.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_02_rms_20211216.pdf
+1 | 2 | 4 | sequences-series | Arithmetic series
+2 | 4 | 5 | functions-modulus | Range, composite function and inverse
+3 | 6 | 3 | exponentials-logs | Equation with logarithms
+4 | 8 | 3 | radians | Small-angle approximations
+5 | 10 | 7 | differentiation | Stationary point and point of inflection
+6 | 12 | 5 | radians | Area and perimeter of a logo
+7 | 16 | 9 | integration, differentiation | Tangent, and the area between a curve and a line
+8 | 20 | 9 | implicit-parametric | Implicit differentiation and a normal
+9 | 24 | 3 | sequences-series | Infinite series with a cosine
+10 | 26 | 6 | exponentials-logs | Log model for a pendulum
+11 | 30 | 10 | functions-modulus | Modulus graph, transformations and an inequality
+12 | 34 | 7 | integration-methods | Integration by substitution
+13 | 38 | 6 | implicit-parametric | Gradient of a parametric curve
+14 | 40 | 12 | differential-equations | Tank being filled
+15 | 44 | 11 | compound-angles | Model for a water wheel
+@@ 2021 31 | Autumn 2021 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_31_que_20211019.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_31_rms_20211216.pdf
+1 | 2 | 7 | sampling-data, binomial-distribution | Sampling methods and a binomial distribution
+2 | 4 | 6 | correlation-regression | Scatter diagrams and a correlation test
+3 | 8 | 8 | data-measures | Coding, mean and standard deviation
+4 | 10 | 11 | probability, conditional-probability | Venn diagram, conditional probability and independence
+5 | 14 | 11 | normal-distribution, hypothesis-tests | Normal percentiles and a test for a mean
+6 | 18 | 7 | probability, exponentials-logs | Discrete distribution using logarithms
+@@ 2021 32 | Autumn 2021 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_32_que_20211019.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_32_rms_20211216.pdf
+1 | 2 | 4 | vector-motion | Constant acceleration with vectors
+2 | 4 | 12 | connected-particles, friction | Two particles and a pulley on a rough slope
+3 | 8 | 10 | moments, friction | Rod in limiting equilibrium against a wall
+4 | 12 | 10 | projectiles | Projectile from a cliff
+5 | 16 | 14 | vector-motion | Calculus with velocity vectors
+@@ 2020 1 | Autumn 2020 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_01_que_20201008.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_01_msc_20201217.pdf
+1 | 2 | 5 | binomial-general | Binomial expansion used to estimate a root
+2 | 4 | 3 | exponentials-logs | Solving an equation with logarithms
+3 | 6 | 4 | vectors-3d | Proving a shape is a trapezium
+4 | 8 | 5 | functions-modulus | Inverse and composite functions
+5 | 10 | 6 | sequences-series | Arithmetic and geometric models for car gears
+6 | 12 | 7 | compound-angles | R form and a temperature model
+7 | 16 | 5 | equations-inequalities, quadratics | Defining a region with inequalities
+8 | 20 | 2 | exponentials-logs | Growth proportional to size
+9 | 22 | 9 | differentiation-rules, graphs-transformations | Exponential times a quadratic: stationary points and ranges
+10 | 26 | 10 | integration-methods | Substitution, giving a logarithm
+11 | 30 | 8 | circles, radians | Two circles that cross: angle and perimeter
+12 | 34 | 8 | trig-identities, trig-equations | Proving a cosec identity and solving an equation
+13 | 38 | 7 | sequences-series | Periodic sequence with an unknown
+14 | 42 | 10 | differential-equations | Deflating balloon
+15 | 0 | 7 | implicit-parametric | Implicit differentiation and a point of inflection
+16 | 0 | 4 | proof | Proof by contradiction
+@@ 2020 2 | Autumn 2020 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_02_que_20201015.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_02_msc_20201217.pdf
+1 | 2 | 5 | numerical-methods | Trapezium rule, and how accurate it is
+2 | 4 | 3 | vectors | Point dividing a line in a ratio
+3 | 6 | 5 | exponentials-logs | Log equation that becomes a quadratic
+4 | 8 | 3 | binomial | Finding a constant from a coefficient
+5 | 10 | 4 | exponentials-logs | Where two exponential curves meet
+6 | 12 | 7 | polynomials, integration-methods | Rewriting a fraction, then integrating
+7 | 16 | 10 | differentiation-rules, numerical-methods | Turning point found by iteration
+8 | 20 | 6 | integration, polynomials | Finding a cubic from its derivative
+9 | 24 | 6 | exponentials-logs | Exponential cooling
+10 | 26 | 8 | compound-angles, trig-equations | Triple-angle identity and an equation
+11 | 30 | 7 | functions-modulus | Modulus graph and a range of gradients
+12 | 34 | 11 | parametric, integration-methods | Area under a parametric curve, as a dam
+13 | 38 | 6 | differentiation-rules, exponentials-logs | Showing a log function is increasing
+14 | 42 | 7 | circles, quadratics | When a line touches a circle
+15 | 0 | 8 | sequences-series | Proof of the geometric series formula, and finding the ratio
+16 | 0 | 4 | proof | Proof about square numbers
+@@ 2020 31 | Autumn 2020 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_31_que_20201020.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_31_msc_20201217.pdf
+1 | 2 | 8 | probability, conditional-probability | Venn diagram, independence and conditional probability
+2 | 4 | 7 | correlation-regression | Scatter diagram and a correlation test
+3 | 8 | 10 | data-measures | Box plots, mean, standard deviation and outliers
+4 | 12 | 10 | probability, sequences-series | Discrete distribution, with an arithmetic sequence
+5 | 16 | 15 | normal-distribution, hypothesis-tests | Normal probabilities, a test for a mean and a median
+@@ 2020 32 | Autumn 2020 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_32_que_20201020.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_32_msc_20201217.pdf
+1 | 2 | 9 | friction | Particle at rest on a rough slope
+2 | 6 | 8 | vector-motion | Constant acceleration with vectors
+3 | 8 | 12 | vector-motion | Calculus with position vectors
+4 | 12 | 10 | moments, friction | Ladder against a smooth rail
+5 | 16 | 11 | projectiles | Projectile from a cliff, and a better model
+@@ 2019 1 | June 2019 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_01_que_20190606.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_01_rms_20190815.pdf
+1 | 2 | 3 | polynomials | Factor theorem with an unknown coefficient
+2 | 4 | 5 | radians, trig-equations | Number of roots of a cosine equation, and small angles
+3 | 6 | 5 | differentiation-rules | Differentiating a fraction, and the sign of the gradient
+4 | 8 | 6 | binomial-general | Binomial expansion used to estimate a root
+5 | 10 | 10 | quadratics, graphs-transformations | Completing the square, sketching and transformations
+6 | 14 | 8 | trig-equations | Equations with sin and tan
+7 | 18 | 7 | exponentials-logs | Value of a car, and how reliable the model is
+8 | 22 | 10 | integration | Equal areas under a cubic
+9 | 26 | 5 | exponentials-logs | Laws of logarithms
+10 | 28 | 6 | proof | Divisibility proof, and when an inequality is true
+11 | 30 | 7 | sequences-series | Model for running a race
+12 | 34 | 10 | differentiation-rules | Turning points in a model of a bouncing ball
+13 | 38 | 11 | integration-methods, partial-fractions | Curve with asymptotes, and an area with logs
+14 | 42 | 7 | implicit-parametric, radians | Gradient, and a small-angle approximation
+@@ 2019 2 | June 2019 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_02_que_20190613.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_02_rms_20190815.pdf
+1 | 2 | 3 | indices-surds | Combining powers
+2 | 4 | 4 | numerical-methods | Distance from speeds using areas
+3 | 6 | 3 | radians | Correcting a student’s sector area
+4 | 8 | 6 | parametric, circles | Where a parametric curve meets a circle
+5 | 10 | 3 | integration | A limit of a sum
+6 | 12 | 10 | functions-modulus | Function in two pieces: composite, inverse and solutions
+7 | 16 | 7 | straight-lines | Linear cost model and profit
+8 | 20 | 6 | sequences-series, exponentials-logs | Sum to infinity, and a sum of logs
+9 | 24 | 9 | exponentials-logs | Stopping distance from a log graph
+10 | 28 | 6 | vectors | Ratio in a triangle
+11 | 32 | 11 | numerical-methods, differentiation-rules | Turning point, and how an iteration behaves
+12 | 36 | 7 | trig-identities, trig-equations | Proving an identity and solving an equation
+13 | 40 | 10 | differentiation | Least surface area of a tank
+14 | 44 | 15 | differential-equations, integration-methods | Substitution, then a model for a tree’s height
+@@ 2019 31 | June 2019 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_31_que_20190615.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_31_rms_20190815.pdf
+1 | 0 | 8 | conditional-probability | Tree diagram for coloured counters
+2 | 0 | 11 | data-measures, sampling-data | Box plots, percentiles and the large data set
+3 | 0 | 9 | correlation-regression | Correlation test and a power model
+4 | 0 | 9 | binomial-distribution, sampling-data | Binomial model for cloud cover
+5 | 0 | 13 | normal-distribution, hypothesis-tests | Normal approximation and a test for a mean
+@@ 2019 32 | June 2019 | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_32_que_20190615.pdf | https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9MA0_32_rms_20190815.pdf
+1 | 0 | 6 | vector-motion | Calculus with position and velocity vectors
+2 | 0 | 8 | vector-motion | Constant acceleration with vectors
+3 | 0 | 12 | connected-particles, friction | Two blocks and a pulley on a rough slope
+4 | 0 | 11 | moments, friction | Ladder in equilibrium
+5 | 0 | 13 | projectiles | Two balls in flight, and limitations of the model

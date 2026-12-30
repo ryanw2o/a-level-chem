@@ -9,12 +9,15 @@ import { tools, dataPage } from './lib/pages.mjs';
 import { labs } from './lib/labs.mjs';
 import { howHtml } from './lib/labs-how.mjs';
 import { GAME } from './lib/game.mjs';
-import { addSimple, labSimple } from './lib/simple.mjs';
+import { makeSimple } from './lib/simple.mjs';
+import { CHEM, MATHS } from './lib/subjects.mjs';
+import { buildMaths } from './lib/maths-site.mjs';
 import { loadPapers, topicList } from './lib/papers.mjs';
 
 const OUT = 'dist';
 const SYNC = process.env.SYNC_PROJECT || cfg.sync; // Firebase project ID for sync codes, or '' for none
 const SITE = (process.env.SITE_URL || cfg.url).replace(/\/$/, '');
+const { addSimple, labSimple } = makeSimple('content/simple/', ['bridge', 'physical', 'inorganic', 'organic', 'labs']);
 fs.rmSync(OUT, { recursive: true, force: true });
 for (const d of ['t', 'assets', 'data', 'assets/fonts']) fs.mkdirSync(`${OUT}/${d}`, { recursive: true });
 
@@ -35,52 +38,58 @@ for (const t of topics) {
 const papers = loadPapers(id => byId[id]);
 const v = Date.now().toString(36);
 
-const NAV = [['topics.html', 'Topics'], ['bridging.html', 'Bridging'], ['flashcards.html', 'Flashcards'], ['practice.html', 'Tests'], ['labs.html', 'Labs'], ['tools.html', 'Tools']];
 const icon = {
+  save: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 11a3.8 3.8 0 0 1-.5 7.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
   search: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   theme: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>',
 };
-function page({ file, title, desc, body, sec = '', depth = 0, scripts = [], nav = '', cls = '' }) {
-  const r = depth ? '../' : '';
-  const full = title ? `${title} | ${cfg.name}` : `${cfg.name}: ${cfg.tagline}`;
+const SAME = ['index.html', 'topics.html', 'bridging.html', 'flashcards.html', 'practice.html', 'labs.html', 'tools.html', 'progress.html', 'about.html']; // pages that both subjects have
+function page({ sub = CHEM, file, title, desc, body, sec = '', depth = 0, scripts = [], nav = '', cls = '' }) {
+  const r = depth ? '../' : '', a = r + (sub.dir ? '../' : ''); // r: top of this subject, a: top of the site
+  const other = sub === CHEM ? MATHS : CHEM, twin = SAME.includes(file) ? file : 'index.html', sw = s => `<a href="${s === sub ? r + 'index.html' : a + other.dir + twin}"${s === sub ? ' aria-current="true"' : ''}>${s.name}</a>`;
+  const full = title ? `${title} | ${cfg.name}` : `${cfg.name}: ${sub.tagline}`;
   const html = `<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(full)}</title><meta name="description" content="${esc(desc)}">
-<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website">${SITE ? `<link rel="canonical" href="${SITE}/${file === 'index.html' ? '' : file}">` : ''}
-<meta name="color-scheme" content="light dark"><link rel="icon" href="${r}assets/icon.svg" type="image/svg+xml">
-<link rel="preload" href="${r}assets/fonts/next.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${r}assets/katex.css?${v}"><link rel="stylesheet" href="${r}assets/site.css?${v}">
+<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website">${SITE ? `<link rel="canonical" href="${SITE}/${sub.dir}${file === 'index.html' ? '' : file}">` : ''}
+<meta name="color-scheme" content="light dark"><link rel="icon" href="${a}assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="${a}assets/fonts/next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${a}assets/katex.css?${v}"><link rel="stylesheet" href="${a}assets/site.css?${v}">
 <script>try{var t=localStorage.getItem('titre-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head>
-<body class="${[sec && 's-' + sec, cls].filter(Boolean).join(' ')}" data-root="${r}"><a class="skip" href="#main">Skip to content</a>
+<body class="${[sub.cls, sec && 's-' + sec, cls].filter(Boolean).join(' ')}" data-root="${r}" data-assets="${a}"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><a class="brand" href="${r}index.html"><svg viewBox="0 0 20 28" width="17" height="24" aria-hidden="true"><path d="M4 1h12M6 1v19a4 4 0 0 0 8 0V1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 12h6v8a3 3 0 0 1-6 0z" fill="var(--manganate)"/></svg>${cfg.name}</a>
-<nav aria-label="Main">${NAV.map(([h, n]) => `<a href="${r}${h}"${nav === h ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
+<div class="sw" role="group" aria-label="Subject">${sw(CHEM)}${sw(MATHS)}</div><a class="sv" id="save-b" href="${r}progress.html"${file === 'progress.html' ? ' aria-current="page"' : ''}>${icon.save}<span>Save</span></a>
+<nav aria-label="Main">${sub.nav.map(([h, n]) => `<a href="${r}${h}"${nav === h ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
 <div class="top-r"><button class="ib" id="search-b" aria-label="Search">${icon.search}</button><button class="ib" id="theme-b" aria-label="Switch between light and dark">${icon.theme}</button></div></div></header>
 <main id="main">${body}</main>
-<footer class="foot"><div class="wrap"><p><a href="${r}progress.html">Your progress</a> <a href="${r}practicals.html">Required practicals</a> <a href="${r}data.html">Data and formulae</a> <a href="${r}about.html">About this site</a></p>
-<p>An independent study site for AQA A-Level Chemistry (7405). It isn't made, checked or endorsed by AQA. Practice questions are original, and past papers open on AQA’s own website.</p></div></footer>
-<dialog id="search" aria-label="Search"><form method="dialog"><input type="search" id="search-i" placeholder="Search topics, reactions, definitions" autocomplete="off" aria-label="Search"><button class="btn quiet">Close</button></form><div id="search-r" role="list"></div></dialog>
-<script src="${r}data/db.js?${v}" defer></script><script src="${r}assets/app.js?${v}" defer></script>${SYNC ? `<script src="${r}assets/sync.js?${v}" defer></script>` : ''}${scripts.map(s => `<script src="${r}assets/${s}?${v}" defer></script>`).join('')}</body></html>`;
-  fs.writeFileSync(`${OUT}/${file}`, html);
+<footer class="foot"><div class="wrap"><p><a href="${r}progress.html">Your progress</a> ${sub.foot.map(([h, n]) => `<a href="${r}${h}">${n}</a>`).join(' ')} <a href="${r}about.html">About this site</a></p>
+<p>${sub.note}</p></div></footer>
+<dialog id="search" aria-label="Search"><form method="dialog"><input type="search" id="search-i" placeholder="${sub.search}" autocomplete="off" aria-label="Search"><button class="btn quiet">Close</button></form><div id="search-r" role="list"></div></dialog>
+${sub.dir ? `<script src="${a}assets/katex.min.js?${v}" defer></script><script src="${a}assets/maths/mexpr.js?${v}" defer></script>` : ''}<script src="${r}data/db.js?${v}" defer></script><script src="${a}assets/app.js?${v}" defer></script>${SYNC ? `<script src="${a}assets/sync.js?${v}" defer></script>` : ''}${scripts.map(s => `<script src="${a}assets/${s}?${v}" defer></script>`).join('')}</body></html>`;
+  fs.writeFileSync(`${OUT}/${sub.dir}${file}`, html);
 }
 
 /* ---- topic pages ---- */
-const meta = t => t.sec === 'bridge' ? t.ref : `AQA ${t.ref}`;
+function topicPages({ sub, SEC, topics, papers, addSimple }) {
+const meta = t => t.sec === 'bridge' ? t.ref : `${sub.board} ${t.ref}`;
 for (const t of topics) {
   const list = topics.filter(x => x.sec === t.sec), i = topics.indexOf(t), prev = topics[i - 1], next = topics[i + 1];
   const side = `<nav class="side" aria-label="${SEC.find(s => s.id === t.sec).long}"><p>${SEC.find(s => s.id === t.sec).long}</p><ol>${list.map(x => `<li><a href="${x.id}.html"${x === t ? ' aria-current="page"' : ''} data-prog="${x.id}">${esc(x.short || x.title)}</a></li>`).join('')}</ol></nav>`;
   const marks = t.questions.reduce((s, q) => s + q.n, 0);
   const body = `<div class="wrap lay">${side}<article class="topic" data-topic="${t.id}">
 <header class="th"><p class="ref">${esc(meta(t))}${t.sec === 'bridge' ? '' : ` <span>${t.level}</span> <span>Paper${t.papers.length > 1 ? 's' : ''} ${t.papers.join(', ')}</span>`}</p><h1>${esc(t.title)}</h1><p class="lead">${esc(t.blurb)}</p>
-${t.needs.length ? `<p class="need"><strong>Took Combined Science?</strong> Read first: ${t.needs.map(n => `<a href="${n.id}.html">${esc(n.short || n.title)}</a>`).join(', ')}</p>` : ''}</header>
+${t.needs.length ? `<p class="need"><strong>${sub.needs}</strong> Read first: ${t.needs.map(n => `<a href="${n.id}.html">${esc(n.short || n.title)}</a>`).join(', ')}</p>` : ''}</header>
 <div class="tabs" role="tablist"><button role="tab" id="tab-learn" aria-controls="p-learn" aria-selected="true">Lesson</button><button role="tab" id="tab-cards" aria-controls="p-cards" aria-selected="false" tabindex="-1">Flashcards <span>${t.cards.length}</span></button><button role="tab" id="tab-quiz" aria-controls="p-quiz" aria-selected="false" tabindex="-1">Questions <span>${marks} marks</span></button></div>
 <section id="p-learn" role="tabpanel" aria-labelledby="tab-learn"><details class="toc"><summary>On this page</summary><ul>${t.toc.map(([id, h]) => `<li><a href="#${id}">${h}</a></li>`).join('')}</ul></details><p class="ez-t">Not making sense? Press <strong>Explain it simply</strong> under any heading. <button class="btn quiet" id="ez-all" hidden>Open them all</button></p><div class="prose">${addSimple(t)}</div>
 <div class="done"><button class="btn" id="mark-read">Mark lesson as done</button><button class="btn quiet" data-go="cards">Try the flashcards</button></div>
 ${t.leads.length ? `<p class="need">This helps you with: ${t.leads.map(n => `<a href="${n.id}.html">${esc(n.title)}</a>`).join(', ')}</p>` : ''}</section>
 <section id="p-cards" role="tabpanel" aria-labelledby="tab-cards" hidden><div id="deck"></div></section>
-<section id="p-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden><div id="quiz"></div>${topicList(papers, t.id)}</section>
+<section id="p-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden><div id="quiz"></div>${topicList(papers, t.id, sub.owner)}</section>
 <nav class="pn" aria-label="Previous and next topic">${prev ? `<a href="${prev.id}.html"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="${next.id}.html" class="nx"><span>Next</span>${esc(next.title)}</a>` : ''}</nav></article></div>`;
-  page({ file: `t/${t.id}.html`, title: t.title, desc: `${t.blurb} Lesson, flashcards and exam-style questions for AQA A-Level Chemistry.`, body, sec: t.sec, depth: 1, nav: t.sec === 'bridge' ? 'bridging.html' : 'topics.html' });
+  page({ sub, file: `t/${t.id}.html`, title: t.title, desc: `${t.blurb} Lesson, flashcards and exam-style questions for ${sub.tagline}.`, body, sec: t.sec, depth: 1, scripts: t.html.includes('class="dv"') ? ['maths/scenes.js', 'maths/derive.js'] : [], nav: t.sec === 'bridge' ? 'bridging.html' : 'topics.html' });
 }
+}
+topicPages({ sub: CHEM, SEC, topics, papers, addSimple });
 
 /* ---- index pages ---- */
 const row = t => `<li><a class="row" href="t/${t.id}.html"><span class="r-ref">${t.sec === 'bridge' ? '' : t.ref}</span><span class="r-t"><strong>${esc(t.title)}</strong><span>${esc(t.blurb)}</span></span><span class="r-p" data-bar="${t.id}"></span></a></li>`;
@@ -134,22 +143,29 @@ page({ file: 'about.html', title: 'About this site', desc: `About ${cfg.name}.`,
 fs.writeFileSync(`${OUT}/404.html`, `<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Page not found | ${cfg.name}</title><style>body{font:18px/1.5 system-ui;max-width:34rem;margin:15vh auto;padding:0 1.5rem;color:#14222b;background:#f6f8f8}a{color:#7a2a86}@media(prefers-color-scheme:dark){body{color:#e6edee;background:#10191e}a{color:#d99be3}}</style><h1>That page isn't here</h1><p>The link may be old or mistyped. <a id="h" href="./">Go to the home page</a> and search from there.</p><script>var p=location.pathname.split('/');if(/github\\.io$/.test(location.hostname))document.getElementById('h').href='/'+p[1]+'/';else document.getElementById('h').href='/'</script></html>`);
 
 /* ---- data ---- */
-const db = { topics: topics.map(t => ({ id: t.id, t: t.title, s: t.short || t.title, sec: t.sec, y: t.level, p: t.papers, ref: t.ref, c: t.cards, q: t.questions })), secs: SEC.map(({ id, name, long }) => ({ id, name, long })), papers };
+const dbFor = ({ SEC, topics, papers, extra }) => ({ topics: topics.map(t => ({ id: t.id, t: t.title, s: t.short || t.title, sec: t.sec, y: t.level, p: t.papers, ref: t.ref, c: t.cards, q: t.questions })), secs: SEC.map(({ id, name, long }) => ({ id, name, long })), papers, ...extra });
+const syncJs = SYNC ? ';window.SYNC=' + JSON.stringify({ project: SYNC, host: process.env.SYNC_HOST || 'https://firestore.googleapis.com' }) : '';
 for (const f of ['pdf.min.mjs', 'pdf.worker.min.mjs']) fs.copyFileSync(`node_modules/pdfjs-dist/legacy/build/${f}`, `${OUT}/assets/${f}`);
-fs.writeFileSync(`${OUT}/data/db.js`, 'window.DB=' + JSON.stringify(db) + (SYNC ? ';window.SYNC=' + JSON.stringify({ project: SYNC, host: process.env.SYNC_HOST || 'https://firestore.googleapis.com' }) : ''));
-const idx = topics.flatMap(t => {
+fs.writeFileSync(`${OUT}/data/db.js`, 'window.DB=' + JSON.stringify(dbFor({ SEC, topics, papers })) + syncJs);
+// KaTeX nests spans, so count them to take a whole formula out
+const noTex = h => { for (let i; (i = h.indexOf('<span class="katex">')) >= 0;) { let d = 0, j = i; const re = /<(\/?)span/g; re.lastIndex = i; for (let m; (m = re.exec(h));) { d += m[1] ? -1 : 1; if (!d) { j = h.indexOf('>', m.index) + 1; break; } } h = h.slice(0, i) + ' ' + h.slice(j); } return h; };
+const topicIdx = topics => topics.flatMap(t => {
   const parts = t.html.split(/(?=<h2 id=")/);
-  const txt = h => h.replace(/<span class="katex">.*?<\/span><\/span><\/span>/g, ' ').replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<annotation[\s\S]*?<\/annotation>/g, ' ').replace(/<(sub|sup|\/sub|\/sup|strong|\/strong|em|\/em|span[^>]*|\/span)>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
-  return parts.map(p => { const m = p.match(/^<h2 id="([^"]+)">(.*?)<\/h2>/); return { u: `t/${t.id}.html${m ? '#' + m[1] : ''}`, t: t.title, h: m ? txt(m[2]) : '', x: txt(p.replace(/^<h2.*?<\/h2>/, '')) }; });
-}).concat(tools.map(t => ({ u: t.file, t: t.title, h: '', x: t.desc })), labs.map(l => ({ u: l.file, t: `Lab: ${l.title}`, h: '', x: `required practical ${l.n} ${l.desc}` })), pracs.map(p => ({ u: `practicals.html#rp${p.n}`, t: `Required practical ${p.n}`, h: '', x: p.h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') })), [{ u: 'data.html', t: 'Data and formulae', h: '', x: 'constants gas constant avogadro infrared nmr chemical shift formula colours' }]);
+  const txt = h => noTex(h).replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<annotation[\s\S]*?<\/annotation>/g, ' ').replace(/<(sub|sup|\/sub|\/sup|strong|\/strong|em|\/em|span[^>]*|\/span)>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').replace(/( [:;,.])+(?= |$)/g, ' …').trim();
+  return parts.map(p => { const m = p.match(/^<h2 id="([^"]+)">([\s\S]*?)<\/h2>/); return { u: `t/${t.id}.html${m ? '#' + m[1] : ''}`, t: t.title, h: m ? txt(m[2]) : '', x: txt(p.replace(/^<h2.*?<\/h2>/, '')) }; });
+});
+const idx = topicIdx(topics).concat(tools.map(t => ({ u: t.file, t: t.title, h: '', x: t.desc })), labs.map(l => ({ u: l.file, t: `Lab: ${l.title}`, h: '', x: `required practical ${l.n} ${l.desc}` })), pracs.map(p => ({ u: `practicals.html#rp${p.n}`, t: `Required practical ${p.n}`, h: '', x: p.h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') })), [{ u: 'data.html', t: 'Data and formulae', h: '', x: 'constants gas constant avogadro infrared nmr chemical shift formula colours' }]);
 fs.writeFileSync(`${OUT}/data/search.js`, 'window.IDX=' + JSON.stringify(idx));
 fs.writeFileSync(`${OUT}/data/mech.js`, 'window.MECH=' + JSON.stringify(MECH.map(m => ({ id: m.id, t: m.t, type: m.type, topic: m.topic, eq: inline(m.eq), cond: inline(m.cond), pre: m.pre ? inline(m.pre) : '', steps: m.steps.map(s => ({ svg: s.svg, cap: inline(s.cap) })) }))));
 
 fs.writeFileSync(`${OUT}/data/game.js`, 'window.GAME=' + JSON.stringify(GAME));
 
+/* ---- maths ---- */
+buildMaths({ OUT, SYNC, syncJs, page, topicPages, dbFor, topicIdx, uid, chemIds: topics.map(t => t.id) });
+
 /* ---- assets ---- */
-for (const f of fs.readdirSync('src')) fs.copyFileSync(`src/${f}`, `${OUT}/assets/${f}`);
-const K = 'node_modules/katex/dist';
+fs.cpSync('src', `${OUT}/assets`, { recursive: true });
+const K = 'node_modules/katex/dist'; fs.copyFileSync(`${K}/katex.min.js`, `${OUT}/assets/katex.min.js`);
 fs.writeFileSync(`${OUT}/assets/katex.css`, fs.readFileSync(`${K}/katex.min.css`, 'utf8').replace(/,url\([^)]*\.(woff|ttf)\) format\("[^"]+"\)/g, ''));
 for (const f of fs.readdirSync(`${K}/fonts`).filter(f => f.endsWith('.woff2'))) fs.copyFileSync(`${K}/fonts/${f}`, `${OUT}/assets/fonts/${f}`);
 const A = 'node_modules/@fontsource-variable/atkinson-hyperlegible-';
@@ -158,7 +174,7 @@ const FN = { next: 'next/files/atkinson-hyperlegible-next-latin-wght-normal', 'n
 for (const [k, f] of Object.entries(FN)) fs.copyFileSync(A + f + '.woff2', `${OUT}/assets/fonts/${k}.woff2`);
 fs.writeFileSync(`${OUT}/.nojekyll`, '');
 if (SITE) {
-  const pages = fs.readdirSync(OUT).filter(f => f.endsWith('.html') && f !== '404.html').concat(topics.map(t => `t/${t.id}.html`));
-  fs.writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages.map(p => `<url><loc>${SITE}/${p === 'index.html' ? '' : p}</loc></url>`).join('')}</urlset>`);
+  const pages = ['', 't/', 'maths/', 'maths/t/'].flatMap(d => fs.readdirSync(`${OUT}/${d}`).filter(f => f.endsWith('.html') && f !== '404.html').map(f => d + f));
+  fs.writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages.map(p => `<url><loc>${SITE}/${p.replace(/(^|\/)index\.html$/, '$1')}</loc></url>`).join('')}</urlset>`);
 }
 console.log(`Built ${topics.length} topics, ${count.c} cards, ${count.q} questions (${topics.reduce((s, t) => s + t.questions.reduce((a, q) => a + q.n, 0), 0)} marks)`);

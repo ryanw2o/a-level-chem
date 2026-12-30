@@ -1,0 +1,82 @@
+## Formulae you have to remember
+None of these are in the exam booklet.
+
+### Algebra
+- Quadratic formula: $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$
+- Index laws: $a^m\times a^n=a^{m+n}$, $a^m\div a^n=a^{m-n}$, $(a^m)^n=a^{mn}$
+- Log laws: $\log x+\log y=\log(xy)$, $\log x-\log y=\log\frac xy$, $k\log x=\log(x^k)$
+- $x=a^n\iff n=\log_ax$
+
+### Coordinate geometry
+- Line: $y-y_1=m(x-x_1)$. Perpendicular gradients: $m_1m_2=-1$
+- Circle: $(x-a)^2+(y-b)^2=r^2$
+
+### Sequences
+- Arithmetic: $u_n=a+(n-1)d$
+- Geometric: $u_n=ar^{n-1}$
+
+### Trigonometry
+- Sine rule: $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}$
+- Cosine rule: $a^2=b^2+c^2-2bc\cos A$. Area: $\tfrac12ab\sin C$
+- $\sin^2A+\cos^2A=1$, $\sec^2A=1+\tan^2A$, $\operatorname{cosec}^2A=1+\cot^2A$
+- $\sin2A=2\sin A\cos A$, $\cos2A=\cos^2A-\sin^2A$, $\tan2A=\dfrac{2\tan A}{1-\tan^2A}$
+- Arc: $s=r\theta$. Sector: $A=\tfrac12r^2\theta$
+
+| Angle | 0 | $\frac\pi6$ | $\frac\pi4$ | $\frac\pi3$ | $\frac\pi2$ |
+|---|---|---|---|---|---|
+| sin | 0 | $\frac12$ | $\frac{\sqrt2}{2}$ | $\frac{\sqrt3}{2}$ | 1 |
+| cos | 1 | $\frac{\sqrt3}{2}$ | $\frac{\sqrt2}{2}$ | $\frac12$ | 0 |
+| tan | 0 | $\frac{\sqrt3}{3}$ | 1 | $\sqrt3$ | none |
+
+### Calculus
+| Function | Derivative | Function | Integral, add $c$ |
+|---|---|---|---|
+| $x^n$ | $nx^{n-1}$ | $x^n$ | $\frac{x^{n+1}}{n+1}$, $n\ne-1$ |
+| $\sin kx$ | $k\cos kx$ | $\cos kx$ | $\frac1k\sin kx$ |
+| $\cos kx$ | $-k\sin kx$ | $\sin kx$ | $-\frac1k\cos kx$ |
+| $e^{kx}$ | $ke^{kx}$ | $e^{kx}$ | $\frac1ke^{kx}$ |
+| $\ln x$ | $\frac1x$ | $\frac1x$ | $\ln\lvert x\rvert$ |
+
+- Product rule: $\dfrac{d}{dx}(uv)=u\dfrac{dv}{dx}+v\dfrac{du}{dx}$
+- Chain rule: $\dfrac{dy}{dx}=\dfrac{dy}{du}\times\dfrac{du}{dx}$
+- $\displaystyle\int\frac{f'(x)}{f(x)}\,dx=\ln\lvert f(x)\rvert+c$
+
+### Vectors
+- $\lvert x\mathbf i+y\mathbf j+z\mathbf k\rvert=\sqrt{x^2+y^2+z^2}$
+
+### Statistics
+- Mean: $\bar x=\dfrac{\sum x}{n}$ or $\dfrac{\sum fx}{\sum f}$
+- $z=\dfrac{x-\mu}{\sigma}$
+
+### Mechanics
+- Weight: $W=mg$. Newton's second law: $F=ma$
+- Friction: $F\le\mu R$. Moment: force × perpendicular distance
+- $v=\dfrac{dr}{dt}$, $a=\dfrac{dv}{dt}$
+
+## Formulae in the booklet
+You get these in the exam. Know what they look like so that you can find them quickly.
+
+### Pure
+- Arithmetic sum: $S_n=\tfrac12n(a+l)=\tfrac12n\big[2a+(n-1)d\big]$
+- Geometric sum: $S_n=\dfrac{a(1-r^n)}{1-r}$, and $S_\infty=\dfrac{a}{1-r}$ for $\lvert r\rvert<1$
+- Binomial expansions of $(a+b)^n$ and $(1+x)^n$
+- $\sin(A\pm B)$, $\cos(A\pm B)$, $\tan(A\pm B)$
+- Small angles: $\sin\theta\approx\theta$, $\cos\theta\approx1-\frac{\theta^2}{2}$, $\tan\theta\approx\theta$
+- First principles: $f'(x)=\displaystyle\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$
+- Quotient rule: $\dfrac{f'(x)g(x)-f(x)g'(x)}{(g(x))^2}$
+- Derivatives of $\tan kx$, $\sec kx$, $\cot kx$ and $\operatorname{cosec}kx$
+- Integration by parts: $\displaystyle\int u\frac{dv}{dx}\,dx=uv-\int v\frac{du}{dx}\,dx$
+- Trapezium rule and Newton–Raphson
+- Surface area of a sphere and of a cone
+
+### Statistics
+- $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ and $P(A\cap B)=P(A)P(B\mid A)$
+- Standard deviation from $\sum x^2$, and the interquartile range
+- Binomial probabilities, mean and variance
+- The distribution of the sample mean, $\bar X\sim N\left(\mu,\frac{\sigma^2}{n}\right)$
+- Tables of critical values for $r$, and percentage points of the Normal distribution
+
+### Mechanics
+- The five suvat equations
+
+You can download [the real booklet from Pearson](https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/mathematics-2017.html).

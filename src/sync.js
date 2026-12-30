@@ -45,9 +45,11 @@
     return running = pass(code).then(() => { last = Date.now(); tell('Synced just now.'); }, () => { dirty = true; tell('Couldn’t sync. Your progress is safe on this device, and it will try again.'); later(60000); }).finally(() => { running = null; if (dirty && !timerSet) later(1000); });
   }
   const later = ms => { clearTimeout(timer); timerSet = true; timer = setTimeout(() => { timerSet = false; sync(); }, ms); };
-  const remember = c => { code = c; try { c ? localStorage.setItem(KEY, c) : localStorage.removeItem(KEY); } catch { /* lasts for this page only */ } };
+  const remember = c => { code = c; badge(); try { c ? localStorage.setItem(KEY, c) : localStorage.removeItem(KEY); } catch { /* lasts for this page only */ } };
   const net = f => async (...a) => { try { await f(...a); last = Date.now(); tell('Synced just now.'); } catch (e) { throw e.plain ? e : say('Couldn’t connect. Check your internet connection and try again.'); } };
 
+  // The button beside the subject switch says whether this device has a code
+  const badge = () => { const b = document.getElementById('save-b'); if (!b) return; b.classList.toggle('on', !!code); b.querySelector('span').textContent = code ? 'Saved' : 'Save'; b.setAttribute('aria-label', code ? 'Saving to your code. See your code and progress' : 'Save your progress with a code'); };
   App.sync = {
     get code() { return code; }, get status() { return status; },
     // With no argument it makes a random code. Otherwise it uses the one the person chose, unless it's taken.
@@ -58,7 +60,7 @@
         c = tidy(typed);
         if (c.length < 8) throw say('Use at least 8 letters or numbers.');
         if (c.length > 40) throw say('That’s too long. Use 40 letters or numbers at most.');
-        if (new Set(c).size < 4 || /^(0?123456789?0?|ABCDEFGH.*|PASSWORD\d*|CHEMISTRY\d*|QWERTY.*)$/.test(c)) throw say('That one is too easy to guess. Try a few unrelated words.');
+        if (new Set(c).size < 4 || /^(0?123456789?0?|ABCDEFGH.*|PASSWORD\d*|CHEMISTRY\d*|MATHS*\d*|MATHEMATICS\d*|QWERTY.*)$/.test(c)) throw say('That one is too easy to guess. Try a few unrelated words.');
         if (await read(c)) throw say('That code can’t be used. Choose a different one.');
       }
       await pass(c); remember(c);
@@ -79,5 +81,5 @@
     else if (Date.now() - last > 20000) sync();
   });
   addEventListener('online', () => sync());
-  sync();
+  badge(); sync();
 })();
