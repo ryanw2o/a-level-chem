@@ -13,6 +13,7 @@ import { makeSimple } from './lib/simple.mjs';
 import { CHEM, MATHS } from './lib/subjects.mjs';
 import { buildMaths } from './lib/maths-site.mjs';
 import { loadPapers, topicList } from './lib/papers.mjs';
+import { extraPages, revise, reviseIdx } from './lib/extras.mjs';
 
 const OUT = 'dist';
 const SYNC = process.env.SYNC_PROJECT || cfg.sync; // Firebase project ID for sync codes, or '' for none
@@ -36,14 +37,16 @@ for (const t of topics) {
   t.papers = (t.papers || '').split(',').map(s => s.trim()).filter(Boolean);
 }
 const papers = loadPapers(id => byId[id]);
-const v = Date.now().toString(36);
+// The version in every asset's address. It changes when anything that makes the site changes.
+const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(`${d}/${e.name}`) : `${d}/${e.name}`).sort(), hash = (...b) => { const h = crypto.createHash('sha1'); b.forEach(x => h.update(x)); return h.digest('hex').slice(0, 10); };
+const v = hash(process.env.SYNC_HOST || '', ...['src', 'lib', 'content'].flatMap(walk).concat('build.mjs', 'site.config.mjs', 'package-lock.json').flatMap(f => [f, fs.readFileSync(f)]));
 
 const icon = {
   save: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 11a3.8 3.8 0 0 1-.5 7.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
   search: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   theme: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>',
 };
-const SAME = ['index.html', 'topics.html', 'bridging.html', 'flashcards.html', 'practice.html', 'labs.html', 'tools.html', 'progress.html', 'about.html']; // pages that both subjects have
+const SAME = ['index.html', 'topics.html', 'bridging.html', 'flashcards.html', 'practice.html', 'labs.html', 'tools.html', 'progress.html', 'about.html', 'plan.html', 'map.html', 'mistakes.html', 'clock.html', 'spot.html', 'offline.html']; // pages that both subjects have
 function page({ sub = CHEM, file, title, desc, body, sec = '', depth = 0, scripts = [], nav = '', cls = '' }) {
   const r = depth ? '../' : '', a = r + (sub.dir ? '../' : ''); // r: top of this subject, a: top of the site
   const other = sub === CHEM ? MATHS : CHEM, twin = SAME.includes(file) ? file : 'index.html', sw = s => `<a href="${s === sub ? r + 'index.html' : a + other.dir + twin}"${s === sub ? ' aria-current="true"' : ''}>${s.name}</a>`;
@@ -52,7 +55,7 @@ function page({ sub = CHEM, file, title, desc, body, sec = '', depth = 0, script
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(full)}</title><meta name="description" content="${esc(desc)}">
 <meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website">${SITE ? `<link rel="canonical" href="${SITE}/${sub.dir}${file === 'index.html' ? '' : file}">` : ''}
-<meta name="color-scheme" content="light dark"><link rel="icon" href="${a}assets/icon.svg" type="image/svg+xml">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="${a}assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="${a}manifest.webmanifest"><link rel="apple-touch-icon" href="${a}assets/icon-180.png"><meta name="theme-color" content="#f4f7f7" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#10191e" media="(prefers-color-scheme:dark)">
 <link rel="preload" href="${a}assets/fonts/next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${a}assets/katex.css?${v}"><link rel="stylesheet" href="${a}assets/site.css?${v}">
 <script>try{var t=localStorage.getItem('titre-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head>
@@ -62,7 +65,7 @@ function page({ sub = CHEM, file, title, desc, body, sec = '', depth = 0, script
 <nav aria-label="Main">${sub.nav.map(([h, n]) => `<a href="${r}${h}"${nav === h ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
 <div class="top-r"><button class="ib" id="search-b" aria-label="Search">${icon.search}</button><button class="ib" id="theme-b" aria-label="Switch between light and dark">${icon.theme}</button></div></div></header>
 <main id="main">${body}</main>
-<footer class="foot"><div class="wrap"><p><a href="${r}progress.html">Your progress</a> ${sub.foot.map(([h, n]) => `<a href="${r}${h}">${n}</a>`).join(' ')} <a href="${r}about.html">About this site</a></p>
+<footer class="foot"><div class="wrap"><p><a href="${r}progress.html">Your progress</a> ${sub.foot.map(([h, n]) => `<a href="${r}${h}">${n}</a>`).join(' ')} <a href="${r}offline.html">Use it offline</a> <a href="${r}about.html">About this site</a></p>
 <p>${sub.note}</p></div></footer>
 <dialog id="search" aria-label="Search"><form method="dialog"><input type="search" id="search-i" placeholder="${sub.search}" autocomplete="off" aria-label="Search"><button class="btn quiet">Close</button></form><div id="search-r" role="list"></div></dialog>
 ${sub.dir ? `<script src="${a}assets/katex.min.js?${v}" defer></script><script src="${a}assets/maths/mexpr.js?${v}" defer></script>` : ''}<script src="${r}data/db.js?${v}" defer></script><script src="${a}assets/app.js?${v}" defer></script>${SYNC ? `<script src="${a}assets/sync.js?${v}" defer></script>` : ''}${scripts.map(s => `<script src="${a}assets/${s}?${v}" defer></script>`).join('')}</body></html>`;
@@ -101,6 +104,7 @@ page({ file: 'index.html', title: '', desc: `Free AQA A-Level Chemistry lessons,
 <p class="cta"><a class="btn" href="topics.html">Browse topics</a><a class="btn quiet" href="bridging.html">I took Combined Science</a></p>
 <div class="rack" id="rack">${rack}</div><p class="cap" id="rack-c">Each tube is a topic. It fills as you finish the lesson, learn the flashcards and answer the questions.</p></section>
 <section class="wrap" id="today" hidden></section>
+${revise()}
 <section class="wrap split"><div class="s-bridge"><h2>Coming from Combined Higher?</h2><p>A-Level assumes some chemistry that only triple students were taught, such as titrations, percentage yield, fuel cells and esters. The ${topics.filter(t => t.sec === 'bridge').length} bridging lessons cover it.</p><p><a class="btn" href="bridging.html#check">Take the starting check</a></p></div>
 <div><h2>Preparing for an exam?</h2><p>Build a test from any mix of topics, or sit a timed paper with the same topics, marks and length as the real Paper 1, 2 or 3. You mark written answers against a mark scheme.</p><p><a class="btn" href="practice.html">Start a test</a></p></div></section>
 <section class="wrap"><h2>Do the practicals</h2><p>All 12 required practicals, as labs you can do on screen. Pick up the equipment, take your own readings, and earn stars and badges. <a href="labs.html">Go to the labs</a>.</p></section>
@@ -137,7 +141,7 @@ page({ file: 'about.html', title: 'About this site', desc: `About ${cfg.name}.`,
 <p>${cfg.name} is a free study site for students taking AQA A-Level Chemistry (7405) or AS Chemistry (7404). In a titration, the titre is the volume you measure to find something out.</p>
 <h2>How far to trust it</h2><p>The topics follow version 1.2 of the AQA specification, dated July 2026. The site is independent. It isn't made, checked or endorsed by AQA, and its lessons, questions and mark schemes were written with the help of AI. Use it alongside your teacher, your textbook and real past papers. If something here disagrees with your teacher or a mark scheme, trust them.</p>
 <p>You can get past papers, mark schemes and the full specification from <a href="https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405">AQA's A-Level Chemistry page</a>.</p>
-<h2>Privacy</h2><p>There are no accounts, adverts, cookies or tracking. Your progress is stored in your own browser${SYNC ? ', and it isn’t sent anywhere unless you create a sync code. If you do, your progress is also saved under that code in a Google Firebase database. It holds which lessons, flashcards and questions you’ve done and your scores, but not your name or email address. <b>Delete my progress</b> on the <a href="progress.html">progress page</a> clears it from there too' : ' and never sent anywhere'}. The company that hosts the site may keep standard server logs.</p>
+<h2>Privacy</h2><p>There are no accounts, adverts, cookies or tracking. Your progress is stored in your own browser${SYNC ? ', and it isn’t sent anywhere unless you create a sync code. If you do, your progress is also saved under that code in a Google Firebase database. It holds which lessons, flashcards and questions you’ve done, your scores and any exam dates you’ve entered, but not your name or email address. <b>Delete my progress</b> on the <a href="progress.html">progress page</a> clears it from there too' : ' and never sent anywhere'}. The company that hosts the site may keep standard server logs.</p>
 <p>Answers, drawings and photos you add to a past paper stay on your device. They aren’t synced, but your marks are.</p>
 <h2>Accessibility</h2><p>The typeface is Atkinson Hyperlegible Next, designed by the Braille Institute. It makes similar characters easy to tell apart, which helps with formulae such as Cl and CI. You can use the whole site with a keyboard. Diagrams have text descriptions.</p></div></div>` });
 fs.writeFileSync(`${OUT}/404.html`, `<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Page not found | ${cfg.name}</title><style>body{font:18px/1.5 system-ui;max-width:34rem;margin:15vh auto;padding:0 1.5rem;color:#14222b;background:#f6f8f8}a{color:#7a2a86}@media(prefers-color-scheme:dark){body{color:#e6edee;background:#10191e}a{color:#d99be3}}</style><h1>That page isn't here</h1><p>The link may be old or mistyped. <a id="h" href="./">Go to the home page</a> and search from there.</p><script>var p=location.pathname.split('/');if(/github\\.io$/.test(location.hostname))document.getElementById('h').href='/'+p[1]+'/';else document.getElementById('h').href='/'</script></html>`);
@@ -155,10 +159,12 @@ const topicIdx = topics => topics.flatMap(t => {
   return parts.map(p => { const m = p.match(/^<h2 id="([^"]+)">([\s\S]*?)<\/h2>/); return { u: `t/${t.id}.html${m ? '#' + m[1] : ''}`, t: t.title, h: m ? txt(m[2]) : '', x: txt(p.replace(/^<h2.*?<\/h2>/, '')) }; });
 });
 const idx = topicIdx(topics).concat(tools.map(t => ({ u: t.file, t: t.title, h: '', x: t.desc })), labs.map(l => ({ u: l.file, t: `Lab: ${l.title}`, h: '', x: `required practical ${l.n} ${l.desc}` })), pracs.map(p => ({ u: `practicals.html#rp${p.n}`, t: `Required practical ${p.n}`, h: '', x: p.h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') })), [{ u: 'data.html', t: 'Data and formulae', h: '', x: 'constants gas constant avogadro infrared nmr chemical shift formula colours' }]);
-fs.writeFileSync(`${OUT}/data/search.js`, 'window.IDX=' + JSON.stringify(idx));
+fs.writeFileSync(`${OUT}/data/search.js`, 'window.IDX=' + JSON.stringify(idx.concat(reviseIdx())));
 fs.writeFileSync(`${OUT}/data/mech.js`, 'window.MECH=' + JSON.stringify(MECH.map(m => ({ id: m.id, t: m.t, type: m.type, topic: m.topic, eq: inline(m.eq), cond: inline(m.cond), pre: m.pre ? inline(m.pre) : '', steps: m.steps.map(s => ({ svg: s.svg, cap: inline(s.cap) })) }))));
 
 fs.writeFileSync(`${OUT}/data/game.js`, 'window.GAME=' + JSON.stringify(GAME));
+
+const got = extraPages({ OUT, sub: CHEM, page, byId });
 
 /* ---- maths ---- */
 buildMaths({ OUT, SYNC, syncJs, page, topicPages, dbFor, topicIdx, uid, chemIds: topics.map(t => t.id) });
@@ -177,4 +183,10 @@ if (SITE) {
   const pages = ['', 't/', 'maths/', 'maths/t/'].flatMap(d => fs.readdirSync(`${OUT}/${d}`).filter(f => f.endsWith('.html') && f !== '404.html').map(f => d + f));
   fs.writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages.map(p => `<url><loc>${SITE}/${p.replace(/(^|\/)index\.html$/, '$1')}</loc></url>`).join('')}</urlset>`);
 }
-console.log(`Built ${topics.length} topics, ${count.c} cards, ${count.q} questions (${topics.reduce((s, t) => s + t.questions.reduce((a, q) => a + q.n, 0), 0)} marks)`);
+console.log(`Built ${topics.length} topics, ${count.c} cards, ${count.q} questions (${topics.reduce((s, t) => s + t.questions.reduce((a, q) => a + q.n, 0), 0)} marks), ${got.blitz} quick facts, ${got.spot} mistakes to find`);
+
+/* ---- home screen and offline ---- */
+fs.writeFileSync(`${OUT}/manifest.webmanifest`, JSON.stringify({ name: `${cfg.name}: A-Level Chemistry and Maths`, short_name: cfg.name, start_url: './index.html', scope: './', display: 'standalone', background_color: '#14222b', theme_color: '#14222b', lang: 'en-GB', icons: [{ src: 'assets/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'assets/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: 'assets/icon-mask.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }], shortcuts: [['Chemistry plan', 'plan.html'], ['Maths plan', 'maths/plan.html'], ['Flashcards: chemistry', 'flashcards.html'], ['Flashcards: maths', 'maths/flashcards.html']].map(([name, url]) => ({ name, url })) }));
+// Everything except the PDF reader, which only works with a paper from another site
+const keep = walk(OUT).map(f => f.slice(OUT.length + 1)).filter(f => !/^(404\.html|sitemap\.xml|\.nojekyll)$|\/pdf\.|sw\.js$|LICENSE/.test(f)).map(f => [f, hash(fs.readFileSync(`${OUT}/${f}`))]);
+fs.writeFileSync(`${OUT}/sw.js`, fs.readFileSync('src/sw.js', 'utf8').replace('__VER__', v).replace('__FILES__', JSON.stringify(keep)));

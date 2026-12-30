@@ -9,7 +9,7 @@
 
   /* ---- storage ---- */
   // S.m holds the time each item last changed and S.r the time of the last reset, so that two devices can be merged item by item.
-  const KEY = 'titre-v1', PARTS = ['read', 'cards', 'qs', 'know'], blank = () => ({ read: {}, cards: {}, qs: {}, know: {}, tests: [], m: {}, r: 0 });
+  const KEY = 'titre-v1', PARTS = ['read', 'cards', 'qs', 'know', 'miss', 'set'], blank = () => ({ read: {}, cards: {}, qs: {}, know: {}, miss: {}, set: {}, tests: [], m: {}, r: 0 });
   let S; try { S = { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { S = blank(); }
   const write = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private mode: progress lasts for this page only */ } };
   const flat = o => { const f = {}; for (const p of PARTS) for (const id in o[p]) f[p + ':' + id] = JSON.stringify(o[p][id]); return f; };
@@ -49,6 +49,15 @@
   };
   const DAY = 864e5, GAP = [0, 1, 3, 7, 16, 35];
   const due = (ids, now = Date.now()) => ids.filter(id => S.cards[id] && S.cards[id].d <= now);
+
+  /* ---- mistakes ---- */
+  // S.miss[question] is when a question that was wrong comes back. It leaves the list only when it's answered correctly after that.
+  // Getting it right straight away doesn't count, because the answer has just been on the screen.
+  const day = (n = 0) => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + n); return +d; };
+  const mark = (id, s, was) => { const old = was && was.d <= was.now ? undefined : was?.d; if (s < 1) S.miss[id] = day(3); else if (old) S.miss[id] = old; else delete S.miss[id]; };
+  const misses = () => { const ids = Object.keys(qIndex).filter(id => S.miss[id] || S.qs[id] < 1), now = Date.now(); return { due: ids.filter(id => (S.miss[id] || 0) <= now), later: ids.filter(id => S.miss[id] > now) }; };
+  // How secure a topic is, from the latest answer to each of its questions: 3 green, 2 amber, 1 red, 0 not enough answers yet
+  const conf = t => { let got = 0, all = 0, n = 0; for (const q of t.q) if (S.qs[q.id] != null) { got += Math.min(1, S.qs[q.id]) * q.n; all += q.n; n++; } const p = all ? got / all : 0; return { p, n, all, c: n < 3 || all < 4 ? 0 : p >= .8 ? 3 : p >= .5 ? 2 : 1 }; };
 
   /* ---- theme ---- */
   $('#theme-b').onclick = () => { const h = document.documentElement, dark = h.dataset.theme ? h.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches; h.dataset.theme = dark ? 'light' : 'dark'; try { localStorage.setItem('titre-theme', h.dataset.theme); } catch {} dispatchEvent(new Event('themechange')); };
@@ -106,10 +115,10 @@
   /* mode 'learn' marks each question at once. mode 'exam' marks everything at the end. */
   function quiz(host, qs, { mode = 'learn', mins = 0, title = '', onEnd, again, record = true } = {}) {
     let i = 0, ended = false, tick, endAt = mins ? Date.now() + mins * 6e4 : 0;
-    const st = qs.map(q => ({ o: q.k === 'm' ? shuffle(q.o.map((h, n) => ({ h, ok: n === 0 }))) : null, a: null, s: null, shown: false, pts: [] }));
+    const st = qs.map(q => ({ o: q.k === 'm' ? shuffle(q.o.map((h, n) => ({ h, ok: n === 0 }))) : null, a: null, s: null, shown: false, pts: [], was: S.miss[q.id] && { d: S.miss[q.id], now: Date.now() } }));
     const total = qs.reduce((s, q) => s + q.n, 0);
     const auto = n => { const q = qs[n], a = st[n]; if (q.k === 'm') a.s = a.a != null && a.o[a.a].ok ? 1 : 0; if (q.k === 'n' || q.k === 'e') a.s = a.a && right(q, a.a) ? q.n : 0; };
-    const keep = n => { if (!record || st[n].s == null) return; S.qs[qs[n].id] = st[n].s / qs[n].n; save(); };
+    const keep = n => { if (!record || st[n].s == null) return; const f = Math.round(st[n].s / qs[n].n * 1000) / 1000; S.qs[qs[n].id] = f; mark(qs[n].id, f, st[n].was); save(); };
     const markList = (n, after) => { const q = qs[n], a = st[n]; const sum = () => a.s = Math.min(q.n, a.pts.filter(Boolean).length); return el('div', {}, el('p', {}, el('strong', {}, `Mark scheme (${plural(q.n, 'mark')}${q.p.length > q.n ? `, any ${q.n} of ${q.p.length} points` : ''})`), el('br'), 'Tick each point that your answer made clearly.'), el('ul', { class: 'ms' }, ...q.p.map((p, k) => { const cb = el('input', { type: 'checkbox', onchange: () => { a.pts[k] = cb.checked; sum(); keep(n); after?.(); } }); cb.checked = !!a.pts[k]; return el('li', {}, el('label', {}, cb, el('span', { html: p }))); })), q.x ? el('p', { class: 'note', html: q.x }) : null); };
     const body = (n, locked, onAns) => {
       const q = qs[n], a = st[n], w = el('div');
@@ -147,7 +156,7 @@
     };
     const ask = () => { const left = st.filter(x => x.a == null || x.a === '').length; if (!left) return finish(); host.textContent = ''; host.append(el('div', { class: 'panel' }, el('h2', {}, `${plural(left, 'question')} not answered`), el('p', {}, 'Unanswered questions score zero. You can go back to them, or finish now.'), el('div', { class: 'acts' }, el('button', { class: 'btn', onclick: () => go(st.findIndex(x => x.a == null || x.a === '')) }, 'Go back'), el('button', { class: 'btn quiet', onclick: finish }, 'Finish and mark')))); };
     const clock = () => { const c = $('#clock', host); if (!c) return; const s = Math.max(0, Math.round((endAt - Date.now()) / 1000)); c.textContent = `${s / 60 | 0}:${String(s % 60).padStart(2, '0')} left`; c.classList.toggle('low', s < 300); };
-    const finish = () => { if (ended) return; ended = true; clearInterval(tick); qs.forEach((q, n) => { if (mode === 'exam') { if (q.k === 'w') st[n].s = 0; else { auto(n); keep(n); } } }); log(); results(); host.scrollIntoView({ block: 'start' }); };
+    const finish = () => { if (ended) return; ended = true; clearInterval(tick); qs.forEach((q, n) => { if (mode === 'exam') { if (q.k === 'w') st[n].s = 0; else { auto(n); if (st[n].a != null && st[n].a !== '') keep(n); } } }); log(); results(); host.scrollIntoView({ block: 'start' }); };
     let entry; const log = () => { if (!record || !title) return; entry = { d: Date.now(), t: title, s: 0, n: total, ...(MATHS && { u: 'm' }) }; upd(); S.tests.unshift(entry); S.tests.length = Math.min(S.tests.length, 120); save(); };
     const score = () => st.reduce((s, a) => s + (a.s || 0), 0);
     const upd = () => { if (entry) { entry.s = score(); save(); } };
@@ -165,7 +174,7 @@
   }
   const fmt = s => { if (String(s)[0] === '<') return s; const m = String(s).match(/^(-?[\d.]+)e(-?\d+)$/i); return m ? `${m[1].replace('-', '−')} × 10<sup>${m[2].replace('-', '−')}</sup>` : String(s).replace('-', '−'); };
 
-  window.App = { $, $$, el, shuffle, root, assets, MATHS, tx, val, right, ready, read, E, topic, progress, paint, due, deck, quiz, parseNum, near, fmt, plural, qIndex, cIndex, get S() { return S; }, save, merge, canon, blank, reset() { S = { ...blank(), r: Date.now() }; snap = {}; save(); }, load(o) { S = { ...blank(), ...o, m: S.m, r: S.r }; S.tests = S.tests.filter(t => t.d > S.r); save(); } };
+  window.App = { $, $$, el, shuffle, root, assets, MATHS, tx, val, right, ready, read, E, topic, progress, paint, due, deck, quiz, parseNum, near, fmt, plural, qIndex, cIndex, get S() { return S; }, day, misses, conf, DAY, save, merge, canon, blank, reset() { S = { ...blank(), r: Date.now() }; snap = {}; save(); }, load(o) { S = { ...blank(), ...o, m: S.m, r: S.r }; S.tests = S.tests.filter(t => t.d > S.r); save(); } };
 
   /* ---- background ideas in the simple explanations ---- */
   // An idea marked as known (S.know) is hidden in every panel on the site, behind a button that shows it again.
@@ -206,10 +215,19 @@
   /* ---- home page ---- */
   const td = $('#today');
   if (td) {
-    const n = due(Object.keys(S.cards).filter(id => cIndex[id])).length, last = Object.entries(S.read).filter(e => DB.topics.some(t => t.id === e[0])).sort((a, b) => b[1] - a[1])[0], bits = [];
-    if (n) bits.push(el('p', {}, `${plural(n, 'flashcard')} ready to review.`), el('a', { class: 'btn', href: 'flashcards.html' }, 'Review now'));
+    const n = due(Object.keys(S.cards).filter(id => cIndex[id])).length, ms = misses().due.length, last = Object.entries(S.read).filter(e => DB.topics.some(t => t.id === e[0])).sort((a, b) => b[1] - a[1])[0], bits = [];
+    // The next exam in this subject, from the plan page
+    const ex = [1, 2, 3].map(i => [i, S.set[`exam-${MATHS ? 'm' : 'c'}${i}`]]).filter(x => x[1]).map(([i, d]) => { const [y, m, e] = d.split('-'); return [i, Math.round((+new Date(y, m - 1, e) - day()) / DAY)]; }).filter(x => x[1] >= 0).sort((a, b) => a[1] - b[1])[0];
+    if (ex) bits.push(el('p', {}, el('strong', {}, ex[1] ? plural(ex[1], 'day') : 'Today'), ex[1] ? ` until Paper ${ex[0]}.` : `: Paper ${ex[0]}. Good luck.`));
+    if (n) bits.push(el('p', {}, el('a', { href: 'flashcards.html' }, `${plural(n, 'flashcard')} to review`)));
+    if (ms) bits.push(el('p', {}, el('a', { href: 'mistakes.html' }, `${plural(ms, 'mistake')} to try again`)));
+    if (ex || n || ms || last) bits.unshift(el('a', { class: 'btn', href: 'plan.html' }, 'Today’s plan'));
     if (last) { const k = DB.topics.findIndex(t => t.id === last[0]), nx = DB.topics.slice(k + 1).find(t => !S.read[t.id]); if (nx) bits.push(el('p', {}, 'Next lesson: ', el('a', { href: `t/${nx.id}.html` }, nx.t))); }
     if (bits.length) { td.append(...bits); td.hidden = false; }
   }
   paint();
+
+  /* ---- offline copy and home screen ---- */
+  addEventListener('beforeinstallprompt', e => { window.installAsk = e; dispatchEvent(new Event('installask')); });
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register(assets + 'sw.js').catch(() => { /* the site still works online */ }));
 })();

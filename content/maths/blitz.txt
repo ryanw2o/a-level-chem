@@ -1,0 +1,119 @@
+@@ diff | Derivatives | differentiation-rules
+$\sin x$ | $\cos x$
+$\cos x$ | $-\sin x$
+$\tan x$ | $\sec^2x$
+$\sec x$ | $\sec x\tan x$
+$\operatorname{cosec}x$ | $-\operatorname{cosec}x\cot x$
+$\cot x$ | $-\operatorname{cosec}^2x$
+$\ln x$ | $\frac1x$
+$e^x$ | $e^x$
+$e^{kx}$ | $ke^{kx}$
+$\sin kx$ | $k\cos kx$
+$\cos kx$ | $-k\sin kx$
+$\tan kx$ | $k\sec^2kx$
+$a^x$ | $a^x\ln a$
+$x^n$ | $nx^{n-1}$
+$\sqrt x$ | $\frac1{2\sqrt x}$
+$\frac1x$ | $-\frac1{x^2}$
+$\ln f(x)$ | $\frac{f'(x)}{f(x)}$
+$uv$ | $uv'+vu'$
+$\frac uv$ | $\frac{vu'-uv'}{v^2}$
+
+@@ int | Integrals (leaving out + c) | integration-methods
+$x^n$ | $\frac{x^{n+1}}{n+1}$
+$\frac1x$ | $\ln|x|$
+$e^{kx}$ | $\frac1ke^{kx}$
+$\cos kx$ | $\frac1k\sin kx$
+$\sin kx$ | $-\frac1k\cos kx$
+$\sec^2kx$ | $\frac1k\tan kx$
+$\sec x\tan x$ | $\sec x$
+$\operatorname{cosec}x\cot x$ | $-\operatorname{cosec}x$
+$\operatorname{cosec}^2x$ | $-\cot x$
+$\tan x$ | $\ln|\sec x|$
+$\cot x$ | $\ln|\sin x|$
+$\frac{f'(x)}{f(x)}$ | $\ln|f(x)|$
+$\frac1{ax+b}$ | $\frac1a\ln|ax+b|$
+$(ax+b)^n$ | $\frac{(ax+b)^{n+1}}{a(n+1)}$
+$u\frac{dv}{dx}$ | $uv-\int v\frac{du}{dx}dx$
+
+@@ trig | Exact trig values | trig-ratios
+$\sin0^\circ$ | $0$
+$\sin30^\circ$ | $\frac12$
+$\sin45^\circ$ | $\frac{\sqrt2}2$
+$\sin60^\circ$ | $\frac{\sqrt3}2$
+$\sin90^\circ$ | $1$
+$\cos0^\circ$ | $1$
+$\cos30^\circ$ | $\frac{\sqrt3}2$
+$\cos45^\circ$ | $\frac{\sqrt2}2$
+$\cos60^\circ$ | $\frac12$
+$\cos90^\circ$ | $0$
+$\tan0^\circ$ | $0$
+$\tan30^\circ$ | $\frac{\sqrt3}3$
+$\tan45^\circ$ | $1$
+$\tan60^\circ$ | $\sqrt3$
+$\sin\frac\pi6$ | $\frac12$
+$\cos\frac\pi6$ | $\frac{\sqrt3}2$
+$\sin\frac\pi4$ | $\frac{\sqrt2}2$
+$\cos\frac\pi3$ | $\frac12$
+$\tan\frac\pi3$ | $\sqrt3$
+$\sin\pi$ | $0$
+$\cos\pi$ | $-1$
+
+@@ ident | Trig identities | trig-identities
+$\sin^2x+\cos^2x$ | $1$
+$\frac{\sin x}{\cos x}$ | $\tan x$
+$1+\tan^2x$ | $\sec^2x$
+$1+\cot^2x$ | $\operatorname{cosec}^2x$
+$\frac1{\cos x}$ | $\sec x$
+$\frac1{\sin x}$ | $\operatorname{cosec}x$
+$\sin2A$ | $2\sin A\cos A$
+$\cos2A$, using only $\cos A$ | $2\cos^2A-1$
+$\cos2A$, using only $\sin A$ | $1-2\sin^2A$
+$\tan2A$ | $\frac{2\tan A}{1-\tan^2A}$
+$\sin(A+B)$ | $\sin A\cos B+\cos A\sin B$
+$\cos(A+B)$ | $\cos A\cos B-\sin A\sin B$
+$\sin(A-B)$ | $\sin A\cos B-\cos A\sin B$
+$\cos(A-B)$ | $\cos A\cos B+\sin A\sin B$
+$\sin\theta$ when $\theta$ is small | $\theta$
+$\cos\theta$ when $\theta$ is small | $1-\frac{\theta^2}2$
+
+@@ algebra | Powers, logs and series | exponentials-logs
+$\log_ax+\log_ay$ | $\log_axy$
+$\log_ax-\log_ay$ | $\log_a\frac xy$
+$k\log_ax$ | $\log_ax^k$
+$\log_a1$ | $0$
+$\log_aa$ | $1$
+$a^x=b$ as a log | $x=\log_ab$
+$a^m\times a^n$ | $a^{m+n}$
+$(a^m)^n$ | $a^{mn}$
+$a^{-n}$ | $\frac1{a^n}$
+$a^{\frac mn}$ | $\sqrt[n]{a^m}$
+Discriminant of $ax^2+bx+c$ | $b^2-4ac$
+$n$th term of an arithmetic sequence | $a+(n-1)d$
+Sum of an arithmetic series | $\frac n2[2a+(n-1)d]$
+$n$th term of a geometric sequence | $ar^{n-1}$
+Sum of a geometric series | $\frac{a(1-r^n)}{1-r}$
+Sum to infinity | $\frac a{1-r}$
+Length of an arc (radians) | $r\theta$
+Area of a sector (radians) | $\frac12r^2\theta$
+
+@@ applied | Statistics and mechanics formulas | constant-acceleration
+suvat without $s$ | $v=u+at$ | m
+suvat without $v$ | $s=ut+\frac12at^2$ | m
+suvat without $t$ | $v^2=u^2+2as$ | m
+suvat without $a$ | $s=\frac12(u+v)t$ | m
+suvat without $u$ | $s=vt-\frac12at^2$ | m
+Newton’s second law | $F=ma$ | m
+Largest possible friction | $\mu R$ | m
+Moment of a force | $\text{force}\times\text{perpendicular distance}$ | m
+Weight | $mg$ | m
+Velocity from displacement $s$ | $\frac{ds}{dt}$ | m
+Displacement from velocity $v$ | $\int v\,dt$ | m
+$P(A|B)$ | $\frac{P(A\cap B)}{P(B)}$ | s
+$P(A\cup B)$ | $P(A)+P(B)-P(A\cap B)$ | s
+$P(A\cap B)$ when $A$ and $B$ are independent | $P(A)\times P(B)$ | s
+Mean of $B(n,p)$ | $np$ | s
+Variance of $B(n,p)$ | $np(1-p)$ | s
+Standardised value $z$ | $\frac{x-\mu}\sigma$ | s
+Variance from $\sum x^2$ | $\frac{\sum x^2}n-\bar x^2$ | s
+Standard deviation of a sample mean | $\frac\sigma{\sqrt n}$ | s

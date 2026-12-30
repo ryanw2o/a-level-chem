@@ -1,0 +1,210 @@
+@@ indices-surds | Rationalising
+? Write $\frac6{3-\sqrt3}$ with a whole number on the bottom.
+- Multiply the top and bottom by $3+\sqrt3$.
+- Top: $6(3+\sqrt3)=18+6\sqrt3$
+x Bottom: $(3-\sqrt3)(3+\sqrt3)=9+3=12$ :: $(3-\sqrt3)(3+\sqrt3)=9-3=6$ :: It’s the difference of two squares. The answer should be $3+\sqrt3$.
+- $\frac{18+6\sqrt3}{12}=\frac{3+\sqrt3}2$
+
+@@ quadratics | Completing the square
+? Find the minimum point of $y=x^2-6x+2$.
+- Half of $-6$ is $-3$.
+x $y=(x-3)^2+9+2$ :: $y=(x-3)^2-9+2$ :: $(x-3)^2$ already contains an extra 9, so take it away. The minimum point is $(3,-7)$.
+- $y=(x-3)^2+11$
+- The minimum point is $(3,11)$.
+
+@@ equations-inequalities | A quadratic inequality
+? Solve $x^2-x-6>0$.
+- $(x-3)(x+2)>0$
+- The roots are $x=3$ and $x=-2$.
+- The graph is a U shape.
+x It’s above the $x$-axis between the roots, so $-2<x<3$. :: It’s above the axis outside the roots, so $x<-2$ or $x>3$. :: Test a value: $x=0$ gives $-6$, which isn’t more than 0.
+
+@@ equations-inequalities | A linear inequality
+? Find the smallest or largest integer that satisfies $5-2x>11$.
+- $-2x>6$
+x $x>-3$ :: $x<-3$ :: Dividing by a negative number turns the sign round. The largest integer is $-4$.
+- The smallest integer is $-2$.
+
+@@ straight-lines | A perpendicular line
+? Find the line through $(4,3)$ that’s perpendicular to $y=2x+1$.
+- The gradient of $y=2x+1$ is 2.
+x The perpendicular gradient is $-2$. :: The perpendicular gradient is $-\frac12$. :: Turn it upside down as well as changing the sign, because the two gradients multiply to make $-1$. The line is $y=-\frac12x+5$.
+- $y-3=-2(x-4)$
+- $y=-2x+11$
+
+@@ circles | Centre and radius
+? Find the centre and radius of $x^2+y^2+6x-4y-12=0$.
+- $(x+3)^2-9+(y-2)^2-4-12=0$
+- $(x+3)^2+(y-2)^2=25$
+x The centre is $(3,-2)$. :: The centre is $(-3,2)$. :: The signs swap. $(x+3)^2$ is zero when $x=-3$.
+- The radius is $\sqrt{25}=5$.
+
+@@ functions-modulus | An inverse function
+? $f(x)=\frac{2x}{x-3}$. Find $f^{-1}(x)$.
+- $y(x-3)=2x$
+- $xy-3y=2x$
+- $xy-2x=3y$
+x $x=\frac{3y}{y+2}$ :: $x=\frac{3y}{y-2}$ :: Taking $x$ out of $xy-2x$ gives $x(y-2)$.
+- $f^{-1}(x)=\frac{3x}{x+2}$
+
+@@ binomial | A binomial coefficient
+? Find the coefficient of $x^2$ in $(2+3x)^5$.
+- The term is $\binom52\times2^3\times(3x)^2$.
+x $=10\times8\times3x^2$ :: $=10\times8\times9x^2$ :: The 3 is inside the bracket, so it’s squared too. The coefficient is 720.
+- The coefficient is 240.
+
+@@ binomial-general | Taking out a factor
+? Expand $(4+x)^{\frac12}$ up to the term in $x^2$.
+- $(4+x)^{\frac12}=\left[4\left(1+\frac x4\right)\right]^{\frac12}$
+x $=4\left(1+\frac x4\right)^{\frac12}$ :: $=2\left(1+\frac x4\right)^{\frac12}$ :: The power applies to the 4 as well, and $4^{\frac12}=2$. The answer is $2+\frac x4-\frac{x^2}{64}$.
+- $=4\left(1+\frac x8-\frac{x^2}{128}\right)$
+- $=4+\frac x2-\frac{x^2}{32}$
+
+@@ sequences-series | An arithmetic series
+? Find the sum of the first 20 terms of $5+8+11+\dots$
+- $a=5$ and $d=3$
+- $S_n=\frac n2[2a+(n-1)d]$
+x $S_{20}=10[10+20\times3]=700$ :: $S_{20}=10[10+19\times3]=670$ :: It’s $n-1$ lots of $d$, because the first term doesn’t have a $d$ added.
+
+@@ partial-fractions | Finding A and B
+? Write $\frac{5x+1}{(x-1)(x+2)}$ in partial fractions.
+- $5x+1\equiv A(x+2)+B(x-1)$
+- $x=1$: $6=3A$, so $A=2$.
+x $x=-2$: $-9=3B$, so $B=-3$. :: $-9=-3B$, so $B=3$. :: When $x=-2$, the bracket is $x-1=-3$.
+- $\frac2{x-1}-\frac3{x+2}$
+
+@@ exponentials-logs | An equation with logs
+? Solve $2\log_3x-\log_34=2$.
+- $\log_3x^2-\log_34=2$
+- $\log_3\frac{x^2}4=2$
+x $\frac{x^2}4=2^3=8$ :: $\frac{x^2}4=3^2=9$ :: The base is the number that gets the power. The answer is $x=6$.
+- $x^2=32$
+- $x=4\sqrt2$, because $x$ has to be positive.
+
+@@ trig-equations | A double angle in an equation
+? Solve $\sin2x=0.5$ for $0\le x\le180^\circ$.
+- $\sin^{-1}0.5=30^\circ$, so one value of $2x$ is $30^\circ$.
+x So $x=15^\circ$, and the other answer is $180^\circ-15^\circ=165^\circ$. :: $2x=30^\circ$ or $150^\circ$, so $x=15^\circ$ or $75^\circ$. :: Find all the values of $2x$ before you halve anything. Check: $\sin330^\circ=-0.5$.
+
+@@ trig-identities | A quadratic in sin
+? Solve $2\cos^2x+3\sin x=3$ for $0\le x<360^\circ$.
+- $2(1-\sin^2x)+3\sin x=3$
+x $2\sin^2x-3\sin x-1=0$ :: $2\sin^2x-3\sin x+1=0$ :: Moving everything to the right gives $3-2=+1$. It factorises to $(2\sin x-1)(\sin x-1)=0$, so $x=30^\circ,90^\circ,150^\circ$.
+- $\sin x=\frac{3\pm\sqrt{17}}4$
+- $\sin x=1.78$ has no solutions, so $\sin x=-0.281$.
+
+@@ radians | Area of a sector
+? A sector has radius 6 cm and angle $40^\circ$. Find its area.
+- $A=\frac12r^2\theta$
+x $A=\frac12\times6^2\times40=720$ cm² :: $\theta=40\times\frac\pi{180}=\frac{2\pi}9$, so $A=4\pi=12.6$ cm² :: The formula only works in radians. A whole circle of radius 6 cm has an area of about 113 cm², so 720 can’t be right.
+
+@@ differentiation | Differentiating negative powers
+? Find the gradient of $y=4\sqrt x+\frac3{x^2}$ when $x=4$.
+- $y=4x^{\frac12}+3x^{-2}$
+x $\frac{dy}{dx}=2x^{-\frac12}-6x^{-1}$ :: $\frac{dy}{dx}=2x^{-\frac12}-6x^{-3}$ :: Taking 1 off $-2$ gives $-3$. The gradient is 0.906.
+- At $x=4$: $1-1.5=-0.5$
+
+@@ differentiation | Maximum or minimum?
+? Find the stationary point of $y=x^3-3x^2$ with $x>0$, and say what type it is.
+- $\frac{dy}{dx}=3x^2-6x=0$ when $x=0$ or $x=2$.
+- $\frac{d^2y}{dx^2}=6x-6$, which is 6 when $x=2$.
+x The second derivative is positive, so it’s a maximum. :: The second derivative is positive, so it’s a minimum. :: Positive means the gradient is increasing, so the curve bends upwards like a cup.
+- When $x=2$, $y=8-12=-4$.
+
+@@ differentiation-rules | Differentiating a product
+? Find the gradient of $y=x^2\sin x$ when $x=\pi$.
+- $u=x^2$ and $v=\sin x$
+- $u'=2x$ and $v'=\cos x$
+x $\frac{dy}{dx}=2x\cos x$ :: $\frac{dy}{dx}=2x\sin x+x^2\cos x$ :: You can’t just multiply the two derivatives. Use $u'v+uv'$. The gradient is $-\pi^2$.
+- When $x=\pi$: $2\pi\times(-1)=-2\pi$
+
+@@ differentiation-rules | Differentiating a fraction
+? Differentiate $y=\frac{2x}{x^2+1}$.
+- $u=2x$, $u'=2$, $v=x^2+1$ and $v'=2x$
+x $\frac{dy}{dx}=\frac{uv'-vu'}{v^2}=\frac{4x^2-2(x^2+1)}{(x^2+1)^2}$ :: $\frac{dy}{dx}=\frac{vu'-uv'}{v^2}=\frac{2(x^2+1)-4x^2}{(x^2+1)^2}$ :: The order matters on the top, because it’s a subtraction. The wrong way round changes the sign of the answer.
+- $\frac{dy}{dx}=\frac{2x^2-2}{(x^2+1)^2}$
+
+@@ integration-methods | Integrating cos 3x
+? Work out $\int_0^{\frac\pi6}\cos3x\,dx$.
+- cos integrates to sin.
+x $=\left[3\sin3x\right]_0^{\frac\pi6}$ :: $=\left[\frac13\sin3x\right]_0^{\frac\pi6}$ :: Differentiating multiplies by 3, so integrating divides by 3. The answer is $\frac13$.
+- $=3\sin\frac\pi2-3\sin0=3$
+
+@@ integration-methods | Integration by parts
+? Find $\int xe^{2x}\,dx$.
+- $u=x$ and $v'=e^{2x}$
+- $u'=1$ and $v=\frac12e^{2x}$
+- $\frac12xe^{2x}-\int\frac12e^{2x}\,dx$
+x $=\frac12xe^{2x}-e^{2x}+c$ :: $=\frac12xe^{2x}-\frac14e^{2x}+c$ :: Integrating $\frac12e^{2x}$ means dividing by 2 again, not multiplying.
+
+@@ integration | Area below the axis
+? Find the area between $y=x^2-4x$ and the $x$-axis.
+- It crosses the axis at $x=0$ and $x=4$.
+- $\int_0^4(x^2-4x)\,dx=\left[\frac{x^3}3-2x^2\right]_0^4$
+- $=\frac{64}3-32=-\frac{32}3$
+x So the area is $-\frac{32}3$. :: The area is $\frac{32}3$. :: The integral is negative because the region is below the axis. An area is always positive.
+
+@@ data-measures | Standard deviation
+? $n=10$, $\sum x=120$ and $\sum x^2=1500$. Find the standard deviation.
+- $\bar x=\frac{120}{10}=12$
+x $\sigma^2=\frac{1500}{10}-12=138$ :: $\sigma^2=\frac{1500}{10}-12^2=6$ :: You take away the mean squared. The standard deviation is $\sqrt6=2.45$.
+- $\sigma=\sqrt{138}=11.7$
+
+@@ conditional-probability | Independent or not?
+? $P(A)=0.5$, $P(B)=0.4$ and $P(A\cap B)=0.1$. Find $P(A|B')$.
+- $P(B')=1-0.4=0.6$
+x $P(A\cap B')=0.5\times0.6=0.3$ :: $P(A\cap B')=0.5-0.1=0.4$ :: You can only multiply when the events are independent, and $0.5\times0.4$ isn’t 0.1. The answer is $\frac{0.4}{0.6}=\frac23$.
+- $P(A|B')=\frac{0.3}{0.6}=0.5$
+
+@@ normal-distribution | Using the variance
+? $X\sim N(50,16)$. Find $P(X>56)$.
+- The mean is 50.
+x $z=\frac{56-50}{16}=0.375$ :: $z=\frac{56-50}4=1.5$ :: The second number in $N(50,16)$ is the variance. The standard deviation is $\sqrt{16}=4$. The answer is 0.0668.
+- $P(Z>0.375)=0.354$
+
+@@ hypothesis-tests | A binomial test
+? $X\sim B(20,p)$. Test $H_0:p=0.3$ against $H_1:p>0.3$ at the 5% level, when 9 successes are seen.
+- Assume $H_0$ is true, so $X\sim B(20,0.3)$.
+x $P(X=9)=0.0654$ :: $P(X\ge9)=1-P(X\le8)=0.1133$ :: The test uses the probability of a result at least this extreme, not of this exact one. The conclusion is the same here, but the method loses marks.
+- $0.0654>0.05$, so don’t reject $H_0$.
+- There isn’t enough evidence that $p$ is more than 0.3.
+
+@@ constant-acceleration | Throwing a ball up
+? A ball is thrown straight up at 14 m s⁻¹. How high does it go?
+- Take up as positive, so $u=14$.
+- At the top, $v=0$.
+x $a=9.8$ :: $a=-9.8$ :: Up is positive and gravity pulls down, so $a$ is negative. The height is 10 m.
+- $0=14^2+2\times9.8\times s$
+- $s=-10$
+
+@@ variable-acceleration | Distance or displacement?
+? A particle has velocity $v=3t^2-12t$. Find the distance it travels in the first 5 seconds.
+- $s=\int v\,dt=t^3-6t^2$, starting from $s=0$.
+- When $t=5$, $s=125-150=-25$.
+x So it travels 25 m. :: It goes 32 m back and then 7 m forward, so it travels 39 m. :: It turns round when $v=0$, at $t=4$, where $s=-32$. Distance counts both parts of the journey.
+
+@@ forces | Standing in a lift
+? A person with a mass of 60 kg stands in a lift that’s accelerating upwards at 2 m s⁻². Find the reaction force $R$ from the floor.
+- The forces are $R$ upwards and $60g=588$ N downwards.
+x $588-R=60\times2$ :: $R-588=60\times2$ :: The resultant force has to point the same way as the acceleration, which is up. The answer is 708 N.
+- $R=468$ N
+
+@@ friction | A block on a slope
+? A 5 kg block slides down a slope at $30^\circ$, with $\mu=0.2$. Find its acceleration.
+- Pull down the slope: $5g\sin30^\circ=24.5$ N
+x $R=5g=49$ N :: $R=5g\cos30^\circ=42.4$ N :: Only part of the weight presses into the slope. The acceleration is 3.2 m s⁻².
+- $F=0.2\times49=9.8$ N
+- $a=\frac{24.5-9.8}5=2.94$ m s⁻²
+
+@@ moments | A uniform beam
+? A uniform beam AB is 6 m long, weighs 100 N and rests on supports at A and B. A 50 N load is 1 m from A. Find the reaction at B.
+- Take moments about A, so the reaction at A doesn’t matter.
+x $R_B\times6=50\times1$ :: $R_B\times6=50\times1+100\times3$ :: The weight of the beam acts at its middle, 3 m from A. The answer is 58.3 N.
+- $R_B=8.33$ N
+
+@@ projectiles | Splitting the velocity
+? A ball is kicked at 20 m s⁻¹, at $30^\circ$ above flat ground. How long is it in the air?
+- Use the vertical motion to find the time.
+x The vertical part of the velocity is $20\cos30^\circ=17.3$ m s⁻¹. :: The vertical part is $20\sin30^\circ=10$ m s⁻¹. :: The angle is measured from the horizontal, so cos gives the horizontal part. The time is 2.04 s.
+- $0=17.3t-4.9t^2$
+- $t=3.53$ s

@@ -1,0 +1,109 @@
+@@ ions | Formulas of ions | recap-gcse
+Sulfate | ~SO4^2-~ | -
+Nitrate | ~NO3^-~ | -
+Carbonate | ~CO3^2-~ | -
+Hydrogencarbonate | ~HCO3^-~ | -
+Hydroxide | ~OH^-~ | -
+Phosphate | ~PO4^3-~ | -
+Manganate(VII) | ~MnO4^-~ | -
+Dichromate(VI) | ~Cr2O7^2-~ | -
+Chromate(VI) | ~CrO4^2-~ | -
+Thiosulfate | ~S2O3^2-~ | -
+Sulfite | ~SO3^2-~ | -
+Nitrite | ~NO2^-~ | -
+Ethanedioate | ~C2O4^2-~ | -
+Cyanide | ~CN^-~ | -
+Ethanoate | ~CH3COO^-~ | -
+Chlorate(I) | ~ClO^-~ | -
+Ammonium | ~NH4^+~ | +
+Silver | ~Ag^+~ | +
+Zinc | ~Zn^2+~ | +
+Aluminium | ~Al^3+~ | +
+Iron(III) | ~Fe^3+~ | +
+Barium | ~Ba^2+~ | +
+Hydroxonium (oxonium) | ~H3O^+~ | +
+
+@@ reagents | Organic reagents and conditions | organic-synthesis
+Alkene to alkane | Hydrogen and a nickel catalyst
+Alkene to alcohol | Steam and concentrated ~H3PO4~, at high temperature and pressure
+Alcohol to alkene | Concentrated ~H2SO4~, heat
+Halogenoalkane to alcohol | Warm aqueous ~NaOH~
+Halogenoalkane to alkene | Hot ~KOH~ in ethanol
+Halogenoalkane to nitrile | ~KCN~ in aqueous ethanol, heat
+Halogenoalkane to primary amine | Excess ammonia in ethanol, heated in a sealed tube
+Primary alcohol to aldehyde | Acidified ~K2Cr2O7~, distil the product as it forms
+Primary alcohol to carboxylic acid | Excess acidified ~K2Cr2O7~, heat under reflux
+Aldehyde to primary alcohol | ~NaBH4~ in water
+Aldehyde to hydroxynitrile | ~KCN~, then dilute acid
+Nitrile to carboxylic acid | Dilute ~HCl~, heat under reflux
+Benzene to nitrobenzene | Concentrated ~HNO3~ and concentrated ~H2SO4~
+Nitrobenzene to phenylamine | Tin and concentrated ~HCl~, then ~NaOH~
+Benzene to a phenyl ketone | Acyl chloride and ~AlCl3~
+Carboxylic acid to ester | An alcohol and concentrated ~H2SO4~, heat
+Alkane to halogenoalkane | A halogen and UV light
+
+@@ tests | Results of ion tests | ion-tests
+~Fe^2+~ with ~NaOH~ | Green precipitate
+~Fe^3+~ with ~NaOH~ | Brown precipitate
+~Cu^2+~ with a little ~NaOH~ | Blue precipitate
+~Al^3+~ with ~NaOH~, added until there’s an excess | White precipitate that dissolves again
+~Mg^2+~ with excess ~NaOH~ | White precipitate that doesn’t dissolve in excess
+~Cu^2+~ with excess ammonia | Deep blue solution
+~Fe^3+~ with sodium carbonate | Brown precipitate and bubbles
+~Fe^2+~ with sodium carbonate | Green precipitate, no bubbles
+~Al^3+~ with sodium carbonate | White precipitate and bubbles
+~Cl^-~ with silver nitrate | White precipitate that dissolves in dilute ammonia
+~Br^-~ with silver nitrate | Cream precipitate that dissolves in concentrated ammonia
+~I^-~ with silver nitrate | Yellow precipitate that doesn’t dissolve in ammonia
+~CO3^2-~ with dilute acid | A gas that turns limewater cloudy
+~NH4^+~ warmed with ~NaOH~ | A gas that turns damp red litmus blue
+
+@@ colours | Colours of transition metal ions | transition-metals
+~[Cu(H2O)6]^2+~ | Blue
+~[CuCl4]^2-~ | Yellow-green
+~[Cu(NH3)4(H2O)2]^2+~ | Deep blue
+~[Fe(H2O)6]^2+~ | Green
+~[Co(H2O)6]^2+~ | Pink
+~[CoCl4]^2-~ | Blue
+~MnO4^-~ | Purple
+~Cr2O7^2-~ | Orange
+~Cr^3+~ made when dichromate(VI) is reduced | Green
+~VO2^+~, vanadium(V) | Yellow
+~VO^2+~, vanadium(IV) | Blue
+~V^3+~, vanadium(III) | Green
+~V^2+~, vanadium(II) | Violet
+~Zn^2+~(aq) | Colourless
+
+@@ shapes | Shapes and bond angles | bonding
+~BeCl2~ | Linear, 180°
+~BF3~ | Trigonal planar, 120°
+~CH4~ | Tetrahedral, 109.5°
+~NH3~ | Pyramidal, 107°
+~H2O~ | Bent, 104.5°
+~PCl5~ | Trigonal bipyramidal, 90° and 120°
+~SF6~ | Octahedral, 90°
+~XeF4~ | Square planar, 90°
+~NH4^+~ | Tetrahedral, 109.5°
+~H3O^+~ | Pyramidal, 107°
+~CO2~ | Linear, 180°
+~[Ag(NH3)2]^+~ | Linear, 180°
+~[CuCl4]^2-~ | Tetrahedral, 109.5°
+~[Cu(H2O)6]^2+~ | Octahedral, 90°
+Cisplatin | Square planar, 90°
+
+@@ equations | Equations to know | amount-of-substance
+Moles from a mass | $\frac{m}{M_r}$
+Concentration of a solution | $\frac nV$
+Ideal gas equation | $pV=nRT$
+Heat change in a calorimeter | $mc\Delta T$
+pH | $-\log_{10}[\mathrm{H^+}]$
+$K_w$ | $[\mathrm{H^+}][\mathrm{OH^-}]$
+$K_a$ for a weak acid HA | $\frac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]}$
+Free energy change | $\Delta H-T\Delta S$
+EMF of a cell | $E_{\text{right}}-E_{\text{left}}$
+Partial pressure | $\text{mole fraction}\times\text{total pressure}$
+Percentage yield | $\frac{\text{actual mass}}{\text{theoretical mass}}\times100$
+Atom economy | $\frac{M_r\text{ of desired product}}{\text{sum of }M_r\text{ of reactants}}\times100$
+$R_f$ value | $\frac{\text{distance moved by spot}}{\text{distance moved by solvent}}$
+Arrhenius equation, with logs | $\ln A-\frac{E_a}{RT}$
+Entropy change | $\sum S_{\text{products}}-\sum S_{\text{reactants}}$

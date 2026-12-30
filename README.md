@@ -70,6 +70,17 @@ Code:
 - `lib/maths-tools.mjs` lists the tools. Endless practice (`src/maths/endless.js`) makes up its own questions.
 - Both subjects save to the same place, so one sync code covers both. Every id has to be different across the two, and `npm test` checks this.
 
+## Revision pages
+
+Both subjects have the same six extra pages. `lib/extras.mjs` lists and builds them, and each has a script of the same name in `src/`.
+
+- `plan`: a to-do list for the day and a countdown. It's made from due flashcards, due mistakes, weak topics and unread lessons, and kept in `S.set['plan-c']` or `['plan-m']`. Exam dates are `S.set['exam-c1']` and so on.
+- `map`: each topic in red, amber or green. `conf` in `src/app.js` decides the colour.
+- `mistakes`: `S.miss[question]` is when a wrong question comes back (three days later). It's removed only when the question is answered correctly after that.
+- `clock` (Beat the clock): facts are in `content/blitz.txt` and `content/maths/blitz.txt`. `@@ id | title | topic` starts a set and each line is `prompt | answer | group`. Wrong options are other answers from the set, from the same group first.
+- `spot` (Find the mistake): in `spot.txt`, next to `blitz.txt`. `?` is the question, `-` a correct line, and `x wrong :: right :: why` the mistake. Lines after it should follow on from the wrong value.
+- `offline`: `src/sw.js` saves a copy of the whole site on the device, apart from the PDF reader. The build fills in the list of files with a version for each, so an update downloads only what changed.
+
 ## Sync codes
 
 `sync` in `site.config.mjs` is the ID of a Firebase project with a Cloud Firestore database. Leave it empty to turn sync codes off. The database's rules are in `firestore.rules`. If you change them, paste them into **Firestore > Rules** in the Firebase console and publish.

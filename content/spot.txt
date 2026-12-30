@@ -1,0 +1,155 @@
+@@ amount-of-substance | A titration
+? 25.0 cm³ of sodium hydroxide solution is neutralised by 20.0 cm³ of 0.125 mol dm⁻³ hydrochloric acid. Find the concentration of the sodium hydroxide in g dm⁻³.
+- $n(\mathrm{HCl})=0.125\times\frac{20.0}{1000}=2.50\times10^{-3}$ mol
+- They react 1 : 1, so there are $2.50\times10^{-3}$ mol of NaOH.
+x Concentration of NaOH $=2.50\times10^{-3}\div\frac{20.0}{1000}=0.125$ mol dm⁻³ :: $2.50\times10^{-3}\div\frac{25.0}{1000}=0.100$ mol dm⁻³ :: The sodium hydroxide was in the 25.0 cm³ sample. The 20.0 cm³ belongs to the acid. The final answer should be 4.00 g dm⁻³.
+- In g dm⁻³: $0.125\times40.0=5.00$
+
+@@ amount-of-substance | The ideal gas equation
+? Find the volume, in dm³, of 0.0500 mol of a gas at 100 kPa and 298 K.
+- $p=100\,000$ Pa
+- $V=\frac{nRT}{p}$
+- $V=\frac{0.0500\times8.31\times298}{100\,000}=1.24\times10^{-3}$
+x So the volume is $1.24\times10^{-3}$ dm³. :: $1.24\times10^{-3}$ m³ $=1.24$ dm³ :: The ideal gas equation gives the volume in m³. Multiply by 1000 to get dm³.
+
+@@ energetics | Enthalpies of formation
+? Find $\Delta H$ for ~CH4 + 2O2 -> CO2 + 2H2O~. Enthalpies of formation in kJ mol⁻¹: ~CH4~ −75, ~CO2~ −394, ~H2O~ −286.
+- Products: $-394+2(-286)=-966$
+- Reactants: $-75+0=-75$
+x $\Delta H=-75-(-966)=+891$ kJ mol⁻¹ :: $\Delta H=-966-(-75)=-891$ kJ mol⁻¹ :: With enthalpies of formation it’s products minus reactants. Burning methane gives out heat, so a positive answer should look wrong.
+- The reaction is endothermic.
+
+@@ energetics | A calorimetry experiment
+? Burning 0.500 g of ethanol ($M_r=46.0$) heats 100 g of water by 30.0 °C. Find the enthalpy of combustion.
+- $q=100\times4.18\times30.0=12\,540$ J $=12.54$ kJ
+- $n=\frac{0.500}{46.0}=0.0109$ mol
+- $12.54\div0.0109=1150$ kJ mol⁻¹
+x The water got hotter, so $\Delta H=+1150$ kJ mol⁻¹. :: $\Delta H=-1150$ kJ mol⁻¹ :: The water got hotter because the reaction gave out heat. That makes it exothermic, so ΔH is negative.
+
+@@ equilibria | Writing Kc
+? Write an expression for $K_c$ for ~N2 + 3H2 <=> 2NH3~ and give its units.
+- All three substances are gases in the same container, so they all go in the expression.
+x $K_c=\frac{[\mathrm{N_2}][\mathrm{H_2}]^3}{[\mathrm{NH_3}]^2}$ :: $K_c=\frac{[\mathrm{NH_3}]^2}{[\mathrm{N_2}][\mathrm{H_2}]^3}$ :: Products go on top. The units should be mol⁻² dm⁶.
+- Units: $\frac{(\text{mol dm}^{-3})^4}{(\text{mol dm}^{-3})^2}=\text{mol}^2\text{ dm}^{-6}$
+
+@@ equilibria | Changing the temperature
+? ~2SO2 + O2 <=> 2SO3~ has $\Delta H=-197$ kJ mol⁻¹. What happens to the yield of ~SO3~ if the temperature goes up?
+- The forward reaction is exothermic.
+- The equilibrium moves to oppose the rise in temperature.
+x So it moves to the right, in the exothermic direction. :: It moves to the left, in the endothermic direction. :: To oppose a rise in temperature, the reaction has to take in heat. The yield of ~SO3~ goes down.
+- The yield of ~SO3~ goes up.
+
+@@ acids-bases | pH of a strong acid
+? Find the pH of 0.0500 mol dm⁻³ sulfuric acid, assuming it dissociates completely.
+- $\mathrm{pH}=-\log_{10}[\mathrm{H^+}]$
+x $[\mathrm{H^+}]=0.0500$ mol dm⁻³ :: $[\mathrm{H^+}]=2\times0.0500=0.100$ mol dm⁻³ :: Each ~H2SO4~ releases two ~H^+~ ions. The pH should be 1.00.
+- $\mathrm{pH}=-\log_{10}0.0500=1.30$
+
+@@ acids-bases | pH of a weak acid
+? Find the pH of 0.100 mol dm⁻³ ethanoic acid. $K_a=1.74\times10^{-5}$ mol dm⁻³.
+- $K_a=\frac{[\mathrm{H^+}]^2}{[\mathrm{HA}]}$
+- $K_a\times[\mathrm{HA}]=1.74\times10^{-5}\times0.100=1.74\times10^{-6}$
+x $[\mathrm{H^+}]=1.74\times10^{-6}$ mol dm⁻³ :: $[\mathrm{H^+}]=\sqrt{1.74\times10^{-6}}=1.32\times10^{-3}$ mol dm⁻³ :: That number is $[\mathrm{H^+}]^2$, so it still needs a square root. The pH should be 2.88.
+- $\mathrm{pH}=5.76$
+
+@@ rate-equations | Finding an order
+? The reaction is zero order in B. When [A] goes from 0.10 to 0.20 mol dm⁻³, the rate goes from $2.0\times10^{-4}$ to $8.0\times10^{-4}$ mol dm⁻³ s⁻¹. Find the rate equation and $k$.
+- [A] has doubled.
+- The rate has gone up by a factor of $\frac{8.0}{2.0}=4$.
+x So the reaction is first order in A. :: The reaction is second order in A. :: Doubling [A] made the rate $2^2$ times bigger, so the order is 2. The answer should be $k=2.0\times10^{-2}$ mol⁻¹ dm³ s⁻¹.
+- $\text{Rate}=k[\mathrm{A}]$
+- $k=\frac{2.0\times10^{-4}}{0.10}=2.0\times10^{-3}$ s⁻¹
+
+@@ electrode-potentials | Will it react?
+? Can copper(II) ions oxidise zinc? ~Zn^2+/Zn~ is −0.76 V and ~Cu^2+/Cu~ is +0.34 V.
+- Copper(II) ions would be reduced and zinc would be oxidised.
+- $\text{EMF}=E(\text{reduced})-E(\text{oxidised})$
+x $\text{EMF}=-0.76-0.34=-1.10$ V :: $\text{EMF}=0.34-(-0.76)=+1.10$ V :: The half-cell that’s reduced is copper, so its value goes first. The EMF is positive, so the reaction is feasible.
+- The EMF is negative, so the reaction isn’t feasible.
+
+@@ redox | Balancing a half-equation
+? Write a half-equation for ~MnO4^-~ being reduced to ~Mn^2+~ in acid.
+- Balance the oxygen with water: ~MnO4^- -> Mn^2+ + 4H2O~
+- Balance the hydrogen with ~H^+~: ~MnO4^- + 8H^+ -> Mn^2+ + 4H2O~
+x Add 3 electrons on the left to balance the charge. :: Add 5 electrons on the left. :: The left has a charge of −1 + 8 = +7 and the right has +2. It takes five electrons to bring +7 down to +2.
+- ~MnO4^- + 8H^+ + 3e^- -> Mn^2+ + 4H2O~
+
+@@ atomic-structure | Electrons in an iron ion
+? Give the electron configurations of ~Fe^2+~ and ~Fe^3+~.
+- An iron atom is [Ar] 4s² 3d⁶.
+- ~Fe^2+~ has lost two electrons.
+x ~Fe^2+~ is [Ar] 4s² 3d⁴. :: ~Fe^2+~ is [Ar] 3d⁶. :: Transition metals lose their 4s electrons first. That makes ~Fe^3+~ [Ar] 3d⁵.
+- ~Fe^3+~ has lost one more, so it’s [Ar] 4s² 3d³.
+
+@@ periodicity | First ionisation energies
+? Compare the first ionisation energies of phosphorus and sulfur.
+- Phosphorus ends in 3p³, and sulfur ends in 3p⁴.
+- The outer electrons are in the same subshell, with the same shielding.
+x Sulfur has one more proton, so its first ionisation energy is higher. :: Sulfur’s is lower. :: The fourth 3p electron has to share an orbital. The two electrons in it repel each other, so one is easier to remove. This matters more than the extra proton.
+
+@@ bonding | The shape of ammonia
+? Predict the shape and bond angle of ~NH3~.
+- Nitrogen has 5 outer electrons, and shares one more with each hydrogen.
+- That makes 3 bonding pairs and 1 lone pair.
+x There are three bonds, so it’s trigonal planar with angles of 120°. :: It’s pyramidal, with angles of 107°. :: The lone pair takes up space too. Four pairs point to the corners of a tetrahedron, and the lone pair pushes the bonds a little closer together.
+
+@@ alkenes | Adding HBr to propene
+? Predict the main product when ~HBr~ reacts with propene.
+- The double bond attacks the δ+ hydrogen in ~HBr~.
+- The main product comes from the more stable carbocation.
+x The hydrogen joins the middle carbon, because a primary carbocation is more stable. :: The hydrogen joins the end carbon and leaves a secondary carbocation. :: Alkyl groups push electrons towards the positive carbon, so secondary carbocations are more stable than primary ones. The main product is 2-bromopropane.
+- ~Br^-~ joins the end carbon, so the main product is 1-bromopropane.
+
+@@ halogenoalkanes | Which reacts fastest?
+? 1-chlorobutane, 1-bromobutane and 1-iodobutane are warmed with water and silver nitrate. Which one gives a precipitate first?
+- Water is the nucleophile, and it replaces the halogen.
+- The rate depends on the bond between the carbon and the halogen.
+x The C–Cl bond is the most polar, so it breaks fastest. :: The C–I bond is the weakest, so it breaks fastest. :: The strength of the bond matters more than how polar it is. C–I has the lowest bond enthalpy.
+- A white precipitate appears first.
+
+@@ alcohols | Making an aldehyde
+? Describe how to make propanal from propan-1-ol.
+- Use acidified potassium dichromate(VI) as the oxidising agent.
+x Heat the mixture under reflux. :: Warm it gently and distil off the propanal as it forms. :: Reflux keeps the aldehyde in the flask, so it’s oxidised again to propanoic acid. Aldehydes have low boiling points, so you can distil them out.
+- The mixture turns from orange to green.
+
+@@ carboxylic-acids | Naming an ester
+? Name ~CH3COOCH2CH2CH3~.
+- The part with the C=O has two carbons, so it came from ethanoic acid.
+- The part joined to the single-bonded oxygen has three carbons, so it came from propan-1-ol.
+x The name is ethyl propanoate. :: The name is propyl ethanoate. :: The alcohol part comes first and ends in -yl. The acid part comes last and ends in -oate.
+
+@@ nmr | Splitting patterns
+? Predict the ¹H NMR spectrum of ~CH3CH2Cl~.
+- There are two hydrogen environments, so there are two signals.
+- The areas are in the ratio 3 : 2.
+- The ~CH2~ signal is a quartet, because the next carbon has three hydrogens.
+x The ~CH3~ signal is a quartet, because that carbon has three hydrogens. :: The ~CH3~ signal is a triplet. :: Count the hydrogens on the carbon next door, not on the carbon itself. The ~CH2~ has two, and 2 + 1 = 3.
+
+@@ thermodynamics | When is it feasible?
+? A reaction has $\Delta H=+178$ kJ mol⁻¹ and $\Delta S=+161$ J K⁻¹ mol⁻¹. Above what temperature is it feasible?
+- It becomes feasible when $\Delta G=\Delta H-T\Delta S=0$.
+- $T=\frac{\Delta H}{\Delta S}$
+x $T=\frac{178}{161}=1.11$ K :: $T=\frac{178\,000}{161}=1110$ K :: ΔH is in kJ and ΔS is in J. Change ΔH to J first.
+- It’s feasible at any temperature above 1.11 K.
+
+@@ transition-metals | Swapping ligands
+? What forms when excess concentrated hydrochloric acid is added to ~[Cu(H2O)6]^2+~?
+- Chloride ions replace the water ligands.
+- Chloride ions are bigger than water molecules.
+x Six chloride ions fit round the copper, giving ~[CuCl6]^4-~. :: Only four fit, giving ~[CuCl4]^2-~, which is tetrahedral. :: Chloride is too big for six to fit, so the coordination number changes from 6 to 4.
+- The colour changes from blue to yellow-green.
+
+@@ yield-atom-economy | Percentage yield
+? 4.60 g of ethanol ($M_r=46.0$) is oxidised to 4.50 g of ethanoic acid ($M_r=60.0$). Find the percentage yield.
+- $n(\text{ethanol})=\frac{4.60}{46.0}=0.100$ mol
+- The most that could form is $0.100\times60.0=6.00$ g.
+x $\text{Yield}=\frac{6.00}{4.50}\times100=133\%$ :: $\frac{4.50}{6.00}\times100=75.0\%$ :: It’s the actual mass over the theoretical mass. A yield can’t be more than 100%, so 133% is a sign that something is upside down.
+
+@@ kp | Working out Kp
+? At equilibrium a container holds 0.60 mol of ~N2O4~ and 0.80 mol of ~NO2~ at a total pressure of 140 kPa. Find $K_p$ for ~N2O4 <=> 2NO2~.
+- The total is 1.40 mol.
+- $p(\mathrm{N_2O_4})=\frac{0.60}{1.40}\times140=60$ kPa
+- $p(\mathrm{NO_2})=\frac{0.80}{1.40}\times140=80$ kPa
+x $K_p=\frac{80}{60}=1.3$ :: $K_p=\frac{80^2}{60}=107$ :: There are two ~NO2~ in the equation, so its partial pressure is squared. The units are kPa.
+- The units cancel, so $K_p$ has no units.
