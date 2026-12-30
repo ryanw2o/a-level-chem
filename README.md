@@ -67,6 +67,7 @@ Code:
 - `src/maths/mexpr.js` reads typed maths, such as `3x^2 sin 2x`. The site and the build both use it.
 - `lib/maths-derive.mjs` has the derivations. Each step is a line of LaTeX, and `\A{...}` to `\D{...}` mark pieces that fly from one line to the next. The pictures are in `src/maths/scenes.js` and the player in `src/maths/derive.js`. The build stops if a derivation isn't used in a lesson.
 - `lib/maths-labs.mjs` lists the labs. `src/maths/lab.js` runs them (free play, then a five-round challenge), `src/maths/plot.js` draws the graphs, and `labs-a.js` to `labs-c.js` hold four labs each.
+- `lib/maths-home.mjs` is the home page, and `src/maths/home.js` runs the moving graph at the top. Each group of topics is drawn as dots on a curve.
 - `lib/maths-tools.mjs` lists the tools. Endless practice (`src/maths/endless.js`) makes up its own questions.
 - Both subjects save to the same place, so one sync code covers both. Every id has to be different across the two, and `npm test` checks this.
 
